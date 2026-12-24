@@ -198,7 +198,7 @@ W marcu 1986 roku gazeta chwaliła wsie, których mieszkańcy sami biorą się
 
 ### Pięćdziesiąt złotych od prezydenta
 
-Ignacy Borzyszkowski był siódmym synem. Przed wojną mieszkał z rodzicami w Zielonej Hucie koło Konarzyn. Gospodarstwo w Czarnoszycach kupił w 1963 roku. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556) W Polsce honorowym ojcem chrzestnym siódmego syna mógł wtedy zostać sam prezydent Ignacy Mościcki. W 1938 roku rodzice chłopca dostali czerwoną książeczkę oszczędnościową z orłem. Było na niej pięćdziesiąt złotych. „Można było wtedy kupić dwie krowy”, pisała po latach gazeta. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556)
+Ignacy Borzyszkowski był siódmym synem. Przed wojną mieszkał z rodzicami w Zielonej Hucie koło [Konarzyn](https://adamzorib.github.io/konarzyny/). Gospodarstwo w Czarnoszycach kupił w 1963 roku. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556) W Polsce honorowym ojcem chrzestnym siódmego syna mógł wtedy zostać sam prezydent Ignacy Mościcki. W 1938 roku rodzice chłopca dostali czerwoną książeczkę oszczędnościową z orłem. Było na niej pięćdziesiąt złotych. „Można było wtedy kupić dwie krowy”, pisała po latach gazeta. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556)
 
 Pieniądze wolno było wypłacić dopiero po sześciu latach. W marcu 1939 roku dopisano 1,31 złotego odsetek. Potem przyszła wojna. „Próbowałem za komuny, nic nie wyszło”, mówił Borzyszkowski w 2003 roku. Książeczkę trzymał ze starymi zdjęciami. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556)
 
@@ -379,7 +379,7 @@ Tędy, przez Ottoshof do Bergelau, biegnie wał ziemi usypany przez lodowiec. [3
 
 W 1909 roku część ziemi z Bergelau przyłączono do tutejszych lasów. [40](https://polona.pl/preview/838bf105-d4b1-4ef6-b20e-5a5a75ac2584)
 
-**Kroniki okolicy** [Polnica](https://adamzorib.github.io/polnica/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Polnica](https://adamzorib.github.io/polnica/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer od nowych zagród do jeziora
 
