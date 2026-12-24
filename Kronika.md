@@ -1,0 +1,605 @@
+# Kronika. Historia wsi od średniowiecza do 2026 roku
+
+Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
+
+## Do 1454 · Ziemia, za którą nie wypadało brać dużo
+
+Czarnoszyce to mała wieś w gminie Człuchów, blisko lasów i Chojnic. Do 1945 roku nazywały się Bergelau. Uwaga: koło [Lędyczka](https://adamzorib.github.io/ledyczek/) było drugie Bergelau. To dziś Grodno. [2](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) [14](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=103)
+
+### Granica z sąsiadami
+
+5 kwietnia 1352 roku komtur dał pole mieszkańcom [Brzeźna](https://adamzorib.github.io/brzezno/). Zaczynało się tam, gdzie stykały się granice [Rychnów](https://adamzorib.github.io/rychnowy/) i wsi Bergow, czyli naszej. To najstarsza wzmianka o niej, jaką znamy. Wieś już wtedy była. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+![„Granice tych z Rychnów i tych z Bergow”](assets/granica1352.webp)
+
+Najstarsza wzmianka o wsi. Na dole wydawca dopisał, że Bergow to Bergelau. Druk z 1921 roku. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### „A że rola tam licha”
+
+26 listopada 1368 roku wielki mistrz Winrich von Kniprode dał ziemię dwóm ludziom. Nazywali się Nitzche Kurczspan i Cuneke, syn Dawida. Dostali 24 [łany](https://adamzorib.github.io/czarne/slownik.html#lan): cztery w granicach miasta Chojnice i dwadzieścia w Bergelow. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Mieli za to wystawiać jednego zbrojnego. Zwykle dochodziła jeszcze danina w zbożu. Tu wielki mistrz ustąpił. „A że rola tam licha”, wystarczy korzec owsa z łanu. Na znak zwierzchności dochodził funt wosku i jeden fenig koloński albo pięć pruskich. Był jeszcze haczyk. Jeziora w granicach nadania wliczono do łanów, więc część tej ziemi leżała pod wodą. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+![„A że rola tam licha”](assets/przywilej1368.webp)
+
+Dokument wielkiego mistrza dla Nitzchego Kurczspana i Cunekego. Druk z 1921 roku. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Brat i siostry
+
+Pięć lat później, 9 maja 1373 roku, 27 łanów w Bergelow dostał Clawko z [Nieżywięcia](https://adamzorib.github.io/niezywiec/) „i jego rodzeństwo”. Wydawca dokumentu zauważył, że to słowo obejmuje także siostry. Domyślał się, że rodzeństwo oddało Zakonowi połowę Nieżywięcia i dostało za nią ziemię tutaj. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Danina była prawie ta sama, liczona od zasiedlonych łanów. Rola w Bergelow wciąż była licha. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+## 1454–1772 · Pięcioro właścicieli jednej wsi
+
+### Katarzyna
+
+W 1570 roku we wsi zapisanej jako „Czarnoszicze” gospodarowało pięcioro szlacheckich właścicieli. Pierwsza w spisie jest Katarzyna, wdowa po Piotrze Bogoschu. Na półtora łanu siedzieli chłopi, a trzy i pół trzymała na własny użytek. Obok niej Maciej Lebanski miał dziewięć łanów, Joachim i Bastian Lebanscy po sześć, Jan Rątki pięć. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
+
+![„Czarnoszicze”](assets/pobor1570.webp)
+
+Katarzyna, wdowa po Piotrze Bogoschu, i jej sąsiedzi w spisie podatkowym. Druk z 1911 roku. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
+
+Szlachta była tu więc drobna. Nie jeden dwór i wieś, tylko pięć małych gospodarstw obok siebie. Tak samo było dwieście lat później. W 1789 roku urzędnik w miejscu na nazwisko właściciela wpisał: „różni”. [12](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=158)
+
+### Skąd Czarniccy
+
+Wieś nazywano też Czarnicą albo Czarnicami. Od niej wziął nazwisko ród Czarnickich herbu Leliwa. Jego gałęzie używały przydomków: Bastian, Bogusz, Łabąnka i Krzątka. [9](https://polona.pl/preview/19815c4e-34c8-479b-a788-bc0562fd307a) Przypominają imię i nazwiska z 1570 roku: Bastian Lebanski, Bogosch, Rątki. Możliwe, że to potomkowie tamtych sąsiadów.
+
+### Zbór
+
+W XVI wieku część tutejszej szlachty przeszła na luteranizm. Ksiądz Panske wymienił Czarnice wśród dóbr, w których powstały wtedy zbory luterskie i odprawiano nowe nabożeństwa. [10](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) Śladu budynku nie znaleźliśmy.
+
+### Czarze
+
+Za wodą, „nad jeziorem i granicą Czarnicy”, leżała osada Czarze. Należała już do króla. W 1748 roku mieszkał tam Krystian Kin. Miał 56 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga) i dokument z 1709 roku. [11](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
+
+## 1772–1871 · Tłumacz, dezerter i jezioro
+
+### Numer 5, litera E
+
+![Wieś nad wodą](assets/mapa1800.webp)
+
+Mapa Schroettera. Bergelau leży tuż przy brzegu jeziora. [13](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+Wieś dalej dzieliła się na działy. 20 lipca 1803 roku Petronela, z domu Polszyńska, przejęła od Melchiora Janty Połczyńskiego dział numer 5, litera E. Do urzędowych ksiąg wpisano ją dopiero w 1829 roku. Nazywała się już nie Wysocka, tylko Kalkstein-Osłowska. [15](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=284)
+
+![Numer 5, litera E](assets/udzial1829.webp)
+
+Urzędowa wiadomość o tym, że dział Petroneli wpisano do ksiąg. [15](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=284)
+
+### Szabla w starej pochwie
+
+15 maja 1837 roku z pułku w Gdańsku uciekł muszkieter Karl Dickmann. Przed wojskiem mieszkał w Bergelau. List gończy opisuje go od stóp do głów: 23 i pół roku, jasne włosy, szare oczy, spiczasty, lekko garbaty nos, z przodu na podudziu rana po uderzeniu. Mówił po polsku i po niemiecku. Zabrał nową kurtkę, stare czako i szablę w starej pochwie. [16](https://www.digitale-sammlungen.de/de/view/bsb10694669?page=344)
+
+![List gończy numer 181](assets/listgonczy1837.webp)
+
+Szukano muszkietera Karla Dickmanna. Ostatnio mieszkał w Bergelau. [16](https://www.digitale-sammlungen.de/de/view/bsb10694669?page=344)
+
+### Tłumacz sądowy
+
+W 1839 roku Franciszek Strehl był tłumaczem i sekretarzem sądu w Człuchowie. „Ożeniwszy się z wdową po Kalksteinie Osłowskim, wyprowadził się z Człuchowa i objął dobra żony Czarnice”, zapisał ksiądz Kościński. [17](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Czy była to Petronela, nie wiemy. W 1839 roku miałaby ponad pięćdziesiąt lat.
+
+### Jedenasta rano, 10 lipca 1844 roku
+
+Johann Orlikowski z Bergelau miał służyć najpierw w wojsku pruskim, potem w rosyjskim. Od 1815 roku nie dał znaku życia. Ojciec zmarł w 1822 roku. Po dwudziestu ośmiu latach sąd ogłosił w gazecie, że czeka na niego 10 lipca 1844 roku o jedenastej. Jeśli się nie zgłosi, zostanie uznany za zmarłego. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS029448_85162413)
+
+### Jezioro znika
+
+Na mapie z około 1800 roku wieś leży tuż nad jeziorem. [13](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) 29 marca 1871 roku ogłoszono, że właściciel majątku, Strehl, chce osuszyć dwa jeziora. Jedno nazywało się po prostu Bergelauer Dorfsee, jezioro wiejskie. Trzecie, Wengorszin, miało opaść. [21](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=334)
+
+![Dwa jeziora do osuszenia](assets/jeziora1871.webp)
+
+Ogłoszenie rejencji z 29 marca. Czas na sprzeciw już minął. Spóźnieni mieli sześć tygodni, by prosić o przywrócenie terminu. [21](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=334)
+
+Na mapie z 1940 roku przy wsi nie ma już wody. Jest mokra łąka pocięta rowami. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) Kiedy woda zeszła, nie wiemy. Drugie jezioro z ogłoszenia istniało najpewniej jeszcze w 1887 roku. Botanicy znaleźli wtedy koło wsi „See Gollaczin”, a w nim białe grzybienie. [58](https://www.digitale-sammlungen.de/en/view/bsb11521546?page=101) Trzecie jezioro zostało. W 1949 roku dostało polską nazwę Węgorsko. [59](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406149/page/n3/mode/1up)
+
+### Mało tutejszych
+
+W grudniu 1871 roku w dwudziestu domach mieszkało 250 osób, w tym czternaście w karczmie Katharinchenkrug, dziś w Katarzynkach. Tylko 95 z nich urodziło się na miejscu. Czytać i pisać umiały 43 osoby, 127 nie umiało. [23](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Szkoły we wsi nie było, dzieci należały do szkoły w [Polnicy](https://adamzorib.github.io/polnica/). [20](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up)
+
+## 1871–1918 · Dom, który poszedł pod młotek
+
+### Ozdoby dla kościoła
+
+W sierpniu 1871 roku pani Strehl z Bergelau i pani Koczorowska z Chojnic „zaopatrzyły kościół gimnazyalny w różne ozdoby”. [22](https://polona.pl/preview/51b4bcff-a7c7-4f01-a8a9-b424858b9ed7) Kościół stał w Chojnicach. Strehlowie czuli się Polakami. [27](https://polona.pl/preview/9eae6d06-1975-42b7-9ca9-bbd6726e4cae)
+
+### Dwaj bracia
+
+1 stycznia 1887 roku w Czarnicach urodził się Mieczysław Strehl, syn Władysława, właściciela majątku. 6 sierpnia 1891 roku przyszedł na świat jego brat Leon. [27](https://polona.pl/preview/9eae6d06-1975-42b7-9ca9-bbd6726e4cae) [25](https://pl.wikipedia.org/wiki/Leon_Strehl) Wiosną następnego roku gazeta zapowiedziała, że 13 maja majątek Strehlów, 3529 mórg, pójdzie pod młotek. [28](https://archive.org/details/kpbc.umk.pl.KM_01427_1892_081_155983) Leon miał wtedy dziewięć miesięcy.
+
+### Ksiądz
+
+Mieczysław poszedł do szkoły w Poznaniu. Należał do tajnych kółek, w których uczniowie poznawali polską historię, i pisał do „Gazetki dla Dzieci”. Został księdzem. 2 stycznia 1919 roku mówił kazanie, gdy Gostyń przechodził w polskie ręce, a potem był kapelanem powstańców wielkopolskich. [27](https://polona.pl/preview/9eae6d06-1975-42b7-9ca9-bbd6726e4cae)
+
+![Ksiądz Mieczysław Strehl](assets/ksiadzstrehl1936.webp)
+
+Portret z „Dziennika Kujawskiego” na dwudziestopięciolecie kapłaństwa. [27](https://polona.pl/preview/9eae6d06-1975-42b7-9ca9-bbd6726e4cae)
+
+### Doktor „Feliks”
+
+Leon został lekarzem wojskowym. Był lekarzem w powstaniu wielkopolskim i w trzecim śląskim. W czasie okupacji kierował służbą sanitarną Armii Krajowej. Miał pseudonim „Feliks”. 14 sierpnia 1944 roku, w czasie Powstania Warszawskiego, zorganizował ewakuację około dwustu rannych ze Szpitala Maltańskiego. Zmarł w Warszawie w 1960 roku. [25](https://pl.wikipedia.org/wiki/Leon_Strehl) [26](https://archive.org/details/encyklopediawars0000vari)
+
+![Tablica w Toruniu](assets/strehltablicatorun.webp)
+
+Po prawej tablica Leona Strehla. Fot. Piotr Kożurno, CC BY-SA 4.0, Wikimedia Commons. [56](https://commons.wikimedia.org/wiki/File:Tablice_pamiatkowe_Zygmunt_Gilewicz_Leon_Strehl_Toruń.jpg)
+
+### Pięciu wyborców
+
+Po wyborach w 1893 roku ktoś poskarżył się, że w Bergelau nie ogłoszono terminu i dlatego nikt nie głosował. Komisja sejmowa sprawdziła listy. Głosowało pięciu: rolnik Rotzoll, inspektor Wirth, robotnik Dommer, owczarz Günther i ogrodnik Hoffmann. Skargę odrzucono. [30](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
+
+![Kto głosował](assets/wybory1894.webp)
+
+Druk sejmowy: rolnik, inspektor, robotnik, owczarz i ogrodnik. [30](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
+
+### Obora na trzysta stóp
+
+17 maja 1894 roku po południu przyszła burza. Piorun trafił w oborę majątku. Była długa na trzysta stóp, prawie sto metrów, i kryta słomą. „W kilka minut stała w jasnych płomieniach”. Spłonęło 350 owiec, około czterdziestu sztuk bydła, wszystkie konie i źrebięta. Świnie udusił dym. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72253694)
+
+![„W kilka minut stała w jasnych płomieniach”](assets/piorun1894.webp)
+
+Wiadomość z Człuchowa w gazecie z Torunia. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72253694)
+
+### Z rąk do rąk
+
+Majątek należał już wtedy najpewniej do ziemstwa, czyli banku właścicieli ziemskich. Na 4 kwietnia 1895 roku bank wyznaczył przetarg. Kto chciał licytować, musiał wpłacić dziesięć tysięcy marek. [31](https://archive.org/details/pbc.gda.pl.Nr_012_76216) W lipcu kupił go kupiec Moses z Lidzbarka Welskiego. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_164_158561) Potem miał go Rakow, który w 1902 roku zbankrutował. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357048) W październiku 1909 roku od majątku odłączono ponad trzysta hektarów, jedną trzecią, i dodano do lasu państwowego. [40](https://polona.pl/preview/838bf105-d4b1-4ef6-b20e-5a5a75ac2584) [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) Resztę miał w 1913 roku Schütz. [41](https://archive.org/details/ThalackersGartenbesitzer)
+
+### Stangret z Bergelau
+
+We wrześniu 1897 roku pod Chojnicami zabito pocztyliona Fritza. Tę sprawę opisuje [kronika Nieżywięcia](https://adamzorib.github.io/niezywiec/#poczta). Gazeta przypomniała wtedy, że wcześniej ktoś próbował napaść gospodarza z Polnicy i stangreta z Bergelau. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_221_264740)
+
+### Bliżej do kościoła
+
+Kościół katolicki dla wsi był w [Przechlewie](https://adamzorib.github.io/przechlewo/). 26 marca 1905 roku biskup przywrócił parafię w [Kiełpinie](https://adamzorib.github.io/kielpin/) i dołączył do niej Czarnice. [38](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+![Czarnica (Bergelau)](assets/parafia1905.webp)
+
+Ksiądz Kościński o podziale parafii w Przechlewie. Druk z 1909 roku. [38](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+## 1918–1945 · Zagrody zamiast dworu
+
+### Podział majątku
+
+Po 1924 roku ziemia dworska przeszła w większości w ręce drobnych gospodarzy. W 1929 roku do gminy włączono też większość obwodu leśnego Hohenkamp, razem z osadami takimi jak Czarze i Ottoshof. [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) W 1925 roku mieszkało tu 209 osób, w 1933 już 314, ale na większym obszarze. [43](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) Na mapie z 1940 roku nowe zagrody stoją rozrzucone przy drogach na południe od wsi. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
+
+### Szkoła
+
+W 1927 roku wieś miała już własną szkołę, katolicką, z dwiema klasami. Uczyło się w niej siedemdziesięcioro dzieci, w tym trzynaścioro ewangelickich. Nauczycieli było dwóch. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
+
+### Rok 1945
+
+Nie znaleźliśmy relacji o tym, co działo się tu na początku 1945 roku, co stało się z mieszkańcami i czy przetrwał dwór. Jeśli ktoś ją ma, prosimy o wiadomość.
+
+## Od 1945 · Wspólny stół
+
+### Nowi mieszkańcy, stara nazwa
+
+We wrześniu 1947 roku w Czarnoszycach mieszkało dwadzieścia siedem rodzin polskich i jedna ukraińska. [46](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Nazwę ustalono urzędowo. [3](https://polona.pl/preview/f8380144-263e-4c73-aae8-f0f68e28eb9f) Brzmi prawie tak jak „Czarnoszicze” z 1570 roku.
+
+![Bergelau, czyli Czarnoszyce](assets/nazwa1948.webp)
+
+Urzędowy spis nowych nazw. [2](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
+
+W 1953 roku chłopi z Czarnoszyc założyli spółdzielnię produkcyjną. Gazeta podała to w jednym zdaniu z wiadomością o [Prusinowie](https://adamzorib.github.io/prusinowo/). [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3796)
+
+### Dwaj podczaszowie
+
+W czerwcu 1966 roku wieś świętowała Tysiąclecie Polski. Miało być pod lipami, ale bano się deszczu. Usiedli więc w świetlicy, którą otwarto tego samego dnia. Dwadzieścia trzy rodziny zasiadły do wspólnej uczty. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66246)
+
+O 14.30 młodzież ze sztandarami stanęła przed domem sołtysa Cajtela. Z orkiestrą przeszli na drugi koniec wsi. Ojcowie rodzin złożyli się na jedzenie, gospodynie upiekły mięso. Edmund Kloskowski, dawny nauczyciel, mówił o historii Czarnoszyc i o sławnych Polakach, którzy stąd pochodzili. Miodówkę „do kubków biesiadnych nalewali dwaj podczaszowie”. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66246)
+
+### Ile je koń
+
+Jan Cajtel miał dwanaście hektarów i wszystko liczył. Obliczył też konia. Zjadał dwie tony zboża rocznie. Za tyle samo kółko rolnicze mogło zrobić maszynami wszystkie najważniejsze prace w polu. Rok wcześniej przestał trzymać dwa konie. Został mu jeden. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693)
+
+Zapisywał każdy wydatek, sam robił pustaki i budował garaż na samochód. Zbierał po trzy tony zboża z hektara. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693) W pierwszym kwartale 1973 roku najwięcej mleka spośród rolników powiatu sprzedał Robert Blank, też z Czarnoszyc. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72682) We wrześniu 1983 roku gazeta podała, że Antoni Cajtel został młodzieżowym mistrzem w hodowli świń na mięso. Konkurs dotyczył 1982 roku. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3829)
+
+### Przystanek
+
+W marcu 1986 roku gazeta chwaliła wsie, których mieszkańcy sami biorą się do pracy. W Czarnoszycach zbudowali przystanek autobusowy i remontowali świetlicę. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3590)
+
+### Pięćdziesiąt złotych od prezydenta
+
+Ignacy Borzyszkowski był siódmym synem. Przed wojną mieszkał z rodzicami w Zielonej Hucie koło Konarzyn. Gospodarstwo w Czarnoszycach kupił w 1963 roku. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556) W Polsce honorowym ojcem chrzestnym siódmego syna mógł wtedy zostać sam prezydent Ignacy Mościcki. W 1938 roku rodzice chłopca dostali czerwoną książeczkę oszczędnościową z orłem. Było na niej pięćdziesiąt złotych. „Można było wtedy kupić dwie krowy”, pisała po latach gazeta. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556)
+
+Pieniądze wolno było wypłacić dopiero po sześciu latach. W marcu 1939 roku dopisano 1,31 złotego odsetek. Potem przyszła wojna. „Próbowałem za komuny, nic nie wyszło”, mówił Borzyszkowski w 2003 roku. Książeczkę trzymał ze starymi zdjęciami. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556)
+
+### Dziś
+
+Na przełomie maja i czerwca 2009 roku na boisku w Czarnoszycach odprawiono mszę i świętowano gminne Zielone Świątki. Osiemnaście kół gospodyń przygotowało sałatki. Jury nagrodziło wszystkie. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82358) W 2021 roku wieś miała 125 mieszkańców. [1](https://www.polskawliczbach.pl/wies_Czarnoszyce)
+
+![Bocianie gniazdo](assets/wiesbocian2025.webp)
+
+Ulica w Czarnoszycach, 26 czerwca 2025 roku. Fot. Gdaniec, CC BY-SA 4.0, Wikimedia Commons. [55](https://commons.wikimedia.org/wiki/File:Czarnoszyce,_bocianie_gniazdo_1430.jpg)
+
+## Kalendarium
+
+Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**5 IV 1352** — Najstarsza znana wzmianka, „Bergow”. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**26 XI 1368** — Dwadzieścia łanów i korzec owsa. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**9 V 1373** — 27 łanów dla rodzeństwa z Nieżywięcia. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**1570** — Wdowa Bogosch i czterej sąsiedzi. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
+
+**1748** — Krystian Kin ma w Czarzu 56 mórg, za prawem z 1709 roku. [11](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
+
+**1789** — Właściciele: „różni”. 14 dymów. [12](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=158)
+
+**20 VII 1803** — Petronela przejmuje dział numer 5, litera E. [15](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=284)
+
+**15 V 1837** — Ucieka muszkieter Karl Dickmann. [16](https://www.digitale-sammlungen.de/de/view/bsb10694669?page=344)
+
+**1839** — Franciszek Strehl jest tłumaczem sądowym w Człuchowie. Potem obejmie dobra żony. [17](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
+
+**10 VII 1844** — Sąd czeka na Johanna Orlikowskiego. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS029448_85162413)
+
+**29 III 1871** — Ogłoszenie o osuszeniu jezior. [21](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=334)
+
+**1 XII 1871** — 250 osób w dwudziestu domach. [23](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
+
+**1 I 1887** — Rodzi się Mieczysław Strehl. [27](https://polona.pl/preview/9eae6d06-1975-42b7-9ca9-bbd6726e4cae)
+
+**6 VIII 1891** — Rodzi się Leon Strehl. [25](https://pl.wikipedia.org/wiki/Leon_Strehl)
+
+**13 V 1892** — Majątek Strehlów ma pójść pod młotek. [28](https://archive.org/details/kpbc.umk.pl.KM_01427_1892_081_155983)
+
+**1893** — Pięciu wyborców z Bergelau. [30](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
+
+**17 V 1894** — Piorun pali oborę. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72253694)
+
+**VII 1895** — Majątek kupuje Moses. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_164_158561)
+
+**IX 1897** — Gazeta o próbie napadu na stangreta. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_221_264740)
+
+**IV 1902** — Upadłość Rakowa. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357048)
+
+**26 III 1905** — Wieś przechodzi do parafii w Kiełpinie. [38](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+**1924** — Ziemię dworską przejmują drobni gospodarze. [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
+
+**1 V 1927** — Siedemdziesięcioro uczniów. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
+
+**14 VIII 1944** — Leon Strehl organizuje ewakuację rannych ze szpitala. [25](https://pl.wikipedia.org/wiki/Leon_Strehl)
+
+**14 IX 1947** — 27 rodzin polskich i jedna ukraińska. [46](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+**1953** — Powstaje spółdzielnia. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3796)
+
+**VI 1966** — Otwarcie świetlicy i wspólna uczta. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66246)
+
+**27 VII 1967** — Gazeta opisuje gospodarstwo Jana Cajtela. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693)
+
+**I–III 1973** — Robert Blank sprzedaje najwięcej mleka w powiecie. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72682)
+
+**III 1986** — Gazeta chwali nowy przystanek. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3590)
+
+**30 V 2003** — Gazeta o chrześniaku prezydenta. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556)
+
+**2009** — Gminne Zielone Świątki na boisku. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82358)
+
+## Liczby, nazwy, osoby
+
+### Ile osób mieszkało w Czarnoszycach?
+
+*Mieszkańcy wsi z dworem*
+
+| Rok | Osoby | Co policzono |
+|---|---|---|
+| 1821 | 89 | [14](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=103) |
+| 1845 | 118 | 17 domów. [19](https://www.digitale-sammlungen.de/de/view/bsb11416179?page=460) |
+| 1867 | 241 | [23](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1871 | 250 | 87 ewangelików i 163 katolików. [23](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1885 | 258 | 68 ewangelików i 190 katolików. [24](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) |
+| 1895 | 201 | 18 domów. [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) |
+| 1905 | 213 | [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
+| 1910 | 203 | [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
+| 1925 | 209 | [43](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 314 | Po podziale dworu, już z osadami leśnymi, które dołączono w 1929 roku. [43](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) |
+| 1939 | 317 | 71 gospodarstw domowych. [43](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) |
+| 2021 | 125 | Spis powszechny. [1](https://www.polskawliczbach.pl/wies_Czarnoszyce) |
+
+### Imiona i nazwiska
+
+**Nitzche Kurczspan i Cuneke** — dostali dwadzieścia łanów w 1368 roku
+
+**Clawko z Nieżywięcia** — z rodzeństwem, 1373 rok
+
+**Katarzyna Bogosch** — wdowa, 1570 rok
+
+**Maciej, Joachim i Bastian Lebanscy, Jan Rątki** — właściciele, 1570 rok
+
+**Krystian Kin** — mieszkał w Czarzu, 1748 rok
+
+**Petronela Kalkstein-Osłowska** — właścicielka działu, 1803 i 1829 rok
+
+**Melchior Janta Połczyński** — poprzedni właściciel działu
+
+**Karl Dickmann** — dezerter z 1837 roku
+
+**Franciszek Strehl** — tłumacz sądowy, potem dziedzic
+
+**Johann Orlikowski** — żołnierz zaginiony od 1815 roku
+
+**Władysław Strehl** — właściciel majątku
+
+**Mieczysław Strehl** — ksiądz, kapelan powstańców
+
+**Leon Strehl** — lekarz, pseudonim „Feliks”
+
+**Rotzoll, Wirth, Dommer, Günther i Hoffmann** — wyborcy z 1893 roku
+
+**Moses, Rakow i Schütz** — kolejni właściciele majątku
+
+**Edmund Kloskowski** — nauczyciel, badał dzieje wsi
+
+**Jan Cajtel** — rolnik, 1967 rok
+
+**Robert Blank i Antoni Cajtel** — nagradzani rolnicy
+
+**Ignacy Borzyszkowski** — chrześniak prezydenta Mościckiego
+
+### Gdzie szukać śladów rodziny?
+
+Szukaj zestawu *Bergelau, Kreis Schlochau*. Uważaj na drugie Bergelau, w powiecie Flatow koło Lędyczka. [14](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=103) W polskich pismach wieś nazywała się Czarnoszicze, Czarnica i Czarnice. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up) [11](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) [4](https://polona.pl/preview/f72f674a-f252-4d2c-bc95-830d3123d7cb)
+
+W 1910 roku urząd stanu cywilnego był w Polnicy (*Standesamt Pollnitz*), parafia ewangelicka w Chojnicach, a katolicka w Kiełpinie. [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Przed 1905 rokiem katolicy należeli do Przechlewa. [38](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [57](https://adamzorib.github.io/czarne/przodkowie.html)
+
+### Co warto odnaleźć w domowych zbiorach?
+
+Zdjęcie dworu. Zdjęcia z uczty w świetlicy w 1966 roku. Rozdział o Czarnoszycach, który Edmund Kloskowski napisał do „Dziejów ziemi człuchowskiej”. Czerwoną książeczkę oszczędnościową z 1938 roku.
+
+## Mapa okolicy
+
+Dotknij punktu na mapie, aby poznać jego związek z Czarnoszycami. Możesz przełączać polskie i niemieckie podpisy.
+
+### Czarnoszyce (Bergelau)
+
+Wieś przy skrzyżowaniu dróg. Na zachód od niej jest mokra łąka z rowami, w miejscu dawnego jeziora. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) [21](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=334)
+
+### Polnica (Pollnitz)
+
+Tu był urząd dla kilku wsi, a wcześniej także szkoła, do której należały dzieci z Bergelau. [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [20](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up)
+
+### Kiełpin (Woltersdorf)
+
+Od 1905 roku tu była parafia katolicka wsi. Podobnie zapisano w 1570 roku. [38](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
+
+### Jezioro Wengorszin (Wengorszin-See)
+
+Miało opaść, kiedy osuszano dwa sąsiednie jeziora. Zostało. [21](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=334) [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
+
+### Ottoshof (Ottoshof)
+
+Tędy, przez Ottoshof do Bergelau, biegnie wał ziemi usypany przez lodowiec. [35](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n267/mode/1up)
+
+### Hohenkamp (Hohenkamp)
+
+W 1909 roku część ziemi z Bergelau przyłączono do tutejszych lasów. [40](https://polona.pl/preview/838bf105-d4b1-4ef6-b20e-5a5a75ac2584)
+
+**Kroniki okolicy** [Polnica](https://adamzorib.github.io/polnica/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+
+## Spacer od nowych zagród do jeziora
+
+Mapa z 1940 roku. Zaczynamy na południu, przechodzimy przez wieś i idziemy brzegiem dawnego jeziora.
+
+### Zagrody przy drodze (Gehöfte)
+
+Gospodarstwa rozrzucone na południe od wsi, zapewne z podziału dworu. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
+
+### Środek wsi (Bergelau)
+
+Domy stoją ciasno przy jednej ulicy. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
+
+### Droga do lasu (Weg nach Konitz)
+
+Tędy wychodziło się na wschód, w stronę miejskiego lasu Chojnic. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) [13](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+### Dawne jezioro (Dorfsee)
+
+Mokra łąka z rowami. Około 1800 roku była tu najpewniej woda. [13](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
+
+### Czarze (Czarsen)
+
+Osada „nad jeziorem i granicą Czarnicy”. [11](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
+
+### Jezioro Wengorszin (Wengorszin-See)
+
+W 1871 roku miało opaść. Na mapie z 1940 roku nadal tu jest. [21](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=334) [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
+
+## Bergelau im Kreis Schlochau
+
+Czarnoszyce, bis 1945 Bergelau, ist ein kleines Dorf zwischen Schlochau und Konitz. Es ist nicht mit Bergelau im Kreis Flatow zu verwechseln. [14](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=103) 1352 wird es als „Bergow“ erwähnt. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1368 verlieh Winrich von Kniprode hier zwanzig Hufen. „Went der acker do geringe ist“, genügte ihm ein Scheffel Hafer von der Hufe. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Später teilten sich mehrere adlige Familien das Dorf. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up) [12](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=158) 1871 wollte der Gutsbesitzer Strehl den Dorfsee entwässern lassen. Auf der Karte von 1940 ist dort eine nasse Wiese. [21](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=334) [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) Aus dieser Familie stammten der Priester Mieczysław Strehl und der Arzt Leon Strehl, 1944 Sanitätschef der polnischen Heimatarmee. [27](https://polona.pl/preview/9eae6d06-1975-42b7-9ca9-bbd6726e4cae) [25](https://pl.wikipedia.org/wiki/Leon_Strehl) Am 17. Mai 1894 traf ein Blitz den Viehstall des Gutes. 350 Schafe, etwa vierzig Rinder und alle Pferde verbrannten. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72253694)
+
+Einwohner: 250 im Jahr 1871, 203 im Jahr 1910, 317 im Jahr 1939. [23](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [43](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+
+Zur Familienforschung: Standesamt Pollnitz, evangelische Pfarrei Konitz, katholische Pfarrei Woltersdorf, vor 1905 Prechlau. [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [38](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Über das Jahr 1945 fehlen uns Berichte.
+
+## Źródła i opracowania
+
+Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
+
+1. [Polska w liczbach: wieś Czarnoszyce, za spisem GUS z 2021 roku](https://www.polskawliczbach.pl/wies_Czarnoszyce) · PL  
+   125 mieszkańców w 2021 r., odległości do sąsiednich wsi i miast. — Sprawdzono ze źródłem · XII 2026
+
+2. [„Szczeciński Dziennik Wojewódzki” nr 13, 5 VIII 1948, poz. 103](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) · PL  
+   S. 181 (obraz 17): gromada Czarnoszyce, dawniej Bergelau, z osiedlami Czarze, Katarzynki, Rogoźnica Stara i Nowa. — Odczyt ze skanu · XII 2026
+
+3. [„Szczeciński Dziennik Wojewódzki” nr 8, 27 V 1947](https://polona.pl/preview/f8380144-263e-4c73-aae8-f0f68e28eb9f) · PL  
+   Obraz 2: „Czarnoszyce, -yc, czarnoszycki”, powiat człuchowski, dawniej Bergelau. — Tekst rozpoznany maszynowo · XII 2026
+
+4. [Słownik geograficzny Królestwa Polskiego, t. I, 1880](https://polona.pl/preview/f72f674a-f252-4d2c-bc95-830d3123d7cb) · PL  
+   S. 747 (obraz 755): „Czarnice, niem. Bergelau, wś i ryc. dobra w pow. człuchowskim”, nad jeziorem. — Odczyt ze skanu · XII 2026
+
+5. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 36](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
+   S. 50–51 (obrazy 72–73): pole dla mieszkańców Brzeźna, 5 IV 1352; granica dotyka wsi „Bergow”. Przypis wydawcy: „Bergow heißt sonst Bergelau”. — Odczyt ze skanu · XII 2026
+
+6. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 91](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 106 (obraz 128): Winrich von Kniprode daje Nitzche Kurczspanowi i Cunekemu 24 łany, z tego 20 w „Bergelow”, 26 XI 1368. — Odczyt ze skanu · XII 2026
+
+7. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 96 z uwagą wydawcy](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 111–112 (obrazy 133–134): 27 łanów w „Bergelow” dla Clawkona z Nieżywięcia i jego rodzeństwa, 9 V 1373. — Odczyt ze skanu · XII 2026
+
+8. [I. T. Baranowski (wyd.), Prusy Królewskie, cz. I, Źródła dziejowe XXIII, 1911: rejestr poborowy 1570](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up) · ŁAC  
+   S. 228 i 229: „Czarnoszicze ad parochiam Colpin”, pięcioro szlacheckich płatników. S. 228 obejrzana, s. 229 z tekstu maszynowego. — Odczyt ze skanu · XII 2026
+
+9. [Rody ziem pruskich, 1927](https://polona.pl/preview/19815c4e-34c8-479b-a788-bc0562fd307a) · PL  
+   S. 123–124 (obrazy 133–134): „Bergelau — Czarnice, człuch. p. Kiełpin”; właściciele z lat 1570, 1648, 1682 i 1720–1796; gniazdo Czarnickich herbu Leliwa odmienna. — Odczyt ze skanu · XII 2026
+
+10. [P. Panske, Chojnice i Człuchowo w czasach tak zwanej reformacji, 1925](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) · PL  
+   S. 22 (obraz 24): wśród dóbr, w których odprawiano „nowe nabożeństwa”, Czarnice (Bergelau). — Odczyt ze skanu · XII 2026
+
+11. [Inwentarz starostwa człuchowskiego, 1748, wyd. K. Kościński, Roczniki TNT 11, 1904](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) · PL  
+   S. 223 (obraz 233), nr 34: „Czarze nad jeziorem i granicą Czarnicy”, 56 mórg, Krystyan Kin, prawo z 1709 r. — Odczyt ze skanu · XII 2026
+
+12. [J. F. Goldbeck, Vollständige Topographie des Königreichs Preussen, cz. II, Marienwerder 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=158) · DE  
+   S. 10: „Bergelau od. Czarnice, Adel. Dorf”, 14 dymów, parafia Prechlau, „Verschiedene Besitzer”. — Odczyt ze skanu · XII 2026
+
+13. [F. L. von Schroetter, Karte von Ost-Preussen nebst Preussisch-Litthauen und West-Preussen, ark. XIV, pomiar 1796–1802](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
+   Bergelau tuż przy jeziorze, za wodą Czarsen; na wschodzie las miejski Chojnic i Hülffe. — Odczyt ze skanu · XII 2026
+
+14. [A. A. Mützell, Neues Topographisch-statistisch-geographisches Wörterbuch des Preussischen Staats, t. I, 1821](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=103) · DE  
+   S. 91, nr 1636: Bergelau, powiat Schlochau, 89 dusz; nr 1635 to inne Bergelau, w powiecie Flatow, 71 dusz. — Odczyt ze skanu · XII 2026
+
+15. [Preußische Provinzial-Blätter, t. 2, 1829](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=284) · DE  
+   „Bergelau Nr. 5. Lit. E.”: Petronella v. Wyßocka, zamężna v. Kalkstein Oslowska, od Melchiora v. Janta Polczyńskiego. — Odczyt ze skanu · XII 2026
+
+16. [Amtsblatt der Königlichen Regierung zu Danzig, 1837](https://www.digitale-sammlungen.de/de/view/bsb10694669?page=344) · DE  
+   List gończy nr 181 z 24 V 1837: muszkieter Karl Dickmann, ostatnio w Bergelau. — Odczyt ze skanu · XII 2026
+
+17. [K. Kościński, Miasto i parafia Człuchów, Roczniki TNT 14, 1907](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) · PL  
+   S. 152–153 (obrazy 158–159), pod 1839 r.: Franciszek Strehl, tłumacz sądowy, żeni się z wdową po Kalksteinie Osłowskim i obejmuje jej dobra. — Odczyt ze skanu · XII 2026
+
+18. [„Intelligenz-Blatt für den Bezirk der Königlichen Regierung zu Danzig”, 1844](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS029448_85162413) · DE  
+   Wezwanie nr 63 z 31 VIII 1843: Johann v. Orlikowski z Bergelau, żołnierz pruski, potem rosyjski, zaginiony od 1815 r. — Tekst rozpoznany maszynowo · XII 2026
+
+19. [Topographisch-statistisch-historisches Lexikon von Deutschland, 1845](https://www.digitale-sammlungen.de/de/view/bsb11416179?page=460) · DE  
+   Bergelau: wieś, 118 mieszkańców, 17 domów, własność szlachecka. — Tekst rozpoznany maszynowo · XII 2026
+
+20. [Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up) · DE  
+   S. 126–127, nr 14: wieś i dobra rycerskie, 3531,22 morgi, 35 budynków, 223 mieszkańców. — Odczyt ze skanu · XII 2026
+
+21. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1871, s. 72](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=334) · DE  
+   29 III 1871: osuszenie dwóch jezior Strehla w Bergelau i obniżenie jeziora Wengerszyn. — Odczyt ze skanu · XII 2026
+
+22. [„Pielgrzym”, pismo religijne dla ludu, nr 32, 10 VIII 1871](https://polona.pl/preview/51b4bcff-a7c7-4f01-a8a9-b424858b9ed7) · PL  
+   S. 255 (obraz 7): pani Strehl z Bergelau ozdabia z panią Koczorowską kościół gimnazjalny w Chojnicach. — Odczyt ze skanu · XII 2026
+
+23. [Die Gemeinden und Gutsbezirke der Provinz Preussen, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
+   S. 486–487, nr 101: domy, rodziny, wyznania, pismo; liczba z 1867 r. — Odczyt ze skanu · XII 2026
+
+24. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) · DE  
+   S. 162–163, nr 87. — Odczyt ze skanu · XII 2026
+
+25. [Leon Strehl, hasło w Wikipedii](https://pl.wikipedia.org/wiki/Leon_Strehl) · PL  
+   Ur. 6 VIII 1891 w majątku Czarnoszyce; lekarz, pułkownik, szef sanitarny AK. — Opracowanie wtórne · odczyt XII 2026
+
+26. [Encyklopedia Warszawy, hasło „Strehl Leon Kazimierz”](https://archive.org/details/encyklopediawars0000vari) · PL  
+   „6 VIII 1891 Czarnoszyce, powiat Człuchów – 1 IX 1960 Warszawa”. — Tekst rozpoznany maszynowo · XII 2026
+
+27. [„Dziennik Kujawski” nr 17, 22 I 1936: „25-lecie pracy kapłańskiej”](https://polona.pl/preview/9eae6d06-1975-42b7-9ca9-bbd6726e4cae) · PL  
+   Obraz 3: życiorys i portret ks. Mieczysława Strehla, ur. 1 I 1887 w „(Bergelau) Czarnicach”. — Odczyt ze skanu · XII 2026
+
+28. [„Thorner Presse” nr 81, 1892](https://archive.org/details/kpbc.umk.pl.KM_01427_1892_081_155983) · DE  
+   Zapowiedź licytacji „Strehl’sche Gut in Bergelau bei Schlochau” w maju. — Tekst rozpoznany maszynowo · XII 2026
+
+29. [„Thorner Ostdeutsche Zeitung” nr 116, 22 V 1894](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72253694) · DE  
+   Obraz n1, wiadomość z Człuchowa z 18 V: obora długa na 300 stóp, kryta słomą, 350 owiec, ok. 40 sztuk bydła, wszystkie konie. — Odczyt ze skanu · XII 2026
+
+30. [Haus der Abgeordneten, Aktenstück nr 85, 1894, s. 1475](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775) · DE  
+   Skarga 13b na wybory w okręgu Woltersdorf; nazwiska i zawody pięciu głosujących z Bergelau. — Odczyt ze skanu · XII 2026
+
+31. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1895, nr 6 i 12](https://archive.org/details/pbc.gda.pl.Nr_012_76216) · DE  
+   „Gutsverkauf”, ogłoszenie z 22 I 1895: Bergelau należy do Westpreußische Landschaft; przetarg 4 kwietnia, 960,5 ha, kaucja 10 000 marek. — Tekst rozpoznany maszynowo · XII 2026
+
+32. [„Thorner Presse” nr 164, VII 1895](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_164_158561) · DE  
+   Kupiec J. Moses z Lautenburga kupił Bergelau, 4000 mórg, od dyrekcji ziemstwa kredytowego. — Tekst rozpoznany maszynowo · XII 2026
+
+33. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) · DE  
+   S. 160–161, nr 87. — Odczyt ze skanu · XII 2026
+
+34. [„Der Gesellige”, Grudziądz, nr 221, 21 IX 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_221_264740) · DE  
+   Próby napadu na gospodarza z Pollnitz i stangreta z Bergelau przed zabójstwem pocztyliona. — Tekst rozpoznany maszynowo · XII 2026
+
+35. [G. Maas, Ueber Endmoränen in Westpreussen, Jahrbuch der Königlich Preußischen Geologischen Landesanstalt 21, 1900 (druk 1901)](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n267/mode/1up) · DE  
+   S. 111–112: morena czołowa ciągnie się przez Ottoshof do Bergelau. — Odczyt ze skanu · XII 2026
+
+36. [„Thorner Ostdeutsche Zeitung” nr 88, 16 IV 1902](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357048) · DE  
+   Upadłość właściciela dóbr O. Rakowa w Bergelau; zarządcą kupiec Krog. — Tekst rozpoznany maszynowo · XII 2026
+
+37. [Gemeindelexikon für das Königreich Preußen, zesz. II, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) · DE  
+   S. 114–115, nr 92: wyznania i języki. — Odczyt ze skanu · XII 2026
+
+38. [K. Kościński, Parafia przechlewska w powiecie człuchowskim, Roczniki TNT 16, 1909](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) · PL  
+   S. 72 (obraz 78): dekret z 26 III 1905 odłącza Czarnicę (Bergelau) od Przechlewa. — Odczyt ze skanu · XII 2026
+
+39. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) · DE  
+   S. 54–55, nr 92. — Odczyt ze skanu · XII 2026
+
+40. [Amts-Blatt der Königlichen Regierung zu Marienwerder, R. 100, nr 3](https://polona.pl/preview/838bf105-d4b1-4ef6-b20e-5a5a75ac2584) · DE  
+   Obraz 5: decyzja z X 1909 odłącza działki od Bergelau i dołącza je do obwodu leśnego Hohenkamp. — Tekst rozpoznany maszynowo · XII 2026
+
+41. [Thalackers Adreßbuch der Gartenbesitzer, 1913](https://archive.org/details/ThalackersGartenbesitzer) · DE  
+   „Bergelau, Dom., P. Pollnitz (Wpr.). Schütz, Rittergutsbesitzer”. — Tekst rozpoznany maszynowo · XII 2026
+
+42. [M. Vollack, H. Lemke, opis gmin powiatu Schlochau, schlochau.de](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) · DE  
+   Kształt wsi, wielkość gminy, przysiółki, obwód leśny Hohenkamp. — Opracowanie wtórne · odczyt XII 2026
+
+43. [M. Rademacher, Deutsche Verwaltungsgeschichte: Kreis Schlochau](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Ludność w latach 1925, 1933 i 1939. — Opracowanie wtórne · odczyt XII 2026
+
+44. [Spis szkół ludowych w Prusach, 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up) · DE  
+   S. 70, nr 27: szkoła katolicka w Bergelau, 70 dzieci, dwóch nauczycieli. — Odczyt ze skanu · XII 2026
+
+45. [Topographische Karte 1:25 000, ark. 2270 Pollnitz, 1940](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) · MAPA  
+   Wieś, łąka z rowami po jeziorze, Czarsen, Wengorszin-See, Bergelauer Barsch-See, leśniczówka Bergelau. — Odczyt ze skanu · XII 2026
+
+46. [R. Drozd, tabela osadnictwa z 1947 r., Słupskie Studia Historyczne nr 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+   S. 237 (obraz 241): 14 IX 1947 w Czarnoszycach 27 rodzin polskich i 1 ukraińska. — Odczyt ze skanu · XII 2026
+
+47. [„Głos Pomorza”, IV 1983, rubryka „Koszaliński donosił”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3796) · PL  
+   Przypomnienie z 1953 r.: chłopi z Czarnoszyc i Prusinowa założyli spółdzielnię. — Tekst rozpoznany maszynowo · XII 2026
+
+48. [„Głos Słupski”, VI 1966, nr 145–148](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66246) · PL  
+   23 rodziny przy wspólnym stole w nowej świetlicy. — Tekst rozpoznany maszynowo · XII 2026
+
+49. [„Głos Słupski” nr 179, 27 VII 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693) · PL  
+   „Po 3 tony zboża z ha”: Jan Cajtel i rachunek za konia. — Tekst rozpoznany maszynowo · XII 2026
+
+50. [„Głos Koszaliński”, 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72682) · PL  
+   Robert Blank: najwięcej mleka w powiecie człuchowskim. — Tekst rozpoznany maszynowo · XII 2026
+
+51. [„Głos Pomorza” nr 231, 30 IX 1983](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3829) · PL  
+   S. 7: Antoni Cajtel młodzieżowym mistrzem w produkcji żywca wieprzowego za 1982 rok. — Tekst rozpoznany maszynowo · XII 2026
+
+52. [„Głos Pomorza” nr 70, 24 III 1986](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3590) · PL  
+   Czyn społeczny: przystanek autobusowy i remont świetlicy. — Tekst rozpoznany maszynowo · XII 2026
+
+53. [„Dziennik Bałtycki”, dodatek „Dziennik Człuchowski”, 30 V 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556) · PL  
+   „380 chrześniaków prezydenta”: książeczka PKO na 50 zł z 1938 r. — Tekst rozpoznany maszynowo · XII 2026
+
+54. [„Dziennik Bałtycki”, dodatek „Dziennik Człuchowski”, VI 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82358) · PL  
+   Gminne Zielone Święta: msza na boisku, potrawy 18 kół gospodyń. — Tekst rozpoznany maszynowo · XII 2026
+
+55. [Fot. Gdaniec, Wikimedia Commons, 26 VI 2025, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Czarnoszyce,_bocianie_gniazdo_1430.jpg) · PL  
+   Ulica wsi, stary dom i bocianie gniazdo na słupie. — Sprawdzono ze źródłem · XII 2026
+
+56. [Fot. Piotr Kożurno, Wikimedia Commons, 14 XI 2015, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Tablice_pamiatkowe_Zygmunt_Gilewicz_Leon_Strehl_Toruń.jpg) · PL  
+   Tablica Leona Strehla na przychodni wojskowej w Toruniu. — Sprawdzono ze źródłem · XII 2026
+
+57. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+   Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+58. [R. Caspary, sprawozdanie z badania jezior powiatu człuchowskiego w 1887 roku, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg](https://www.digitale-sammlungen.de/en/view/bsb11521546?page=101) · DE  
+   8 VIII 1887: jezioro Wengorszin i małe jeziora na południe od Bergelau, wśród nich „See Gollaczin”. — Odczyt z obrazu · XII 2026
+
+59. [Szczeciński Dziennik Wojewódzki 1949, nr 6, poz. 35](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406149/page/n3/mode/1up) · PL  
+   S. 82: polskie nazwy i powierzchnia jezior w powiecie człuchowskim, wśród nich Węgorsko i jezioro Czarnoszydzkie. — Odczyt z obrazu · XII 2026
+
+## O opracowaniu
+
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1352–1373 i spis z 1570 roku znamy z wydań drukowanych, nie z oryginałów. Artykuły z gazet po 1945 roku i część starszych czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
