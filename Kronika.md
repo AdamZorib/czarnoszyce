@@ -60,7 +60,7 @@ Za wodą, „nad jeziorem i granicą Czarnicy”, leżała osada Czarze. Należ
 
 Mapa Schroettera. Bergelau leży tuż przy brzegu jeziora. [13](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
-Wieś dalej dzieliła się na działy. 20 lipca 1803 roku Petronela, z domu Polszyńska, przejęła od Melchiora Janty Połczyńskiego dział numer 5, litera E. Do urzędowych ksiąg wpisano ją dopiero w 1829 roku. Nazywała się już nie Wysocka, tylko Kalkstein-Osłowska. [15](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=284)
+Wieś dalej dzieliła się na działy. 20 lipca 1803 roku Petronela, z domu Polszyńska, przejęła od Melchiora Janty Połczyńskiego dział numer 5, litera E. Do urzędowych ksiąg wpisano ją dopiero w 1829 roku. Wcześniej nosiła nazwisko Wysocka, a teraz już Kalkstein-Osłowska. [15](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=284)
 
 ![Numer 5, litera E](assets/udzial1829.webp)
 
@@ -140,7 +140,7 @@ Wiadomość z Człuchowa w gazecie z Torunia. [29](https://archive.org/detail
 
 ### Z rąk do rąk
 
-Majątek należał już wtedy najpewniej do ziemstwa, czyli banku właścicieli ziemskich. Na 4 kwietnia 1895 roku bank wyznaczył przetarg. Kto chciał licytować, musiał wpłacić dziesięć tysięcy marek. [31](https://archive.org/details/pbc.gda.pl.Nr_012_76216) W lipcu kupił go kupiec Moses z Lidzbarka Welskiego. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_164_158561) Potem miał go Rakow, który w 1902 roku zbankrutował. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357048) W październiku 1909 roku od majątku odłączono ponad trzysta hektarów, jedną trzecią, i dodano do lasu państwowego. [40](https://polona.pl/preview/838bf105-d4b1-4ef6-b20e-5a5a75ac2584) [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) Resztę miał w 1913 roku Schütz. [41](https://archive.org/details/ThalackersGartenbesitzer)
+W połowie lat dziewięćdziesiątych dziewiętnastego wieku majątek należał już najpewniej do ziemstwa, czyli banku właścicieli ziemskich. Na 4 kwietnia 1895 roku bank wyznaczył przetarg. Kto chciał licytować, musiał wpłacić dziesięć tysięcy marek. [31](https://archive.org/details/pbc.gda.pl.Nr_012_76216) W lipcu kupił go kupiec Moses z Lidzbarka Welskiego. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_164_158561) Potem miał go Rakow, który w 1902 roku zbankrutował. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357048) W październiku 1909 roku od majątku odłączono ponad trzysta hektarów, jedną trzecią, i dodano do lasu państwowego. [40](https://polona.pl/preview/838bf105-d4b1-4ef6-b20e-5a5a75ac2584) [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) Resztę miał w 1913 roku Schütz. [41](https://archive.org/details/ThalackersGartenbesitzer)
 
 ### Stangret z Bergelau
 
@@ -188,7 +188,7 @@ O 14.30 młodzież ze sztandarami stanęła przed domem sołtysa Cajtela. Z or
 
 ### Ile je koń
 
-Jan Cajtel miał dwanaście hektarów i wszystko liczył. Obliczył też konia. Zjadał dwie tony zboża rocznie. Za tyle samo kółko rolnicze mogło zrobić maszynami wszystkie najważniejsze prace w polu. Rok wcześniej przestał trzymać dwa konie. Został mu jeden. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693)
+W 1967 roku Jan Cajtel miał dwanaście hektarów i wszystko liczył. Obliczył też konia. Zjadał dwie tony zboża rocznie. Za tyle samo kółko rolnicze mogło zrobić maszynami wszystkie najważniejsze prace w polu. Rok wcześniej przestał trzymać dwa konie. Został mu jeden. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693)
 
 Zapisywał każdy wydatek, sam robił pustaki i budował garaż na samochód. Zbierał po trzy tony zboża z hektara. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693) W pierwszym kwartale 1973 roku najwięcej mleka spośród rolników powiatu sprzedał Robert Blank, też z Czarnoszyc. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72682) We wrześniu 1983 roku gazeta podała, że Antoni Cajtel został młodzieżowym mistrzem w hodowli świń na mięso. Konkurs dotyczył 1982 roku. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3829)
 
