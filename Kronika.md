@@ -96,6 +96,8 @@ Szukano muszkietera Karla Dickmanna. Ostatnio mieszkał w Bergelau. [16](https:
 
 W 1839 roku Franciszek Strehl był tłumaczem i sekretarzem sądu w Człuchowie. „Ożeniwszy się z wdową po Kalksteinie Osłowskim, wyprowadził się z Człuchowa i objął dobra żony Czarnice”, zapisał Konstanty Kościński. [17](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Czy była to Petronela, nie wiemy. W 1839 roku miałaby ponad pięćdziesiąt lat.
 
+W sierpniu 1838 roku w najniższej klasie gimnazjum w Chojnicach uczył się dziesięcioletni Const. von Oslowski, urodzony w Czarnoszycach. [74](https://archive.org/details/kpbc.umk.pl.534_konitz_programmwomit_1838_001_211290/page/n57) Imię zapisano skrótem. Najpewniej był to Constantin, czyli Konstanty.
+
 ### Jedenasta rano, 10 lipca 1844 roku
 
 Johann Orlikowski z Bergelau miał służyć najpierw w wojsku pruskim, potem w rosyjskim. Od 1815 roku nie dał znaku życia. Ojciec zmarł w 1822 roku. Po dwudziestu ośmiu latach sąd ogłosił w gazecie, że czeka na niego 10 lipca 1844 roku o jedenastej. Jeśli się nie zgłosi, zostanie uznany za zmarłego. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS029448_85162413)
@@ -182,7 +184,7 @@ Inspektor, czyli zarządca, miał dostać na początek 500 marek rocznie. Musia
 
 ### Stangret z Bergelau
 
-We wrześniu 1897 roku pod Chojnicami zabito pocztyliona Fritza. Tę sprawę opisuje [kronika Nieżywięcia](https://adamzorib.github.io/niezywiec/#poczta). Gazeta przypomniała wtedy, że wcześniej ktoś próbował napaść gospodarza z Polnicy i stangreta z Bergelau. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_221_264740)
+We wrześniu 1897 roku pod Chojnicami zabito pocztyliona Fritza. Tę sprawę opisuje [kronika Nieżywięcia](https://adamzorib.github.io/niezywiec/#poczta). Gazeta przypomniała wtedy, że wcześniej ktoś próbował napaść gospodarza z Polnicy i stangreta z Bergelau. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_221_264740) Pod koniec września gazeta z Grudziądza tę historię odwołała. Gospodarza i woźnicę zagadnęli tylko po przyjacielsku znajomi robotnicy. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_228_264750/page/n1/mode/1up)
 
 ### Bliżej do kościoła
 
@@ -702,6 +704,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 73. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n3) · DE  
    Volkssturm powiatu Schlochau: Erich Butzier, leśniczy, ur. 26 IX 1898, Hela, IV 1945. — Odczyt ze skanu · XII 2026
+
+74. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1838](https://archive.org/details/kpbc.umk.pl.534_konitz_programmwomit_1838_001_211290/page/n57) · DE  
+   S. 56: spis uczniów gimnazjum z 3 sierpnia 1838. — Odczyt ze skanu · XII 2026
+
+75. [Der Gesellige (Grudziądz), nr 228, 29 IX 1897, „Konitz, 26. September”](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_228_264750/page/n1/mode/1up) · DE  
+   Sprostowanie: gospodarza z Pollnitz i woźnicę zagadnęli po przyjacielsku znajomi robotnicy; okolica jest bezpieczna. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
