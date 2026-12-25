@@ -84,6 +84,10 @@ Sąd w Człuchowie opisuje testament z 1801 roku i spór o dług. [65](http
 
 Dług wpisano na jeden z działów w Czarnoszycach. Dział w końcu sprzedano na licytacji, a po różnych wypłatach zostały w sądzie 243 talary. Anna nie dożyła spadku. W 1858 roku uznano, że jej część należy się wszystkim spadkobiercom matki. W grudniu 1869 roku sąd w Człuchowie wciąż ich szukał. [65](https://archive.org/details/pbc.gda.pl.Nr_049_75466/page/n7) Od testamentu minęło 68 lat.
 
+### Podleśniczy czyta o Krzyżakach
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki są nazwiska tych, którzy ją zamówili. Jest wśród nich podleśniczy Hennig z „Berglau”, najpewniej z Bergelau, czyli z Czarnoszyc. [76](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) Stoi między radcami, proboszczami i oficerami. Tutejszej szkoły na liście nie ma, choć książkę zamówiły szkoły w [czterdziestu trzech wsiach](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) z naszego portalu.
+
 ### Szabla w starej pochwie
 
 15 maja 1837 roku z pułku w Gdańsku uciekł muszkieter Karl Dickmann. Przed wojskiem mieszkał w Bergelau. List gończy opisuje go od stóp do głów: 23 i pół roku, jasne włosy, szare oczy, spiczasty, lekko garbaty nos, z przodu na podudziu rana po uderzeniu. Mówił po polsku i po niemiecku. Zabrał nową kurtkę, stare czako i szablę w starej pochwie. [16](https://www.digitale-sammlungen.de/de/view/bsb10694669?page=344)
@@ -710,6 +714,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 75. [Der Gesellige (Grudziądz), nr 228, 29 IX 1897, „Konitz, 26. September”](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_228_264750/page/n1/mode/1up) · DE  
    Sprostowanie: gospodarza z Pollnitz i woźnicę zagadnęli po przyjacielsku znajomi robotnicy; okolica jest bezpieczna. — Odczyt ze skanu · XII 2026
+
+76. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
+   S. XXIX: „Unterförster Hennig zu Berglau”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
