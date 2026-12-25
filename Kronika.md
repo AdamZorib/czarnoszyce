@@ -178,7 +178,7 @@ Wiadomość z Człuchowa w gazecie z Torunia. [29](https://archive.org/detail
 
 ### Z rąk do rąk
 
-W połowie lat dziewięćdziesiątych dziewiętnastego wieku majątek należał już najpewniej do ziemstwa, czyli banku właścicieli ziemskich. Na 4 kwietnia 1895 roku bank wyznaczył przetarg. Kto chciał licytować, musiał wpłacić dziesięć tysięcy marek. [31](https://archive.org/details/pbc.gda.pl.Nr_012_76216) W lipcu kupił go kupiec Moses z Lidzbarka Welskiego. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_164_158561) Potem miał go Otto Rakow, który przyjechał z Balzen w Prusach Wschodnich. [71](https://archive.org/details/pbc.gda.pl.Nr_036_73081) W 1902 roku zbankrutował. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357048) W październiku 1909 roku od majątku odłączono ponad trzysta hektarów, jedną trzecią, i dodano do lasu państwowego. [40](https://polona.pl/preview/838bf105-d4b1-4ef6-b20e-5a5a75ac2584) [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) Resztę miał w 1913 roku Schütz. [41](https://archive.org/details/ThalackersGartenbesitzer)
+W połowie lat dziewięćdziesiątych dziewiętnastego wieku majątek należał już do ziemstwa, czyli banku właścicieli ziemskich. Na 4 kwietnia 1895 roku bank wyznaczył przetarg. Kto chciał licytować, musiał wpłacić dziesięć tysięcy marek. [31](https://archive.org/details/pbc.gda.pl.Nr_012_76216) W lipcu kupił go kupiec Moses z Lidzbarka Welskiego. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_164_158561) We wrześniu gazeta napisała, że majątek ma zostać podzielony na małe gospodarstwa. [77](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_212_257504/page/n4) Wiosną 1896 roku Moses zamierzał założyć na jego ziemi osadę. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_122_257685/page/n4) Czy coś z tego wyszło, nie wiemy. Potem miał go Otto Rakow, który przyjechał z Balzen w Prusach Wschodnich. [71](https://archive.org/details/pbc.gda.pl.Nr_036_73081) W 1902 roku zbankrutował. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357048) Później majątek miał Kristeller. Na początku 1907 roku kupił inny, koło Tucholi, z młynem i tartakiem. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599160/page/n1) W październiku 1909 roku od majątku odłączono ponad trzysta hektarów, jedną trzecią, i dodano do lasu państwowego. [40](https://polona.pl/preview/838bf105-d4b1-4ef6-b20e-5a5a75ac2584) [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) Resztę miał w 1913 roku Schütz. [41](https://archive.org/details/ThalackersGartenbesitzer)
 
 ### Dwór szuka ludzi
 
@@ -717,6 +717,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 76. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
    S. XXIX: „Unterförster Hennig zu Berglau”. — Odczyt ze skanu · XII 2026
+
+77. [„Der Gesellige”, Grudziądz, nr 212, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_212_257504/page/n4) · DE  
+   Wiadomość z września 1895: majątek Bergelau ma zostać podzielony — Odczyt ze skanu · XII 2026
+
+78. [„Der Gesellige”, Grudziądz, nr 122, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_122_257685/page/n4) · DE  
+   Wiadomość z powiatu chojnickiego z 25 maja: Moses chce założyć osadę — Odczyt ze skanu · XII 2026
+
+79. [„Thorner Zeitung”, nr 54, 5 marca 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599160/page/n1) · DE  
+   Kristeller z Bergelau kupuje młyn koło Tucholi. Wcześniejsza wiadomość w nr. 36 z 12 lutego — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
