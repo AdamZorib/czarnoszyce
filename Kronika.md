@@ -206,6 +206,8 @@ W 1927 roku wieś miała już własną szkołę, katolicką, z dwiema klasami
 
 Nie znaleźliśmy relacji o tym, co działo się tu na początku 1945 roku, co stało się z mieszkańcami i czy przetrwał dwór. Jeśli ktoś ją ma, prosimy o wiadomość.
 
+Mamy tylko jedno nazwisko. Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Jest na niej leśniczy Erich Butzier z Bergelau, 46 lat, przydzielony do Volkssturmu, czyli do oddziałów z cywilów, które powołano pod koniec wojny. Ostatni ślad po nim to Hel, kwiecień 1945 roku. [73](https://archive.org/details/vc-vermiss/page/n3) Najpewniej chodzi o nasze Bergelau, a nie o to koło Lędyczka, ale pewności nie mamy.
+
 ## Od 1945 · Wspólny stół
 
 ### Nowi mieszkańcy, stara nazwa
@@ -697,6 +699,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 72. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
    Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
+
+73. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n3) · DE  
+   Volkssturm powiatu Schlochau: Erich Butzier, leśniczy, ur. 26 IX 1898, Hela, IV 1945. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
