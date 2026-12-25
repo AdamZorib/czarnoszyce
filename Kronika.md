@@ -6,6 +6,10 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 Czarnoszyce to mała wieś w gminie [Człuchów](https://adamzorib.github.io/czluchow/), blisko lasów i Chojnic. Do 1945 roku nazywały się Bergelau. Uwaga: koło [Lędyczka](https://adamzorib.github.io/ledyczek/) było drugie Bergelau. To dziś Grodno. [2](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) [14](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=103)
 
+### Ślady w ziemi
+
+Zanim powstała wieś, mieszkano tu w kilku miejscach. Archeolodzy zapisali siedem stanowisk. Trzy są z wczesnego średniowiecza. Na dwóch znaleziono też ślady sprzed naszej ery. [62](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
+
 ### Granica z sąsiadami
 
 5 kwietnia 1352 roku komtur dał pole mieszkańcom [Brzeźna](https://adamzorib.github.io/brzezno/). Zaczynało się tam, gdzie stykały się granice [Rychnów](https://adamzorib.github.io/rychnowy/) i wsi Bergow, czyli naszej. To najstarsza wzmianka o niej, jaką znamy. Wieś już wtedy była. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
@@ -30,7 +34,7 @@ Pięć lat później, 9 maja 1373 roku, 27 łanów w Bergelow dostał Clawko z
 
 ### Cztery marki
 
-W sierpniu 1408 roku skarbnik wielkiego mistrza zapisał cztery marki dla Hermana Davida i Jocuba Davida „z Birgelaw koło Człuchowa”. Tak nazywały się Czarnoszyce. Za co dostali pieniądze, nie napisał. [57](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514)
+W sierpniu 1408 roku skarbnik wielkiego mistrza zapisał cztery marki dla Hermana Davida i Jocuba Davida „z Birgelaw koło Człuchowa”. Tak nazywały się Czarnoszyce. Za co dostali pieniądze, nie napisał. [58](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514)
 
 ## 1454–1772 · Pięcioro właścicieli jednej wsi
 
@@ -70,6 +74,16 @@ Wieś dalej dzieliła się na działy. 20 lipca 1803 roku Petronela, z domu Po
 
 Urzędowa wiadomość o tym, że dział Petroneli wpisano do ksiąg. [15](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=284)
 
+### Dług u matki
+
+Petronela Kalkstein-Osłowska, właścicielka jednego z działów wsi, była winna pieniądze matce, Katarzynie Połczyńskiej. W 1801 roku matka zapisała w testamencie sumę: 666 talarów i 20 groszy. Połowę darowała Petroneli. Drugą połowę Petronela miała oddać siostrze Annie. Matka zmarła w 1827 roku. Petronela nie uznała długu. Ustalono mniejszą sumę: 266 talarów i 20 groszy z odsetkami. [65](https://archive.org/details/pbc.gda.pl.Nr_049_75466/page/n7)
+
+![666 talarów](assets/testament1869.webp)
+
+Sąd w Człuchowie opisuje testament z 1801 roku i spór o dług. [65](https://archive.org/details/pbc.gda.pl.Nr_049_75466/page/n7)
+
+Dług wpisano na jeden z działów w Czarnoszycach. Dział w końcu sprzedano na licytacji, a po różnych wypłatach zostały w sądzie 243 talary. Anna nie dożyła spadku. W 1858 roku uznano, że jej część należy się wszystkim spadkobiercom matki. W grudniu 1869 roku sąd w Człuchowie wciąż ich szukał. [65](https://archive.org/details/pbc.gda.pl.Nr_049_75466/page/n7) Od testamentu minęło 68 lat.
+
 ### Szabla w starej pochwie
 
 15 maja 1837 roku z pułku w Gdańsku uciekł muszkieter Karl Dickmann. Przed wojskiem mieszkał w Bergelau. List gończy opisuje go od stóp do głów: 23 i pół roku, jasne włosy, szare oczy, spiczasty, lekko garbaty nos, z przodu na podudziu rana po uderzeniu. Mówił po polsku i po niemiecku. Zabrał nową kurtkę, stare czako i szablę w starej pochwie. [16](https://www.digitale-sammlungen.de/de/view/bsb10694669?page=344)
@@ -94,7 +108,7 @@ Na mapie z około 1800 roku wieś leży tuż nad jeziorem. [13](http://maps.ma
 
 Ogłoszenie rejencji z 29 marca. Czas na sprzeciw już minął. Spóźnieni mieli sześć tygodni, by prosić o przywrócenie terminu. [21](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=334)
 
-Na mapie z 1940 roku przy wsi nie ma już wody. Jest mokra łąka pocięta rowami. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) Kiedy woda zeszła, nie wiemy. Drugie jezioro z ogłoszenia istniało najpewniej jeszcze w 1887 roku. Botanicy znaleźli wtedy koło wsi „See Gollaczin”, a w nim białe grzybienie. [59](https://www.digitale-sammlungen.de/en/view/bsb11521546?page=101) Trzecie jezioro zostało. W 1949 roku dostało polską nazwę Węgorsko. [60](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406149/page/n3/mode/1up)
+Na mapie z 1940 roku przy wsi nie ma już wody. Jest mokra łąka pocięta rowami. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) Kiedy woda zeszła, nie wiemy. Drugie jezioro z ogłoszenia istniało najpewniej jeszcze w 1887 roku. Botanicy znaleźli wtedy koło wsi „See Gollaczin”, a w nim białe grzybienie. [60](https://www.digitale-sammlungen.de/en/view/bsb11521546?page=101) Trzecie jezioro zostało. W 1949 roku dostało polską nazwę Węgorsko. [61](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406149/page/n3/mode/1up)
 
 ### Mało tutejszych
 
@@ -106,25 +120,39 @@ W grudniu 1871 roku w dwudziestu domach mieszkało 250 osób, w tym czterna
 
 W sierpniu 1871 roku pani Strehl z Bergelau i pani Koczorowska z Chojnic „zaopatrzyły kościół gimnazyalny w różne ozdoby”. [22](https://polona.pl/preview/51b4bcff-a7c7-4f01-a8a9-b424858b9ed7) Kościół stał w Chojnicach. Strehlowie czuli się Polakami. [27](https://polona.pl/preview/9eae6d06-1975-42b7-9ca9-bbd6726e4cae)
 
+W czerwcu 1874 roku Strehl z Czarnoszyc złożył przysięgę jako naczelnik okręgu. [66](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1) Był to urząd, któremu podlegało kilka wsi.
+
+![„Strehl-Bergelau”](assets/naczelnicy1874.webp)
+
+Lista zaprzysiężonych naczelników okręgów w gazecie z Gdańska, 24 czerwca 1874 roku. [66](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1)
+
 ### Dwaj bracia
 
 1 stycznia 1887 roku w Czarnicach urodził się Mieczysław Strehl, syn Władysława, właściciela majątku. 6 sierpnia 1891 roku przyszedł na świat jego brat Leon. [27](https://polona.pl/preview/9eae6d06-1975-42b7-9ca9-bbd6726e4cae) [25](https://pl.wikipedia.org/wiki/Leon_Strehl) Wiosną następnego roku gazeta zapowiedziała, że 13 maja majątek Strehlów, 3529 mórg, pójdzie pod młotek. [28](https://archive.org/details/kpbc.umk.pl.KM_01427_1892_081_155983) Leon miał wtedy dziewięć miesięcy.
 
 ### Ksiądz
 
-Mieczysław poszedł do szkoły w Poznaniu. Należał do tajnych kółek, w których uczniowie poznawali polską historię, i pisał do „Gazetki dla Dzieci”. Został księdzem. 2 stycznia 1919 roku mówił kazanie, gdy Gostyń przechodził w polskie ręce, a potem był kapelanem powstańców wielkopolskich. [27](https://polona.pl/preview/9eae6d06-1975-42b7-9ca9-bbd6726e4cae)
+Mieczysław poszedł do szkoły w Poznaniu. Należał do tajnych kółek, w których uczniowie poznawali polską historię, i pisał do „Gazetki dla Dzieci”. Został księdzem. 2 stycznia 1919 roku mówił kazanie, gdy Gostyń przechodził w polskie ręce, a potem pomagał powstańcom wielkopolskim. Gazeta nazwała go później ich kapelanem, [27](https://polona.pl/preview/9eae6d06-1975-42b7-9ca9-bbd6726e4cae) ale biograf pisze, że nikt go nim nie mianował. [63](https://muzeum.gostyn.pl/wp-content/Gostynski_Slownik_Biograficzny/S/strehl%20mieczys%C5%82aw%2C%20ks..pdf)
 
 ![Ksiądz Mieczysław Strehl](assets/ksiadzstrehl1936.webp)
 
 Portret z „Dziennika Kujawskiego” na dwudziestopięciolecie kapłaństwa. [27](https://polona.pl/preview/9eae6d06-1975-42b7-9ca9-bbd6726e4cae)
 
+### Ostatnia droga księdza
+
+Od 1919 roku Mieczysław Strehl był proboszczem w Ostrowie nad Gopłem. Założył tam stowarzyszenie dla młodych Polek i prowadził kółko rolnicze. [63](https://muzeum.gostyn.pl/wp-content/Gostynski_Slownik_Biograficzny/S/strehl%20mieczys%C5%82aw%2C%20ks..pdf)
+
+2 listopada 1939 roku Niemcy go aresztowali. Trzymali go w Inowrocławiu, Świeciu, Górnej Grupie i Gdańsku. Potem przewozili z obozu do obozu: Stutthof, Sachsenhausen, Dachau. Zmarł w Dachau 21 lutego 1941 roku. [63](https://muzeum.gostyn.pl/wp-content/Gostynski_Slownik_Biograficzny/S/strehl%20mieczys%C5%82aw%2C%20ks..pdf) Miał 54 lata. [27](https://polona.pl/preview/9eae6d06-1975-42b7-9ca9-bbd6726e4cae)
+
 ### Doktor „Feliks”
 
-Leon został lekarzem wojskowym. Był lekarzem w powstaniu wielkopolskim i w trzecim śląskim. W czasie okupacji kierował służbą sanitarną Armii Krajowej. Miał pseudonim „Feliks”. 14 sierpnia 1944 roku, w czasie Powstania Warszawskiego, zorganizował ewakuację około dwustu rannych ze Szpitala Maltańskiego. Zmarł w Warszawie w 1960 roku. [25](https://pl.wikipedia.org/wiki/Leon_Strehl) [26](https://archive.org/details/encyklopediawars0000vari)
+Leon został lekarzem wojskowym. Był lekarzem w powstaniu wielkopolskim i w trzecim śląskim. W czasie okupacji kierował służbą sanitarną Armii Krajowej. Miał pseudonim „Feliks”. 14 sierpnia 1944 roku, w czasie Powstania Warszawskiego, zorganizował ewakuację około dwustu rannych ze Szpitala Maltańskiego. [25](https://pl.wikipedia.org/wiki/Leon_Strehl)
 
 ![Tablica w Toruniu](assets/strehltablicatorun.webp)
 
-Po prawej tablica Leona Strehla. Fot. Piotr Kożurno, CC BY-SA 4.0, Wikimedia Commons. [56](https://commons.wikimedia.org/wiki/File:Tablice_pamiatkowe_Zygmunt_Gilewicz_Leon_Strehl_Toruń.jpg)
+Po prawej tablica Leona Strehla. Fot. Piotr Kożurno, CC BY-SA 4.0, Wikimedia Commons. [57](https://commons.wikimedia.org/wiki/File:Tablice_pamiatkowe_Zygmunt_Gilewicz_Leon_Strehl_Toruń.jpg)
+
+Po powstaniu trafił do niewoli, do obozu Zeithain w Saksonii. Kierował tam szpitalem dla jeńców. Na początku miał tylko puste baraki pełne pluskiew. Wiosną 1945 roku przyszło wyzwolenie, ale doktor został przy chorych. W sierpniu pod opieką Polskiego Czerwonego Krzyża przewiózł szpital do Torunia, razem z chorymi i personelem. Stanęło tam 120 łóżek. [64](https://apcz.umk.pl/RTOR/article/download/61994/42761/191985) Leon Strehl zmarł w Warszawie w 1960 roku. [25](https://pl.wikipedia.org/wiki/Leon_Strehl) [26](https://archive.org/details/encyklopediawars0000vari)
 
 ### Pięciu wyborców
 
@@ -144,7 +172,13 @@ Wiadomość z Człuchowa w gazecie z Torunia. [29](https://archive.org/detail
 
 ### Z rąk do rąk
 
-W połowie lat dziewięćdziesiątych dziewiętnastego wieku majątek należał już najpewniej do ziemstwa, czyli banku właścicieli ziemskich. Na 4 kwietnia 1895 roku bank wyznaczył przetarg. Kto chciał licytować, musiał wpłacić dziesięć tysięcy marek. [31](https://archive.org/details/pbc.gda.pl.Nr_012_76216) W lipcu kupił go kupiec Moses z Lidzbarka Welskiego. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_164_158561) Potem miał go Rakow, który w 1902 roku zbankrutował. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357048) W październiku 1909 roku od majątku odłączono ponad trzysta hektarów, jedną trzecią, i dodano do lasu państwowego. [40](https://polona.pl/preview/838bf105-d4b1-4ef6-b20e-5a5a75ac2584) [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) Resztę miał w 1913 roku Schütz. [41](https://archive.org/details/ThalackersGartenbesitzer)
+W połowie lat dziewięćdziesiątych dziewiętnastego wieku majątek należał już najpewniej do ziemstwa, czyli banku właścicieli ziemskich. Na 4 kwietnia 1895 roku bank wyznaczył przetarg. Kto chciał licytować, musiał wpłacić dziesięć tysięcy marek. [31](https://archive.org/details/pbc.gda.pl.Nr_012_76216) W lipcu kupił go kupiec Moses z Lidzbarka Welskiego. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_164_158561) Potem miał go Otto Rakow, który przyjechał z Balzen w Prusach Wschodnich. [71](https://archive.org/details/pbc.gda.pl.Nr_036_73081) W 1902 roku zbankrutował. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357048) W październiku 1909 roku od majątku odłączono ponad trzysta hektarów, jedną trzecią, i dodano do lasu państwowego. [40](https://polona.pl/preview/838bf105-d4b1-4ef6-b20e-5a5a75ac2584) [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) Resztę miał w 1913 roku Schütz. [41](https://archive.org/details/ThalackersGartenbesitzer)
+
+### Dwór szuka ludzi
+
+Pod koniec dziewiętnastego wieku dwór w Czarnoszycach ciągle szukał rąk do pracy. We wrześniu 1897 roku chciał nająć dwudziestu ludzi do kopania ziemniaków, [67](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_211_264727) a dwa lata później już czterdziestu. [70](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_208_259453) W październiku 1898 roku szukał kowala, stelmacha, ogrodnika i kilku rodzin robotniczych. [69](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_246_259307)
+
+Inspektor, czyli zarządca, miał dostać na początek 500 marek rocznie. Musiał być nieżonaty. Ogłoszenie dodawało jednak, że wiosną może się ożenić. [68](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_196_259254)
 
 ### Stangret z Bergelau
 
@@ -194,25 +228,27 @@ O 14.30 młodzież ze sztandarami stanęła przed domem sołtysa Cajtela. Z or
 
 W 1967 roku Jan Cajtel miał dwanaście hektarów i wszystko liczył. Obliczył też konia. Zjadał dwie tony zboża rocznie. Za tyle samo kółko rolnicze mogło zrobić maszynami wszystkie najważniejsze prace w polu. Rok wcześniej przestał trzymać dwa konie. Został mu jeden. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693)
 
-Zapisywał każdy wydatek, sam robił pustaki i budował garaż na samochód. Zbierał po trzy tony zboża z hektara. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693) W pierwszym kwartale 1973 roku najwięcej mleka spośród rolników powiatu sprzedał Robert Blank, też z Czarnoszyc. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72682) We wrześniu 1983 roku gazeta podała, że Antoni Cajtel został młodzieżowym mistrzem w hodowli świń na mięso. Konkurs dotyczył 1982 roku. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3829)
+Zapisywał każdy wydatek, sam robił pustaki i budował garaż na samochód. Zbierał po trzy tony zboża z hektara. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693) W pierwszym kwartale 1973 roku najwięcej mleka spośród rolników powiatu sprzedał Robert Blank, też z Czarnoszyc. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72682) We wrześniu 1983 roku gazeta podała, że Antoni Cajtel został młodzieżowym mistrzem w hodowli świń na mięso. Konkurs dotyczył 1982 roku. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3829)
+
+W 1971 roku gazeta chwaliła młodych rolników. Krystyna Wojtysiak z Czarnoszyc sprzedała prawie trzy tony ziarna z każdego hektara. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70782)
 
 ### Przystanek
 
-W marcu 1986 roku gazeta chwaliła wsie, których mieszkańcy sami biorą się do pracy. W Czarnoszycach zbudowali przystanek autobusowy i remontowali świetlicę. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3590)
+W marcu 1986 roku gazeta chwaliła wsie, których mieszkańcy sami biorą się do pracy. W Czarnoszycach zbudowali przystanek autobusowy i remontowali świetlicę. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3590)
 
 ### Pięćdziesiąt złotych od prezydenta
 
-Ignacy Borzyszkowski był siódmym synem. Przed wojną mieszkał z rodzicami w Zielonej Hucie koło [Konarzyn](https://adamzorib.github.io/konarzyny/). Gospodarstwo w Czarnoszycach kupił w 1963 roku. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556) W Polsce honorowym ojcem chrzestnym siódmego syna mógł wtedy zostać sam prezydent Ignacy Mościcki. W 1938 roku rodzice chłopca dostali czerwoną książeczkę oszczędnościową z orłem. Było na niej pięćdziesiąt złotych. „Można było wtedy kupić dwie krowy”, pisała po latach gazeta. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556)
+Ignacy Borzyszkowski był siódmym synem. Przed wojną mieszkał z rodzicami w Zielonej Hucie koło [Konarzyn](https://adamzorib.github.io/konarzyny/). Gospodarstwo w Czarnoszycach kupił w 1963 roku. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556) W Polsce honorowym ojcem chrzestnym siódmego syna mógł wtedy zostać sam prezydent Ignacy Mościcki. W 1938 roku rodzice chłopca dostali czerwoną książeczkę oszczędnościową z orłem. Było na niej pięćdziesiąt złotych. „Można było wtedy kupić dwie krowy”, pisała po latach gazeta. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556)
 
-Pieniądze wolno było wypłacić dopiero po sześciu latach. W marcu 1939 roku dopisano 1,31 złotego odsetek. Potem przyszła wojna. „Próbowałem za komuny, nic nie wyszło”, mówił Borzyszkowski w 2003 roku. Książeczkę trzymał ze starymi zdjęciami. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556)
+Pieniądze wolno było wypłacić dopiero po sześciu latach. W marcu 1939 roku dopisano 1,31 złotego odsetek. Potem przyszła wojna. „Próbowałem za komuny, nic nie wyszło”, mówił Borzyszkowski w 2003 roku. Książeczkę trzymał ze starymi zdjęciami. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556)
 
 ### Dziś
 
-Na przełomie maja i czerwca 2009 roku na boisku w Czarnoszycach odprawiono mszę i świętowano gminne Zielone Świątki. Osiemnaście kół gospodyń przygotowało sałatki. Jury nagrodziło wszystkie. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82358) W 2021 roku wieś miała 125 mieszkańców. [1](https://www.polskawliczbach.pl/wies_Czarnoszyce)
+Na przełomie maja i czerwca 2009 roku na boisku w Czarnoszycach odprawiono mszę i świętowano gminne Zielone Świątki. Osiemnaście kół gospodyń przygotowało sałatki. Jury nagrodziło wszystkie. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82358) W 2021 roku wieś miała 125 mieszkańców. [1](https://www.polskawliczbach.pl/wies_Czarnoszyce)
 
 ![Bocianie gniazdo](assets/wiesbocian2025.webp)
 
-Ulica w Czarnoszycach, 26 czerwca 2025 roku. Fot. Gdaniec, CC BY-SA 4.0, Wikimedia Commons. [55](https://commons.wikimedia.org/wiki/File:Czarnoszyce,_bocianie_gniazdo_1430.jpg)
+Ulica w Czarnoszycach, 26 czerwca 2025 roku. Fot. Gdaniec, CC BY-SA 4.0, Wikimedia Commons. [56](https://commons.wikimedia.org/wiki/File:Czarnoszyce,_bocianie_gniazdo_1430.jpg)
 
 ## Kalendarium
 
@@ -224,13 +260,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **9 V 1373** — 27 łanów dla rodzeństwa z Nieżywięcia. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**VIII 1408** — Cztery marki dla Hermana i Jocuba Davidów. [57](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514)
+**VIII 1408** — Cztery marki dla Hermana i Jocuba Davidów. [58](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514)
 
 **1570** — Wdowa Bogosch i czterej sąsiedzi. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
 
 **1748** — Krystian Kin ma w Czarzu 56 mórg, za prawem z 1709 roku. [11](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
 
 **1789** — Właściciele: „różni”. 14 dymów. [12](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=158)
+
+**11 VIII 1801** — Katarzyna Połczyńska spisuje testament. [65](https://archive.org/details/pbc.gda.pl.Nr_049_75466/page/n7)
 
 **20 VII 1803** — Petronela przejmuje dział numer 5, litera E. [15](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=284)
 
@@ -240,9 +278,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **10 VII 1844** — Sąd czeka na Johanna Orlikowskiego. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS029448_85162413)
 
+**XII 1869** — Sąd szuka spadkobierców Katarzyny Połczyńskiej. [65](https://archive.org/details/pbc.gda.pl.Nr_049_75466/page/n7)
+
 **29 III 1871** — Ogłoszenie o osuszeniu jezior. [21](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=334)
 
 **1 XII 1871** — 250 osób w dwudziestu domach. [23](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
+
+**22 VI 1874** — Lista zaprzysiężonych naczelników okręgów, na niej Strehl. [66](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1)
 
 **1 I 1887** — Rodzi się Mieczysław Strehl. [27](https://polona.pl/preview/9eae6d06-1975-42b7-9ca9-bbd6726e4cae)
 
@@ -258,6 +300,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 1897** — Gazeta o próbie napadu na stangreta. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_221_264740)
 
+**X 1898** — Dwór szuka kowala, stelmacha i ogrodnika. [69](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_246_259307)
+
 **IV 1902** — Upadłość Rakowa. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357048)
 
 **26 III 1905** — Wieś przechodzi do parafii w Kiełpinie. [38](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
@@ -266,7 +310,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 V 1927** — Siedemdziesięcioro uczniów. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
+**21 II 1941** — Ksiądz Mieczysław Strehl umiera w Dachau. [63](https://muzeum.gostyn.pl/wp-content/Gostynski_Slownik_Biograficzny/S/strehl%20mieczys%C5%82aw%2C%20ks..pdf)
+
 **14 VIII 1944** — Leon Strehl organizuje ewakuację rannych ze szpitala. [25](https://pl.wikipedia.org/wiki/Leon_Strehl)
+
+**VIII 1945** — Leon Strehl przewozi szpital z Zeithain do Torunia. [64](https://apcz.umk.pl/RTOR/article/download/61994/42761/191985)
 
 **14 IX 1947** — 27 rodzin polskich i jedna ukraińska. [46](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -276,13 +324,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **27 VII 1967** — Gazeta opisuje gospodarstwo Jana Cajtela. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693)
 
-**I–III 1973** — Robert Blank sprzedaje najwięcej mleka w powiecie. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72682)
+**I–III 1973** — Robert Blank sprzedaje najwięcej mleka w powiecie. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72682)
 
-**III 1986** — Gazeta chwali nowy przystanek. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3590)
+**III 1986** — Gazeta chwali nowy przystanek. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3590)
 
-**30 V 2003** — Gazeta o chrześniaku prezydenta. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556)
+**30 V 2003** — Gazeta o chrześniaku prezydenta. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556)
 
-**2009** — Gminne Zielone Świątki na boisku. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82358)
+**2009** — Gminne Zielone Świątki na boisku. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82358)
 
 ## Liczby, nazwy, osoby
 
@@ -304,6 +352,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1933 | 314 | Po podziale dworu, już z osadami leśnymi, które dołączono w 1929 roku. [43](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) |
 | 1939 | 317 | 71 gospodarstw domowych. [43](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) |
 | 2021 | 125 | Spis powszechny. [1](https://www.polskawliczbach.pl/wies_Czarnoszyce) |
+| 2025 | 116 | Zameldowani na stałe, dane gminy. [72](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) |
 
 ### Imiona i nazwiska
 
@@ -321,6 +370,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Petronela Kalkstein-Osłowska** — właścicielka działu, 1803 i 1829 rok
 
+**Katarzyna Połczyńska** — matka Petroneli, testament z 1801 roku
+
 **Melchior Janta Połczyński** — poprzedni właściciel działu
 
 **Karl Dickmann** — dezerter z 1837 roku
@@ -331,7 +382,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Władysław Strehl** — właściciel majątku
 
-**Mieczysław Strehl** — ksiądz, kapelan powstańców
+**Mieczysław Strehl** — ksiądz, zmarł w Dachau w 1941 roku
 
 **Leon Strehl** — lekarz, pseudonim „Feliks”
 
@@ -353,7 +404,7 @@ Szukaj zestawu *Bergelau, Kreis Schlochau*. Uważaj na drugie Bergelau, w powie
 
 W 1910 roku urząd stanu cywilnego był w Polnicy (*Standesamt Pollnitz*), parafia ewangelicka w Chojnicach, a katolicka w Kiełpinie. [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Przed 1905 rokiem katolicy należeli do Przechlewa. [38](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [58](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [59](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -578,38 +629,74 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 49. [„Głos Słupski” nr 179, 27 VII 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693) · PL  
    „Po 3 tony zboża z ha”: Jan Cajtel i rachunek za konia. — Tekst rozpoznany maszynowo · XII 2026
 
-50. [„Głos Koszaliński”, 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72682) · PL  
+50. [„Głos Koszaliński”, 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70782) · PL  
+   Krystyna Wojtysiak sprzedała ponad 29 q ziarna z hektara. — Tekst rozpoznany maszynowo · XII 2026
+
+51. [„Głos Koszaliński”, 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72682) · PL  
    Robert Blank: najwięcej mleka w powiecie człuchowskim. — Tekst rozpoznany maszynowo · XII 2026
 
-51. [„Głos Pomorza” nr 231, 30 IX 1983](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3829) · PL  
+52. [„Głos Pomorza” nr 231, 30 IX 1983](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3829) · PL  
    S. 7: Antoni Cajtel młodzieżowym mistrzem w produkcji żywca wieprzowego za 1982 rok. — Tekst rozpoznany maszynowo · XII 2026
 
-52. [„Głos Pomorza” nr 70, 24 III 1986](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3590) · PL  
+53. [„Głos Pomorza” nr 70, 24 III 1986](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3590) · PL  
    Czyn społeczny: przystanek autobusowy i remont świetlicy. — Tekst rozpoznany maszynowo · XII 2026
 
-53. [„Dziennik Bałtycki”, dodatek „Dziennik Człuchowski”, 30 V 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556) · PL  
+54. [„Dziennik Bałtycki”, dodatek „Dziennik Człuchowski”, 30 V 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556) · PL  
    „380 chrześniaków prezydenta”: książeczka PKO na 50 zł z 1938 r. — Tekst rozpoznany maszynowo · XII 2026
 
-54. [„Dziennik Bałtycki”, dodatek „Dziennik Człuchowski”, VI 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82358) · PL  
+55. [„Dziennik Bałtycki”, dodatek „Dziennik Człuchowski”, VI 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82358) · PL  
    Gminne Zielone Święta: msza na boisku, potrawy 18 kół gospodyń. — Tekst rozpoznany maszynowo · XII 2026
 
-55. [Fot. Gdaniec, Wikimedia Commons, 26 VI 2025, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Czarnoszyce,_bocianie_gniazdo_1430.jpg) · PL  
+56. [Fot. Gdaniec, Wikimedia Commons, 26 VI 2025, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Czarnoszyce,_bocianie_gniazdo_1430.jpg) · PL  
    Ulica wsi, stary dom i bocianie gniazdo na słupie. — Sprawdzono ze źródłem · XII 2026
 
-56. [Fot. Piotr Kożurno, Wikimedia Commons, 14 XI 2015, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Tablice_pamiatkowe_Zygmunt_Gilewicz_Leon_Strehl_Toruń.jpg) · PL  
+57. [Fot. Piotr Kożurno, Wikimedia Commons, 14 XI 2015, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Tablice_pamiatkowe_Zygmunt_Gilewicz_Leon_Strehl_Toruń.jpg) · PL  
    Tablica Leona Strehla na przychodni wojskowej w Toruniu. — Sprawdzono ze źródłem · XII 2026
 
-57. [E. Joachim, Das Marienburger Tresslerbuch der Jahre 1399–1409, Królewiec 1896](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514) · DE  
+58. [E. Joachim, Das Marienburger Tresslerbuch der Jahre 1399–1409, Królewiec 1896](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514) · DE  
    S. 498: cztery marki dla Hermana i Jocuba Davidów „von Birgelaw by Slochaw”, sierpień 1408. — Odczyt ze skanu · XII 2026
 
-58. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+59. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
-59. [R. Caspary, sprawozdanie z badania jezior powiatu człuchowskiego w 1887 roku, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg](https://www.digitale-sammlungen.de/en/view/bsb11521546?page=101) · DE  
+60. [R. Caspary, sprawozdanie z badania jezior powiatu człuchowskiego w 1887 roku, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg](https://www.digitale-sammlungen.de/en/view/bsb11521546?page=101) · DE  
    8 VIII 1887: jezioro Wengorszin i małe jeziora na południe od Bergelau, wśród nich „See Gollaczin”. — Odczyt z obrazu · XII 2026
 
-60. [Szczeciński Dziennik Wojewódzki 1949, nr 6, poz. 35](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406149/page/n3/mode/1up) · PL  
+61. [Szczeciński Dziennik Wojewódzki 1949, nr 6, poz. 35](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406149/page/n3/mode/1up) · PL  
    S. 82: polskie nazwy i powierzchnia jezior w powiecie człuchowskim, wśród nich Węgorsko i jezioro Czarnoszydzkie. — Odczyt z obrazu · XII 2026
+
+62. [Gminny program opieki nad zabytkami w gminie Człuchów na lata 2021–2024, załącznik do uchwały Rady Gminy Człuchów z 23 IV 2021](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) · PL  
+   Wykaz starych domów, cmentarzy i parków oraz 630 stanowisk archeologicznych w całej gminie. Skan, liczby stanowisk policzyliśmy sami. — Sprawdzono ze źródłem · XII 2026
+
+63. [L. Wilczyński, Strehl Mieczysław, ks., Gostyński Słownik Biograficzny (za: Księża społecznicy w Wielkopolsce, t. III, Gniezno 2009, s. 250–251)](https://muzeum.gostyn.pl/wp-content/Gostynski_Slownik_Biograficzny/S/strehl%20mieczys%C5%82aw%2C%20ks..pdf) · PL  
+   Życiorys księdza urodzonego w Czarnicach, jak dawniej pisano Czarnoszyce: szkoła, Gostyń 1919, Ostrowo nad Gopłem, aresztowanie 2 XI 1939, obozy, śmierć w Dachau 21 II 1941. — Opracowanie wtórne · odczyt XII 2026
+
+64. [L. J. Welker, artykuł w „Roczniku Toruńskim”, t. 51, 2024, s. 303–306](https://apcz.umk.pl/RTOR/article/download/61994/42761/191985) · PL  
+   Dr Leon Strehl w niewoli (Zeithain), przeniesienie szpitala jenieckiego do Torunia w sierpniu 1945, szpital PCK przy ul. Żeglarskiej 8. — Opracowanie wtórne · odczyt XII 2026
+
+65. [Oeffentlicher Anzeiger do nr 49 Amtsblatt der Königl. Regierung zu Marienwerder, XII 1869, s. 1014, nr 69](https://archive.org/details/pbc.gda.pl.Nr_049_75466/page/n7) · DE  
+   Wezwanie spadkobierców Cathariny v. Polczynska; testament Cathariny v. Polczynska z 1801, dług Petronelli v. Kalkstein-Oslowska wpisany na dziale w Bergelau. — Odczyt ze skanu · XII 2026
+
+66. [Danziger Zeitung nr 8576, 24 VI 1874, wydanie wieczorne, s. 2](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81647046/page/n1) · DE  
+   Człuchów, 22 VI 1874: lista zaprzysiężonych naczelników okręgów, wśród nich „Strehl-Bergelau”. — Odczyt ze skanu · XII 2026
+
+67. [„Der Gesellige”, Grudziądz, nr 211, IX 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_211_264727) · DE  
+   Ogłoszenie: „Ein Vorarbeiter mit 20 Menschen zum Kartoffelausnehmen”, Dom. Bergelau bei Konitz. — Tekst rozpoznany maszynowo · XII 2026
+
+68. [„Der Gesellige”, Grudziądz, nr 196, VIII 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_196_259254) · DE  
+   Ogłoszenie: nieżonaty inspektor, na początek 500 marek rocznie, ślub dozwolony od wiosny. — Tekst rozpoznany maszynowo · XII 2026
+
+69. [„Der Gesellige”, Grudziądz, nr 246, 20 X 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_246_259307) · DE  
+   Ogłoszenie: kowal, stelmach, ogrodnik i kilka rodzin robotniczych od 1 IV 1899; uczeń gospodarski lub drugi inspektor od zaraz. — Tekst rozpoznany maszynowo · XII 2026
+
+70. [„Der Gesellige”, Grudziądz, nr 208, IX 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_208_259453) · DE  
+   Ogłoszenie: przedsiębiorca z 40 ludźmi do kopania ziemniaków, praca od zaraz. — Tekst rozpoznany maszynowo · XII 2026
+
+71. [Oeffentlicher Anzeiger nr 36, Marienwerder, 1898](https://archive.org/details/pbc.gda.pl.Nr_036_73081) · DE  
+   Ogłoszenie o umowie majątkowej małżonków Otto i Marie Rakow, teraz w Bergelau, wcześniej Balzen w powiecie Osterode. — Tekst rozpoznany maszynowo · XII 2026
+
+72. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
+   Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
