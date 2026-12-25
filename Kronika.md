@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Ziemia, za którą nie wypadało brać dużo
 
-Czarnoszyce to mała wieś w gminie Człuchów, blisko lasów i Chojnic. Do 1945 roku nazywały się Bergelau. Uwaga: koło [Lędyczka](https://adamzorib.github.io/ledyczek/) było drugie Bergelau. To dziś Grodno. [2](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) [14](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=103)
+Czarnoszyce to mała wieś w gminie [Człuchów](https://adamzorib.github.io/czluchow/), blisko lasów i Chojnic. Do 1945 roku nazywały się Bergelau. Uwaga: koło [Lędyczka](https://adamzorib.github.io/ledyczek/) było drugie Bergelau. To dziś Grodno. [2](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) [14](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=103)
 
 ### Granica z sąsiadami
 
@@ -76,7 +76,7 @@ Szukano muszkietera Karla Dickmanna. Ostatnio mieszkał w Bergelau. [16](https:
 
 ### Tłumacz sądowy
 
-W 1839 roku Franciszek Strehl był tłumaczem i sekretarzem sądu w Człuchowie. „Ożeniwszy się z wdową po Kalksteinie Osłowskim, wyprowadził się z Człuchowa i objął dobra żony Czarnice”, zapisał ksiądz Kościński. [17](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Czy była to Petronela, nie wiemy. W 1839 roku miałaby ponad pięćdziesiąt lat.
+W 1839 roku Franciszek Strehl był tłumaczem i sekretarzem sądu w Człuchowie. „Ożeniwszy się z wdową po Kalksteinie Osłowskim, wyprowadził się z Człuchowa i objął dobra żony Czarnice”, zapisał Konstanty Kościński. [17](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Czy była to Petronela, nie wiemy. W 1839 roku miałaby ponad pięćdziesiąt lat.
 
 ### Jedenasta rano, 10 lipca 1844 roku
 
@@ -152,7 +152,7 @@ Kościół katolicki dla wsi był w [Przechlewie](https://adamzorib.github.io/pr
 
 ![Czarnica (Bergelau)](assets/parafia1905.webp)
 
-Ksiądz Kościński o podziale parafii w Przechlewie. Druk z 1909 roku. [38](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+Konstanty Kościński o podziale parafii w Przechlewie. Druk z 1909 roku. [38](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 ## 1918–1945 · Zagrody zamiast dworu
 
@@ -379,7 +379,7 @@ Tędy, przez Ottoshof do Bergelau, biegnie wał ziemi usypany przez lodowiec. [3
 
 W 1909 roku część ziemi z Bergelau przyłączono do tutejszych lasów. [40](https://polona.pl/preview/838bf105-d4b1-4ef6-b20e-5a5a75ac2584)
 
-**Kroniki okolicy** [Polnica](https://adamzorib.github.io/polnica/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Polnica](https://adamzorib.github.io/polnica/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Człuchów](https://adamzorib.github.io/czluchow/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer od nowych zagród do jeziora
 
