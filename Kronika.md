@@ -28,6 +28,10 @@ Dokument wielkiego mistrza dla Nitzchego Kurczspana i Cunekego. Druk z 1921 r
 
 Pięć lat później, 9 maja 1373 roku, 27 łanów w Bergelow dostał Clawko z [Nieżywięcia](https://adamzorib.github.io/niezywiec/) „i jego rodzeństwo”. Wydawca dokumentu zauważył, że to słowo obejmuje także siostry. Domyślał się, że rodzeństwo oddało Zakonowi połowę Nieżywięcia i dostało za nią ziemię tutaj. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Danina była prawie ta sama, liczona od zasiedlonych łanów. Rola w Bergelow wciąż była licha. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+### Cztery marki
+
+W sierpniu 1408 roku skarbnik wielkiego mistrza zapisał cztery marki dla Hermana Davida i Jocuba Davida „z Birgelaw koło Człuchowa”. Tak nazywały się Czarnoszyce. Za co dostali pieniądze, nie napisał. [57](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514)
+
 ## 1454–1772 · Pięcioro właścicieli jednej wsi
 
 ### Katarzyna
@@ -90,7 +94,7 @@ Na mapie z około 1800 roku wieś leży tuż nad jeziorem. [13](http://maps.ma
 
 Ogłoszenie rejencji z 29 marca. Czas na sprzeciw już minął. Spóźnieni mieli sześć tygodni, by prosić o przywrócenie terminu. [21](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=334)
 
-Na mapie z 1940 roku przy wsi nie ma już wody. Jest mokra łąka pocięta rowami. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) Kiedy woda zeszła, nie wiemy. Drugie jezioro z ogłoszenia istniało najpewniej jeszcze w 1887 roku. Botanicy znaleźli wtedy koło wsi „See Gollaczin”, a w nim białe grzybienie. [58](https://www.digitale-sammlungen.de/en/view/bsb11521546?page=101) Trzecie jezioro zostało. W 1949 roku dostało polską nazwę Węgorsko. [59](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406149/page/n3/mode/1up)
+Na mapie z 1940 roku przy wsi nie ma już wody. Jest mokra łąka pocięta rowami. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) Kiedy woda zeszła, nie wiemy. Drugie jezioro z ogłoszenia istniało najpewniej jeszcze w 1887 roku. Botanicy znaleźli wtedy koło wsi „See Gollaczin”, a w nim białe grzybienie. [59](https://www.digitale-sammlungen.de/en/view/bsb11521546?page=101) Trzecie jezioro zostało. W 1949 roku dostało polską nazwę Węgorsko. [60](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406149/page/n3/mode/1up)
 
 ### Mało tutejszych
 
@@ -220,6 +224,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **9 V 1373** — 27 łanów dla rodzeństwa z Nieżywięcia. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+**VIII 1408** — Cztery marki dla Hermana i Jocuba Davidów. [57](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514)
+
 **1570** — Wdowa Bogosch i czterej sąsiedzi. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
 
 **1748** — Krystian Kin ma w Czarzu 56 mórg, za prawem z 1709 roku. [11](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
@@ -305,6 +311,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Clawko z Nieżywięcia** — z rodzeństwem, 1373 rok
 
+**Herman i Jocub David** — dostali cztery marki w 1408 roku
+
 **Katarzyna Bogosch** — wdowa, 1570 rok
 
 **Maciej, Joachim i Bastian Lebanscy, Jan Rątki** — właściciele, 1570 rok
@@ -345,7 +353,7 @@ Szukaj zestawu *Bergelau, Kreis Schlochau*. Uważaj na drugie Bergelau, w powie
 
 W 1910 roku urząd stanu cywilnego był w Polnicy (*Standesamt Pollnitz*), parafia ewangelicka w Chojnicach, a katolicka w Kiełpinie. [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Przed 1905 rokiem katolicy należeli do Przechlewa. [38](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [57](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [58](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -591,13 +599,16 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 56. [Fot. Piotr Kożurno, Wikimedia Commons, 14 XI 2015, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Tablice_pamiatkowe_Zygmunt_Gilewicz_Leon_Strehl_Toruń.jpg) · PL  
    Tablica Leona Strehla na przychodni wojskowej w Toruniu. — Sprawdzono ze źródłem · XII 2026
 
-57. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+57. [E. Joachim, Das Marienburger Tresslerbuch der Jahre 1399–1409, Królewiec 1896](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514) · DE  
+   S. 498: cztery marki dla Hermana i Jocuba Davidów „von Birgelaw by Slochaw”, sierpień 1408. — Odczyt ze skanu · XII 2026
+
+58. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
-58. [R. Caspary, sprawozdanie z badania jezior powiatu człuchowskiego w 1887 roku, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg](https://www.digitale-sammlungen.de/en/view/bsb11521546?page=101) · DE  
+59. [R. Caspary, sprawozdanie z badania jezior powiatu człuchowskiego w 1887 roku, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg](https://www.digitale-sammlungen.de/en/view/bsb11521546?page=101) · DE  
    8 VIII 1887: jezioro Wengorszin i małe jeziora na południe od Bergelau, wśród nich „See Gollaczin”. — Odczyt z obrazu · XII 2026
 
-59. [Szczeciński Dziennik Wojewódzki 1949, nr 6, poz. 35](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406149/page/n3/mode/1up) · PL  
+60. [Szczeciński Dziennik Wojewódzki 1949, nr 6, poz. 35](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406149/page/n3/mode/1up) · PL  
    S. 82: polskie nazwy i powierzchnia jezior w powiecie człuchowskim, wśród nich Węgorsko i jezioro Czarnoszydzkie. — Odczyt z obrazu · XII 2026
 
 ## O opracowaniu
