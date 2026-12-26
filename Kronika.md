@@ -180,6 +180,16 @@ Po wyborach w 1893 roku ktoś poskarżył się, że w Bergelau nie ogłoszono
 
 Druk sejmowy: rolnik, inspektor, robotnik, owczarz i ogrodnik. [30](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
 
+### Dwie siostry, podobno w Chicago
+
+W listopadzie 1893 roku piekarz Teggatz z Chojnic pozwał gospodarza Josepha Knittera z Czarnoszyc. Chodziło o 300 marek z odsetkami. Dług zapisano kiedyś dla chojnickiego szewca. Piekarz przejął go dopiero 3 listopada. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HUWZCE6HBW45EYAYTHZEFWWY6NOB2KF6?issuepage=22)
+
+Pozwał też dzieci Rosy, zmarłej żony Knittera. Dwie córki z jej pierwszego małżeństwa, Marie i Rosalie Warmbier, były już dorosłe. Adresu nikt nie znał. Miały mieszkać „podobno w Chicago w Ameryce”. Dlatego sąd w Człuchowie wezwał je przez gazetę, na 16 lutego 1894 roku w południe. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HUWZCE6HBW45EYAYTHZEFWWY6NOB2KF6?issuepage=22) Czy się o tym dowiedziały i jak skończyła się sprawa, nie wiemy.
+
+![Podobno w Chicago](assets/u_chicago1893.webp)
+
+Wezwanie do sądu z listopada 1893 roku. Marie i Rosalie Warmbier są „angeblich in Chicago in Amerika”, czyli podobno w Chicago w Ameryce. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HUWZCE6HBW45EYAYTHZEFWWY6NOB2KF6?issuepage=22)
+
 ### Obora na trzysta stóp
 
 17 maja 1894 roku po południu przyszła burza. Piorun trafił w oborę majątku. Była długa na trzysta stóp, prawie sto metrów, i kryta słomą. „W kilka minut stała w jasnych płomieniach”. Spłonęło 350 owiec, około czterdziestu sztuk bydła, wszystkie konie i źrebięta. Świnie udusił dym. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72253694)
@@ -218,6 +228,16 @@ Po polsku: od sześciu do dziesięciu dobrych murarzy. „Brennereibau in Bergel
 
 To najpewniej Johann Winter, przedsiębiorca budowlany z Przechlewa. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195/page/n1) [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_088_260187/page/n1) Jego syna Ernsta, gimnazjalistę, zamordowano w marcu tego samego roku w Chojnicach. Antysemici rozpuścili kłamstwo, że zrobili to Żydzi, i w całej okolicy doszło do napadów. Zabójcy nigdy nie znaleziono. [85](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re) Więcej jest w [kronice Przechlewa](https://adamzorib.github.io/przechlewo/#szyby).
 
+### Pięć marek dla Kiszyniowa
+
+W kwietniu 1903 roku w Kiszyniowie, w carskiej Rosji, był pogrom. Tłum napadał na Żydów. Zabito co najmniej czterdzieści osób. [118](https://en.wikipedia.org/wiki/Kishinev_pogrom) W Niemczech żydowski związek pomocy zbierał pieniądze dla ofiar. 19 maja berlińska gazeta wydrukowała długą listę ludzi, którzy coś dali. Jest na niej „M. Kristeller, Bergelau”. Dał pięć marek. Kilka wierszy wyżej ktoś wpłacił pięć marek „ze skarbonki Hanny”. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BBUX2KUPZDC6LV75KUSLDFKIFCU4IFEL?issuepage=4)
+
+![Lista ludzi, którzy pomogli](assets/u_kristeller1903.webp)
+
+Fragment listy z 19 maja 1903 roku. Jest na nim „Aus Hannys Sparbüchse”, czyli ze skarbonki Hanny, a niżej „M. Kristeller, Bergelau 5 M.”. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BBUX2KUPZDC6LV75KUSLDFKIFCU4IFEL?issuepage=4)
+
+Powiatu gazeta nie podała, a wieś o nazwie Bergelau była też w powiecie złotowskim. To jednak najpewniej Max Kristeller. W 1901 roku miał koło Chojnic własny majątek. W ogłoszeniu nazwał go folwarkiem Bergelau. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VOXQV3UYUAWGXFA3BVM5SMIBMO4II3YC?issuepage=14) W 1905 roku zarządzał majątkiem w Czarnoszycach. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SLREMVGZAWJP32S6GTQ4WD2WFRAEIBZR?issuepage=7) Trzy lata przed tą zbiórką w pobliskich Chojnicach antysemici kłamali, że Żydzi zabili gimnazjalistę. Napadano wtedy na Żydów także w okolicy. [85](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re)
+
 ### Piętnaście osób na wozie
 
 We wrześniu 1903 roku do majątku w Czarnoszycach jechali robotnicy z Tczewa. Było ich piętnaścioro, kobiety i mężczyźni, niektórzy z dziećmi. W czwartek około dziesiątej rano wóz wiózł ich przez Chojnice, ulicą Gdańską. Pękła drabina, czyli boczna ściana wozu, o którą się opierali. Większość spadła na ulicę. Woźnica nie zdołał od razu zatrzymać koni. Wóz przejechał siedem osób. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/55W2TPGTWH36VIND2LBBJK7JBMALOLA7?issuepage=6)
@@ -231,6 +251,10 @@ Kościół katolicki dla wsi był w Przechlewie. 26 marca 1905 roku biskup prz
 ![Czarnica (Bergelau)](assets/parafia1905.webp)
 
 Konstanty Kościński o podziale parafii w Przechlewie. Druk z 1909 roku. [39](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+### Odznaka za drogę
+
+Gottlieb Splett z Czarnoszyc był przodownikiem robotników, którzy naprawiali szosy. W lutym 1906 roku gazeta podała, że król dał mu Powszechną Odznakę Honorową. Tego samego dnia wymieniono też przodownika Johanna Gollnicka z [Gwieździna](https://adamzorib.github.io/gwiezdzin/). [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ANGG5O3562OI2IUE4A5IEZJSVO6GAT72?issuepage=1) Ile lat Splett pracował na drogach, nie wiemy.
 
 ### Listy strat
 
@@ -378,6 +402,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1893** — Pięciu wyborców z Bergelau. [30](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
 
+**16 II 1894** — Wyznaczony termin w sądzie. Wezwano też dwie siostry, które miały mieszkać w Chicago. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HUWZCE6HBW45EYAYTHZEFWWY6NOB2KF6?issuepage=22)
+
 **17 V 1894** — Piorun pali oborę. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72253694)
 
 **VII 1895** — Majątek kupuje Moses. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_164_158561)
@@ -394,11 +420,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IV 1902** — Upadłość Rakowa. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357048)
 
+**V 1903** — Gazeta: Kristeller, najpewniej z Czarnoszyc, dał pięć marek dla ofiar pogromu w Kiszyniowie. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BBUX2KUPZDC6LV75KUSLDFKIFCU4IFEL?issuepage=4)
+
 **IX 1903** — W Chojnicach pęka wóz z robotnikami, którzy jechali do majątku. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/55W2TPGTWH36VIND2LBBJK7JBMALOLA7?issuepage=6)
 
 **26 III 1905** — Wieś przechodzi do parafii w Kiełpinie. [39](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 **21 XI 1905** — Wyznaczony dzień licytacji majątku. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IYHZD2HSELUDDKSMFTQZLK3HYMUY56OE?issuepage=4)
+
+**II 1906** — Gazeta podaje, że Gottlieb Splett dostał odznakę za pracę na drogach. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ANGG5O3562OI2IUE4A5IEZJSVO6GAT72?issuepage=1)
 
 **1914–1919** — Listy strat z wojny. Przy 6 nazwiskach słowo „nie żyje”. [81](https://doi.org/10.5281/zenodo.18330751)
 
@@ -936,6 +966,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 115. [Pruska Izba Poselska, druk nr 114 z 1899 roku, s. 2281–2283](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23) · DE  
    Protest po wyborach z 3 listopada 1898 roku. Pierwszy podpis: „Rakow, Rittergutsbesitzer, Bergelau”. — Tekst rozpoznany maszynowo · XII 2026
+
+116. [Deutscher Reichsanzeiger, 25 XI 1893](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HUWZCE6HBW45EYAYTHZEFWWY6NOB2KF6?issuepage=22) · DE  
+   S. 22: wezwanie do sądu w Człuchowie. Marie i Rosalie Warmbier z „Bergelau” mają mieszkać w Chicago. — Odczyt ze skanu · XII 2026
+
+117. [Berliner Tageblatt, 19 V 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BBUX2KUPZDC6LV75KUSLDFKIFCU4IFEL?issuepage=4) · DE  
+   S. 4: zbiórka dla Kiszyniowa. Na liście: „M. Kristeller, Bergelau 5 M.” i „Aus Hannys Sparbüchse 5 M.”. Powiatu nie podano. — Odczyt ze skanu · XII 2026
+
+118. [Kishinev pogrom, angielska Wikipedia](https://en.wikipedia.org/wiki/Kishinev_pogrom) · EN  
+   Pogrom z 19–21 kwietnia 1903 roku. Zginęło od 40 do 49 Żydów. — Opracowanie wtórne · odczyt XII 2026
+
+119. [Deutsche Tageszeitung, 14 IX 1901](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VOXQV3UYUAWGXFA3BVM5SMIBMO4II3YC?issuepage=14) · DE  
+   S. 14: Max Kristeller chce wydzierżawić swój majątek „Vogelsang (Vorwerk Bergelau) bei Konitz”, około 1000 mórg. — Odczyt ze skanu · XII 2026
+
+120. [Deutscher Reichsanzeiger, 19 II 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ANGG5O3562OI2IUE4A5IEZJSVO6GAT72?issuepage=1) · DE  
+   S. 1: Powszechna Odznaka Honorowa dla przodownika robotników drogowych Gottlieba Spletta, „Bergelau im Kreise Schlochau”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
