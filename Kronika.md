@@ -40,11 +40,11 @@ Pięć lat później, 9 maja 1373 roku, 27 łanów w Bergelow dostał Clawko z
 
 ### Cztery marki
 
-W sierpniu 1408 roku skarbnik wielkiego mistrza zapisał cztery marki dla Hermana Davida i Jocuba Davida „z Birgelaw koło Człuchowa”. Tak nazywały się Czarnoszyce. Za co dostali pieniądze, nie napisał. [59](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514)
+W sierpniu 1408 roku skarbnik wielkiego mistrza zapisał cztery marki dla Hermana Davida i Jocuba Davida „z Birgelaw koło Człuchowa”. To jedna z dawnych pisowni nazwy Bergelau. Za co dostali pieniądze, nie napisał. [59](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514)
 
 ## 1454–1772 · Pięcioro właścicieli jednej wsi
 
-### Katarzyna
+### Wdowa Katarzyna i jej sąsiedzi
 
 W 1570 roku we wsi zapisanej jako „Czarnoszicze” gospodarowało pięcioro szlacheckich właścicieli. Pierwsza w spisie jest Katarzyna, wdowa po Piotrze Bogoschu. Na półtora łanu siedzieli chłopi, a trzy i pół trzymała na własny użytek. Obok niej Maciej Lebanski miał dziewięć łanów, Joachim i Bastian Lebanscy po sześć, Jan Rątki pięć. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
 
@@ -68,13 +68,9 @@ Za wodą, „nad jeziorem i granicą Czarnicy”, leżała osada Czarze. Należ
 
 ## 1772–1871 · Tłumacz, dezerter i jezioro
 
-### Numer 5, litera E
+### Dział Petroneli
 
-![Wieś nad wodą](assets/mapa1800.webp)
-
-Mapa Schroettera. Bergelau leży tuż przy brzegu jeziora. [13](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
-
-Wieś dalej dzieliła się na działy. 20 lipca 1803 roku Petronela, z domu Polszyńska, przejęła od Melchiora Janty Połczyńskiego dział numer 5, litera E. Do urzędowych ksiąg wpisano ją dopiero w 1829 roku. Wcześniej nosiła nazwisko Wysocka, a teraz już Kalkstein-Osłowska. [15](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=284)
+Wieś dalej dzieliła się na działy. 20 lipca 1803 roku Petronela, z domu Polszyńska, czyli najpewniej Połczyńska, przejęła od Melchiora Janty Połczyńskiego dział numer 5, litera E. Do urzędowych ksiąg wpisano ją dopiero w 1829 roku. Wcześniej nosiła nazwisko Wysocka, a teraz już Kalkstein-Osłowska. [15](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=284)
 
 ![Numer 5, litera E](assets/udzial1829.webp)
 
@@ -82,19 +78,19 @@ Urzędowa wiadomość o tym, że dział Petroneli wpisano do ksiąg. [15](https
 
 ### Dług u matki
 
-Petronela Kalkstein-Osłowska, właścicielka jednego z działów wsi, była winna pieniądze matce, Katarzynie Połczyńskiej. W 1801 roku matka zapisała w testamencie sumę: 666 talarów i 20 groszy. Połowę darowała Petroneli. Drugą połowę Petronela miała oddać siostrze Annie. Matka zmarła w 1827 roku. Petronela nie uznała długu. Ustalono mniejszą sumę: 266 talarów i 20 groszy z odsetkami. [66](https://archive.org/details/pbc.gda.pl.Nr_049_75466/page/n7)
+Petronela była winna pieniądze matce, Katarzynie Połczyńskiej. W 1801 roku matka zapisała w testamencie sumę: 666 talarów i 20 groszy. Połowę darowała Petroneli. Drugą połowę Petronela miała oddać siostrze Annie. Matka zmarła w 1827 roku. Petronela nie uznała długu. Ustalono mniejszą sumę: 266 talarów i 20 groszy z odsetkami. [66](https://archive.org/details/pbc.gda.pl.Nr_049_75466/page/n7)
 
 ![666 talarów](assets/testament1869.webp)
 
 Sąd w Człuchowie opisuje testament z 1801 roku i spór o dług. [66](https://archive.org/details/pbc.gda.pl.Nr_049_75466/page/n7)
 
-Dług wpisano na jeden z działów w Czarnoszycach. Dział w końcu sprzedano na licytacji, a po różnych wypłatach zostały w sądzie 243 talary. Anna nie dożyła spadku. W 1858 roku uznano, że jej część należy się wszystkim spadkobiercom matki. W grudniu 1869 roku sąd w Człuchowie wciąż ich szukał. [66](https://archive.org/details/pbc.gda.pl.Nr_049_75466/page/n7) Od testamentu minęło 68 lat.
+Dług wpisano na jeden z działów w Czarnoszycach. Dział w końcu sprzedano na licytacji, a po różnych wypłatach zostały w sądzie 243 talary. Anna nie dożyła spadku. W 1858 roku uznano, że jej część należy się wszystkim spadkobiercom matki. W grudniu 1869 roku sąd w Człuchowie wciąż ich szukał. [66](https://archive.org/details/pbc.gda.pl.Nr_049_75466/page/n7)
 
 ### Podleśniczy czyta o Krzyżakach
 
 W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki są nazwiska tych, którzy ją zamówili. Jest wśród nich podleśniczy Hennig z „Berglau”, najpewniej z Bergelau, czyli z Czarnoszyc. [77](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) Stoi między radcami, proboszczami i oficerami. Tutejszej szkoły na liście nie ma, choć książkę zamówiły szkoły w [czterdziestu trzech wsiach](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) z naszego portalu.
 
-### Szabla w starej pochwie
+### List gończy za dezerterem
 
 15 maja 1837 roku z pułku w Gdańsku uciekł muszkieter Karl Dickmann. Przed wojskiem mieszkał w Bergelau. List gończy opisuje go od stóp do głów: 23 i pół roku, jasne włosy, szare oczy, spiczasty, lekko garbaty nos, z przodu na podudziu rana po uderzeniu. Mówił po polsku i po niemiecku. Zabrał nową kurtkę, stare czako i szablę w starej pochwie. [16](https://www.digitale-sammlungen.de/de/view/bsb10694669?page=344)
 
@@ -106,15 +102,21 @@ Szukano muszkietera Karla Dickmanna. Ostatnio mieszkał w Bergelau. [16](https:
 
 W 1839 roku Franciszek Strehl był tłumaczem i sekretarzem sądu w Człuchowie. „Ożeniwszy się z wdową po Kalksteinie Osłowskim, wyprowadził się z Człuchowa i objął dobra żony Czarnice”, zapisał Konstanty Kościński. [17](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Czy była to Petronela, nie wiemy. W 1839 roku miałaby ponad pięćdziesiąt lat.
 
-W sierpniu 1838 roku w najniższej klasie gimnazjum w Chojnicach uczył się dziesięcioletni Const. von Oslowski, urodzony w Czarnoszycach. [75](https://archive.org/details/kpbc.umk.pl.534_konitz_programmwomit_1838_001_211290/page/n57) Imię zapisano skrótem. Najpewniej był to Constantin, czyli Konstanty.
+Takie samo nazwisko, Osłowski, nosił uczeń gimnazjum w Chojnicach. W sierpniu 1838 roku był w najniższej klasie i miał dziesięć lat. Zapisano go jako „Const. von Oslowski”, urodzonego w Czarnoszycach. [75](https://archive.org/details/kpbc.umk.pl.534_konitz_programmwomit_1838_001_211290/page/n57) Imię zapisano skrótem. Najpewniej był to Constantin, czyli Konstanty.
 
-### Jedenasta rano, 10 lipca 1844 roku
+### Sąd wzywa zaginionego żołnierza
 
 Johann Orlikowski z Bergelau miał służyć najpierw w wojsku pruskim, potem w rosyjskim. Od 1815 roku nie dał znaku życia. Ojciec zmarł w 1822 roku. Po dwudziestu ośmiu latach sąd ogłosił w gazecie, że czeka na niego 10 lipca 1844 roku o jedenastej. Jeśli się nie zgłosi, zostanie uznany za zmarłego. [18](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS029448_85162413)
 
 ### Jezioro znika
 
-Na mapie z około 1800 roku wieś leży tuż nad jeziorem. [13](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) 29 marca 1871 roku ogłoszono, że właściciel majątku, Strehl, chce osuszyć dwa jeziora. Jedno nazywało się po prostu Bergelauer Dorfsee, jezioro wiejskie. Trzecie, Wengorszin, miało opaść. [21](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=334)
+Na mapie z około 1800 roku wieś leży tuż nad jeziorem. [13](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+![Wieś nad wodą](assets/mapa1800.webp)
+
+Mapa Schroettera. Bergelau leży tuż przy brzegu jeziora. [13](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+29 marca 1871 roku ogłoszono, że właściciel majątku, Strehl, chce osuszyć dwa jeziora. Jedno nazywało się po prostu Bergelauer Dorfsee, jezioro wiejskie. Trzecie, Wengorszin, miało opaść. [21](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=334)
 
 ![Dwa jeziora do osuszenia](assets/jeziora1871.webp)
 
@@ -122,7 +124,7 @@ Ogłoszenie rejencji z 29 marca. Czas na sprzeciw już minął. Spóźnieni mie
 
 Na mapie z 1940 roku przy wsi nie ma już wody. Jest mokra łąka pocięta rowami. [46](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) Kiedy woda zeszła, nie wiemy. Drugie jezioro z ogłoszenia istniało najpewniej jeszcze w 1887 roku. Botanicy znaleźli wtedy koło wsi „See Gollaczin”, a w nim białe grzybienie. [61](https://www.digitale-sammlungen.de/en/view/bsb11521546?page=101) Trzecie jezioro zostało. W 1949 roku dostało polską nazwę Węgorsko. [62](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406149/page/n3/mode/1up)
 
-### Mało tutejszych
+### Spis z 1871 roku
 
 W grudniu 1871 roku w dwudziestu domach mieszkało 250 osób, w tym czternaście w karczmie Katharinchenkrug, dziś w Katarzynkach. Tylko 95 z nich urodziło się na miejscu. Czytać i pisać umiały 43 osoby, 127 nie umiało. [23](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Szkoły we wsi nie było, dzieci należały do szkoły w [Polnicy](https://adamzorib.github.io/polnica/). [20](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n207/mode/1up)
 
@@ -142,7 +144,7 @@ Lista zaprzysiężonych naczelników okręgów w gazecie z Gdańska, 24 czerwc
 
 1 stycznia 1887 roku w Czarnicach urodził się Mieczysław Strehl, syn Władysława, właściciela majątku. 6 sierpnia 1891 roku przyszedł na świat jego brat Leon. [27](https://polona.pl/preview/9eae6d06-1975-42b7-9ca9-bbd6726e4cae) [25](https://pl.wikipedia.org/wiki/Leon_Strehl) Wiosną następnego roku gazeta zapowiedziała, że 13 maja majątek Strehlów, 3529 mórg, pójdzie pod młotek. [28](https://archive.org/details/kpbc.umk.pl.KM_01427_1892_081_155983) Leon miał wtedy dziewięć miesięcy.
 
-### Ksiądz
+### Ksiądz Mieczysław Strehl
 
 Mieczysław poszedł do szkoły w Poznaniu. Należał do tajnych kółek, w których uczniowie poznawali polską historię, i pisał do „Gazetki dla Dzieci”. Został księdzem. 2 stycznia 1919 roku mówił kazanie, gdy Gostyń przechodził w polskie ręce, a potem pomagał powstańcom wielkopolskim. Gazeta nazwała go później ich kapelanem, [27](https://polona.pl/preview/9eae6d06-1975-42b7-9ca9-bbd6726e4cae) ale biograf pisze, że nikt go nim nie mianował. [64](https://muzeum.gostyn.pl/wp-content/Gostynski_Slownik_Biograficzny/S/strehl%20mieczys%C5%82aw%2C%20ks..pdf)
 
@@ -182,13 +184,13 @@ Druk sejmowy: rolnik, inspektor, robotnik, owczarz i ogrodnik. [30](https://www
 
 ### Dwie siostry, podobno w Chicago
 
-W listopadzie 1893 roku piekarz Teggatz z Chojnic pozwał gospodarza Josepha Knittera z Czarnoszyc. Chodziło o 300 marek z odsetkami. Dług zapisano kiedyś dla chojnickiego szewca. Piekarz przejął go dopiero 3 listopada. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HUWZCE6HBW45EYAYTHZEFWWY6NOB2KF6?issuepage=22)
+W listopadzie 1893 roku piekarz Teggatz z Chojnic pozwał gospodarza Josepha Knittera z Czarnoszyc. Chodziło o 300 marek z odsetkami. Dług zapisano kiedyś dla chojnickiego szewca. Piekarz przejął go dopiero 3 listopada. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HUWZCE6HBW45EYAYTHZEFWWY6NOB2KF6?issuepage=22)
 
-Pozwał też dzieci Rosy, zmarłej żony Knittera. Dwie córki z jej pierwszego małżeństwa, Marie i Rosalie Warmbier, były już dorosłe. Adresu nikt nie znał. Miały mieszkać „podobno w Chicago w Ameryce”. Dlatego sąd w Człuchowie wezwał je przez gazetę, na 16 lutego 1894 roku w południe. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HUWZCE6HBW45EYAYTHZEFWWY6NOB2KF6?issuepage=22) Czy się o tym dowiedziały i jak skończyła się sprawa, nie wiemy.
+Pozwał też dzieci Rosy, zmarłej żony Knittera. Dwie córki z jej pierwszego małżeństwa, Marie i Rosalie Warmbier, były już dorosłe. Adresu nikt nie znał. Miały mieszkać „podobno w Chicago w Ameryce”. Dlatego sąd w Człuchowie wezwał je przez gazetę, na 16 lutego 1894 roku w południe. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HUWZCE6HBW45EYAYTHZEFWWY6NOB2KF6?issuepage=22) Czy się o tym dowiedziały i jak skończyła się sprawa, nie wiemy.
 
 ![Podobno w Chicago](assets/u_chicago1893.webp)
 
-Wezwanie do sądu z listopada 1893 roku. Marie i Rosalie Warmbier są „angeblich in Chicago in Amerika”, czyli podobno w Chicago w Ameryce. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HUWZCE6HBW45EYAYTHZEFWWY6NOB2KF6?issuepage=22)
+Wezwanie do sądu z listopada 1893 roku. Marie i Rosalie Warmbier są „angeblich in Chicago in Amerika”, czyli podobno w Chicago w Ameryce. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HUWZCE6HBW45EYAYTHZEFWWY6NOB2KF6?issuepage=22)
 
 ### Obora na trzysta stóp
 
@@ -200,7 +202,13 @@ Wiadomość z Człuchowa w gazecie z Torunia. [29](https://archive.org/detail
 
 ### Z rąk do rąk
 
-W połowie lat dziewięćdziesiątych dziewiętnastego wieku majątek należał już do ziemstwa, czyli banku właścicieli ziemskich. Na 4 kwietnia 1895 roku bank wyznaczył przetarg. Kto chciał licytować, musiał wpłacić dziesięć tysięcy marek. [31](https://archive.org/details/pbc.gda.pl.Nr_012_76216) W lipcu kupił go kupiec Moses z Lidzbarka Welskiego. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_164_158561) We wrześniu gazeta napisała, że majątek ma zostać podzielony na małe gospodarstwa. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_212_257504/page/n4) Wiosną 1896 roku Moses zamierzał założyć na jego ziemi osadę. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_122_257685/page/n4) W lipcu 1898 roku berlińska gazeta powtórzyła zarzut, że J. Moses, dawniej z Lidzbarka, zostawił w Czarnoszycach pięciu osadników. Mieli postawić budynki i obsiać pola, ale ziemi na nich nie przepisał. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MR6NDPTF2HMYWP36BH2ISQ6NAXPNXVGE?issuepage=1) Dwa dni później ta sama gazeta podała coś innego. Moses, który dzielił Czarnoszyce, miał postąpić bez zarzutu. Ludzie z innej wsi skarżyli się na kogoś o tym samym nazwisku. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/643K7X42EUIJFYF3CQPBYCFUMLVBP6ZQ?issuepage=2) Część ziemi więc podzielono, ale co się stało z osadnikami, nie wiemy. Potem miał go Otto Rakow, który przyjechał z Balzen w Prusach Wschodnich. [72](https://archive.org/details/pbc.gda.pl.Nr_036_73081) W 1902 roku zbankrutował. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357048) W październiku 1905 roku majątkiem zarządzał Max Kristeller. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SLREMVGZAWJP32S6GTQ4WD2WFRAEIBZR?issuepage=7) Na początku 1907 roku kupił własny, koło Tucholi, z młynem i tartakiem. [80](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599160/page/n1) W spisie z 1895 roku obwód dworski miał 902 hektary. [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) Sam majątek był wkrótce dużo mniejszy. Książka adresowa z 1903 roku podaje 581 hektarów. [37](https://archive.org/details/WestPrussia-AddressBooks) Ponad trzysta hektarów musiało więc wcześniej przejść w inne ręce. W październiku 1909 roku urząd dołączył tę ziemię do obwodu państwowego lasu. [41](https://polona.pl/preview/838bf105-d4b1-4ef6-b20e-5a5a75ac2584) Książka adresowa z 1913 roku podaje jako właściciela Schütza. [42](https://archive.org/details/ThalackersGartenbesitzer) Pomyliła dwa majątki o tej samej nazwie. Drugie Bergelau, dzisiejsze Grodno, leżało koło [Lędyczka](https://adamzorib.github.io/ledyczek/), w powiecie złotowskim, i miało 1200 mórg. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KE2NXLZKH2UNYOJSPTEOECQGZPHXCWB7?issuepage=3) To ono w 1913 roku przeszło w ręce Schütza, za 440 000 marek. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GUSLLSSGIFUBNCD2C6QOXR2XUWGJKF74?issuepage=4) [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LGT6O7HVY4PUNCORFAMW5UOVDSGVXKYW?issuepage=3) Tutejszy majątek był państwowy, a dzierżawił go Greilich. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WXHUDLJTF6AQXXOSX7F7RCOUAZVYDEOS?issuepage=4) [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XWOCDZQTUX2OWRYHW7AWTWDIYWDEQCBN?issuepage=4)
+W połowie lat dziewięćdziesiątych dziewiętnastego wieku majątek należał już do ziemstwa, czyli banku właścicieli ziemskich. Na 4 kwietnia 1895 roku bank wyznaczył przetarg. Kto chciał licytować, musiał wpłacić dziesięć tysięcy marek. [31](https://archive.org/details/pbc.gda.pl.Nr_012_76216) W lipcu kupił go kupiec Moses z Lidzbarka Welskiego. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_164_158561) We wrześniu gazeta napisała, że majątek ma zostać podzielony na małe gospodarstwa. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_212_257504/page/n4) Wiosną 1896 roku Moses zamierzał założyć na jego ziemi osadę. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_122_257685/page/n4) W lipcu 1898 roku berlińska gazeta powtórzyła zarzut, że J. Moses, dawniej z Lidzbarka, zostawił w Czarnoszycach pięciu osadników. Mieli postawić budynki i obsiać pola, ale ziemi na nich nie przepisał. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MR6NDPTF2HMYWP36BH2ISQ6NAXPNXVGE?issuepage=1) Dwa dni później ta sama gazeta podała coś innego. Moses, który dzielił Czarnoszyce, miał postąpić bez zarzutu. Ludzie z innej wsi skarżyli się na kogoś o tym samym nazwisku. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/643K7X42EUIJFYF3CQPBYCFUMLVBP6ZQ?issuepage=2) Część ziemi więc podzielono, ale co się stało z osadnikami, nie wiemy.
+
+Potem właścicielem był Otto Rakow, który przyjechał z Balzen w Prusach Wschodnich. [72](https://archive.org/details/pbc.gda.pl.Nr_036_73081) W 1902 roku zbankrutował. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357048) W październiku 1905 roku majątkiem zarządzał Max Kristeller. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SLREMVGZAWJP32S6GTQ4WD2WFRAEIBZR?issuepage=7)
+
+21 listopada 1905 roku majątek miał iść na licytację. Liczył 573 hektary, z czego 22 zajmowało jezioro Wengorczyn, najpewniej dzisiejsze Węgorsko. Działała w nim gorzelnia. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IYHZD2HSELUDDKSMFTQZLK3HYMUY56OE?issuepage=4) Już wiosną 1906 roku należał do państwa. Dzierżawcą był Greilich. Jego żona szukała przez gazetę wychowawczyni do trojga dzieci w wieku od sześciu do ośmiu lat. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OIHI36NXVYNE6VQ2YB5XPBEGN3QK5G4M?issuepage=12) W październiku 1912 roku gazeta podała, że Greilich dostał tytuł „Königlicher Oberamtmann”. Dawano go dzierżawcom państwowych majątków. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RBYNG3BPV2NWJOC5H4EXVBL3AGXC3TZG?issuepage=11)
+
+W spisie z 1895 roku obwód dworski miał 902 hektary. [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) Sam majątek był wkrótce dużo mniejszy. Książka adresowa z 1903 roku podaje 581 hektarów. [37](https://archive.org/details/WestPrussia-AddressBooks) Ponad trzysta hektarów musiało więc wcześniej przejść w inne ręce. W październiku 1909 roku urząd dołączył tę ziemię do obwodu państwowego lasu. [41](https://polona.pl/preview/838bf105-d4b1-4ef6-b20e-5a5a75ac2584) Książka adresowa z 1913 roku podaje jako właściciela Schütza, ale to pomyłka. [42](https://archive.org/details/ThalackersGartenbesitzer) Schütz kupił wtedy drugie Bergelau, dzisiejsze Grodno koło [Lędyczka](https://adamzorib.github.io/ledyczek/). [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GUSLLSSGIFUBNCD2C6QOXR2XUWGJKF74?issuepage=4) Tutejszy majątek nadal dzierżawił od państwa Greilich. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WXHUDLJTF6AQXXOSX7F7RCOUAZVYDEOS?issuepage=4) [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XWOCDZQTUX2OWRYHW7AWTWDIYWDEQCBN?issuepage=4)
 
 ### Dwór szuka ludzi
 
@@ -212,11 +220,11 @@ Inspektor, czyli zarządca, miał dostać na początek 500 marek rocznie. Musia
 
 We wrześniu 1897 roku pod Chojnicami zabito pocztyliona Fritza. Tę sprawę opisuje [kronika Nieżywięcia](https://adamzorib.github.io/niezywiec/#poczta). Gazeta przypomniała wtedy, że wcześniej ktoś próbował napaść gospodarza z Polnicy i stangreta z Bergelau. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_221_264740) Pod koniec września gazeta z Grudziądza tę historię odwołała. Gospodarza i woźnicę zagadnęli tylko po przyjacielsku znajomi robotnicy. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_228_264750/page/n1/mode/1up)
 
-### Pierwszy podpis
+### Protest po wyborach
 
-3 listopada 1898 roku w Chojnicach wybierano posłów do pruskiego sejmu. Ksiądz Gehrt przegrał kilkoma głosami z człuchowskim landratem, czyli starostą. O tych wyborach opowiada [kronika Człuchowa](https://adamzorib.github.io/czluchow/#posel1898). Przeciwnicy landrata wysłali potem do Berlina protest. Pierwszy podpisał się Rakow, właściciel Czarnoszyc. Dalej podpisali się między innymi właściciel majątku z [Konarzyn](https://adamzorib.github.io/konarzyny/), gospodarz z Granowa i dwaj księża, w tym sam Gehrt. [115](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
+3 listopada 1898 roku w Chojnicach wybierano posłów do pruskiego sejmu. Ksiądz Gehrt przegrał kilkoma głosami z człuchowskim landratem, czyli starostą. O tych wyborach opowiada [kronika Człuchowa](https://adamzorib.github.io/czluchow/#posel1898). Przeciwnicy landrata wysłali potem do Berlina protest. Pierwszy podpisał się Rakow, właściciel Czarnoszyc. Dalej podpisali się między innymi właściciel majątku z [Konarzyn](https://adamzorib.github.io/konarzyny/), gospodarz z Granowa i dwaj księża, w tym sam Gehrt. [113](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
 
-Skarżyli się na naciski. Jako przykład podali [naczelnika gminy ze Słupi](https://adamzorib.github.io/slupia/#fedtke), który trzy razy oddawał głos. Prosili sejm, żeby wezwał ministra do skończenia z „pożałowania godnymi stosunkami w powiecie człuchowskim”. [115](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23) Tak pisała strona, która przegrała.
+Skarżyli się na naciski. Jako przykład podali [naczelnika gminy ze Słupi](https://adamzorib.github.io/slupia/#fedtke), który trzy razy oddawał głos. Prosili sejm, żeby wezwał ministra do skończenia z „pożałowania godnymi stosunkami w powiecie człuchowskim”. [113](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23) Tak pisała strona, która przegrała.
 
 ### Murarze do gorzelni
 
@@ -230,13 +238,13 @@ To najpewniej Johann Winter, przedsiębiorca budowlany z Przechlewa. [84](https
 
 ### Pięć marek dla Kiszyniowa
 
-W kwietniu 1903 roku w Kiszyniowie, w carskiej Rosji, był pogrom. Tłum napadał na Żydów. Zabito co najmniej czterdzieści osób. [118](https://en.wikipedia.org/wiki/Kishinev_pogrom) W Niemczech żydowski związek pomocy zbierał pieniądze dla ofiar. 19 maja berlińska gazeta wydrukowała długą listę ludzi, którzy coś dali. Jest na niej „M. Kristeller, Bergelau”. Dał pięć marek. Kilka wierszy wyżej ktoś wpłacił pięć marek „ze skarbonki Hanny”. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BBUX2KUPZDC6LV75KUSLDFKIFCU4IFEL?issuepage=4)
+W kwietniu 1903 roku w Kiszyniowie, w carskiej Rosji, był pogrom. Tłum napadał na Żydów. Zabito co najmniej czterdzieści osób. [116](https://en.wikipedia.org/wiki/Kishinev_pogrom) W Niemczech żydowski związek pomocy zbierał pieniądze dla ofiar. 19 maja berlińska gazeta wydrukowała długą listę ludzi, którzy coś dali. Jest na niej „M. Kristeller, Bergelau”. Dał pięć marek. Kilka wierszy wyżej ktoś wpłacił pięć marek „ze skarbonki Hanny”. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BBUX2KUPZDC6LV75KUSLDFKIFCU4IFEL?issuepage=4)
 
 ![Lista ludzi, którzy pomogli](assets/u_kristeller1903.webp)
 
-Fragment listy z 19 maja 1903 roku. Jest na nim „Aus Hannys Sparbüchse”, czyli ze skarbonki Hanny, a niżej „M. Kristeller, Bergelau 5 M.”. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BBUX2KUPZDC6LV75KUSLDFKIFCU4IFEL?issuepage=4)
+Fragment listy z 19 maja 1903 roku. Jest na nim „Aus Hannys Sparbüchse”, czyli ze skarbonki Hanny, a niżej „M. Kristeller, Bergelau 5 M.”. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BBUX2KUPZDC6LV75KUSLDFKIFCU4IFEL?issuepage=4)
 
-Powiatu gazeta nie podała, a wieś o nazwie Bergelau była też w powiecie złotowskim. To jednak najpewniej Max Kristeller. W 1901 roku miał koło Chojnic własny majątek. W ogłoszeniu nazwał go folwarkiem Bergelau. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VOXQV3UYUAWGXFA3BVM5SMIBMO4II3YC?issuepage=14) W 1905 roku zarządzał majątkiem w Czarnoszycach. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SLREMVGZAWJP32S6GTQ4WD2WFRAEIBZR?issuepage=7) Trzy lata przed tą zbiórką w pobliskich Chojnicach antysemici kłamali, że Żydzi zabili gimnazjalistę. Napadano wtedy na Żydów także w okolicy. [85](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re)
+Powiatu gazeta nie podała, a wieś o nazwie Bergelau była też w powiecie złotowskim. To jednak najpewniej Max Kristeller. W 1901 roku miał koło Chojnic własny majątek. W ogłoszeniu nazwał go folwarkiem Bergelau. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VOXQV3UYUAWGXFA3BVM5SMIBMO4II3YC?issuepage=14) W 1905 roku zarządzał majątkiem w Czarnoszycach. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SLREMVGZAWJP32S6GTQ4WD2WFRAEIBZR?issuepage=7) Na początku 1907 roku kupił inny, koło Tucholi, z młynem i tartakiem. [80](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599160/page/n1) Trzy lata przed tą zbiórką także w Chojnicach i okolicy napadano na Żydów. [85](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re)
 
 ### Piętnaście osób na wozie
 
@@ -254,7 +262,7 @@ Konstanty Kościński o podziale parafii w Przechlewie. Druk z 1909 roku. [3
 
 ### Odznaka za drogę
 
-Gottlieb Splett z Czarnoszyc był przodownikiem robotników, którzy naprawiali szosy. W lutym 1906 roku gazeta podała, że król dał mu Powszechną Odznakę Honorową. Tego samego dnia wymieniono też przodownika Johanna Gollnicka z [Gwieździna](https://adamzorib.github.io/gwiezdzin/). [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ANGG5O3562OI2IUE4A5IEZJSVO6GAT72?issuepage=1) Ile lat Splett pracował na drogach, nie wiemy.
+Gottlieb Splett z Czarnoszyc był przodownikiem robotników, którzy naprawiali szosy. W lutym 1906 roku gazeta podała, że król dał mu Powszechną Odznakę Honorową. Tego samego dnia wymieniono też przodownika Johanna Gollnicka z [Gwieździna](https://adamzorib.github.io/gwiezdzin/). [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ANGG5O3562OI2IUE4A5IEZJSVO6GAT72?issuepage=1) Ile lat Splett pracował na drogach, nie wiemy.
 
 ### Listy strat
 
@@ -268,15 +276,13 @@ Ernst Krause był ranny na trzech listach: we wrześniu 1915, w kwietniu 1916 i
 
 ### Czynsz liczony w życie
 
-21 listopada 1905 roku majątek miał iść na licytację. Liczył 573 hektary, z czego 22 zajmowało jezioro Wengorczyn, najpewniej dzisiejsze Węgorsko. Działała w nim gorzelnia. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IYHZD2HSELUDDKSMFTQZLK3HYMUY56OE?issuepage=4) Już wiosną 1906 roku należał do państwa. Dzierżawcą był Greilich. Jego żona szukała przez gazetę wychowawczyni do trojga dzieci w wieku od sześciu do ośmiu lat. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OIHI36NXVYNE6VQ2YB5XPBEGN3QK5G4M?issuepage=12) W październiku 1912 roku gazeta podała, że Greilich dostał tytuł „Königlicher Oberamtmann”. Dawano go dzierżawcom państwowych majątków. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RBYNG3BPV2NWJOC5H4EXVBL3AGXC3TZG?issuepage=11)
-
-W marcu 1923 roku Greilich ciągle tu był, a urząd ogłosił przetarg na następne osiemnaście lat: od 1 lipca 1924 do 30 czerwca 1942 roku. Majątek miał teraz niecałe 455 hektarów. Czynszu nie podawano w markach. Kto chciał dzierżawić, miał napisać, ile cetnarów żyta da za każdy hektar. Musiał też udowodnić, że ma majątek wart co najmniej 20 cetnarów żyta na hektar, i kupić zwierzęta, maszyny i wyposażenie gorzelni. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DLUTNF6KM4SGXCCZPDTYAHP5BAJ3EFFU?issuepage=5) Był to czas wielkiej inflacji, najpewniej dlatego liczono w zbożu.
+W marcu 1923 roku Greilich, dzierżawca państwowego majątku, ciągle tu był, a urząd ogłosił przetarg na następne osiemnaście lat: od 1 lipca 1924 do 30 czerwca 1942 roku. Majątek miał teraz niecałe 455 hektarów. Czynszu nie podawano w markach. Kto chciał dzierżawić, miał napisać, ile cetnarów żyta da za każdy hektar. Musiał też udowodnić, że ma majątek wart co najmniej 20 cetnarów żyta na hektar, i kupić zwierzęta, maszyny i wyposażenie gorzelni. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DLUTNF6KM4SGXCCZPDTYAHP5BAJ3EFFU?issuepage=5) Był to czas wielkiej inflacji, najpewniej dlatego liczono w zbożu.
 
 ![Majątek do wydzierżawienia](assets/u_dzierzawa1923.webp)
 
 Ogłoszenie o przetargu na dzierżawę majątku Bergelau, czyli Czarnoszyc, 28 marca 1923 roku. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DLUTNF6KM4SGXCCZPDTYAHP5BAJ3EFFU?issuepage=5)
 
-Czy przetarg się odbył i kto go wygrał, nie wiemy. Do 1942 roku i tak nikt całego majątku nie dzierżawił, bo po 1924 roku większość ziemi podzielono. [43](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
+Czy przetarg się odbył i kto go wygrał, nie wiemy. Większość ziemi wkrótce podzielono. [43](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
 
 ### Podział majątku
 
@@ -284,7 +290,7 @@ Po 1924 roku ziemia dworska przeszła w większości w ręce drobnych gospoda
 
 ### Nowi gospodarze
 
-Po podziale majątku gospodarze musieli wiele rzeczy zrobić razem. 30 listopada 1926 roku uchwalili statut spółdzielni, która miała prowadzić gorzelnię. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SAFOOAP3XNHYYNUF4PEBQZRBPKFL66AF?issuepage=19) W lutym 1930 roku powstała druga. Miała zbudować we wsi sieć elektryczną i kupować prąd. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7FITT42ZUFCQH5HUHRKJD2RV2BEY2IFJ?issuepage=19)
+Po podziale majątku gospodarze założyli dwie spółdzielnie. 30 listopada 1926 roku uchwalili statut pierwszej. Miała prowadzić gorzelnię. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SAFOOAP3XNHYYNUF4PEBQZRBPKFL66AF?issuepage=19) W lutym 1930 roku powstała druga. Miała zbudować we wsi sieć elektryczną i kupować prąd. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7FITT42ZUFCQH5HUHRKJD2RV2BEY2IFJ?issuepage=19)
 
 Skąd przyjechali, wiemy tylko częściowo. 17 lipca 1932 roku o czwartej po południu w gospodzie Landgrafa miało się odbyć zebranie spółdzielni osadniczej z Piły. W nazwie miała „wypartych osadników” ze Wschodu. Byli to najpewniej Niemcy, którzy wyjechali z ziem przyznanych Polsce. Zebranie zwołało z upoważnienia sądu trzynastu członków, w ich imieniu Anton Lange i Josef Steppelkamp. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2PGJNSBBPI5DW63UVQPTZAN425OL63KY?issuepage=19)
 
@@ -294,7 +300,7 @@ Inni przyszli pewnie z Oldenburga, z północnego zachodu Niemiec. Nekrolog z�
 
 W urzędowym wykazie szkół powiatu z listopada 1900 roku Czarnoszyc nie ma. [88](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) W 1927 roku wieś miała już własną szkołę, katolicką, z dwiema klasami. Uczyło się w niej siedemdziesięcioro dzieci, w tym trzynaścioro ewangelickich. Nauczycieli było dwóch. [45](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
-### Rok 1945
+### Co wiemy o 1945 roku
 
 Nie znaleźliśmy relacji o tym, co działo się tu na początku 1945 roku, co stało się z mieszkańcami i czy przetrwał dwór. Jeśli ktoś ją ma, prosimy o wiadomość.
 
@@ -312,7 +318,7 @@ Urzędowy spis nowych nazw. [2](https://polona.pl/preview/99632b29-96ee-4580-bfc
 
 W 1953 roku chłopi z Czarnoszyc założyli spółdzielnię produkcyjną. Gazeta podała to w jednym zdaniu z wiadomością o [Prusinowie](https://adamzorib.github.io/prusinowo/). [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3796) W 1954 roku wieś weszła do gromady, czyli małej gminy, w Polnicy. [89](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) W maju 1961 roku zatwierdzono statut Spółki Wodnej Czarnoszyce. [90](https://polona.pl/preview/c8e9c7f5-a506-4b45-8df6-7a77d3abd0e3) Chodziło najpewniej o rowy i odwadnianie pól.
 
-### Dwaj podczaszowie
+### Uczta w nowej świetlicy
 
 W czerwcu 1966 roku wieś świętowała Tysiąclecie Polski. Miało być pod lipami, ale bano się deszczu. Usiedli więc w świetlicy, którą otwarto tego samego dnia. Dwadzieścia trzy rodziny zasiadły do wspólnej uczty. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66246)
 
@@ -322,11 +328,13 @@ O 14.30 młodzież ze sztandarami stanęła przed domem sołtysa Cajtela. Z or
 
 W 1967 roku Jan Cajtel miał dwanaście hektarów i wszystko liczył. Obliczył też konia. Zjadał dwie tony zboża rocznie. Za tyle samo kółko rolnicze mogło zrobić maszynami wszystkie najważniejsze prace w polu. Rok wcześniej przestał trzymać dwa konie. Został mu jeden. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693)
 
-Zapisywał każdy wydatek, sam robił pustaki i budował garaż na samochód. Zbierał po trzy tony zboża z hektara. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693) We wrześniu 1967 roku gazeta podała wyniki konkursu „Złota Wiecha” na najlepszą oborę. Obora gospodyni z Czarnoszyc była wśród czternastu wytypowanych w całym województwie. Nagrody dostały trzy inne. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66745) W pierwszym kwartale 1973 roku najwięcej mleka spośród rolników powiatu sprzedał Robert Blank, też z Czarnoszyc. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72682) We wrześniu 1983 roku gazeta podała, że Antoni Cajtel został młodzieżowym mistrzem w hodowli świń na mięso. Konkurs dotyczył 1982 roku. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3829)
+Zapisywał każdy wydatek, sam robił pustaki i budował garaż na samochód. Zbierał po trzy tony zboża z hektara. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693)
 
-W 1971 roku gazeta chwaliła młodych rolników. Krystyna Wojtysiak z Czarnoszyc sprzedała prawie trzy tony ziarna z każdego hektara. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70782)
+### Najlepsi rolnicy
 
-### Przystanek
+We wrześniu 1967 roku gazeta podała wyniki konkursu „Złota Wiecha” na najlepszą oborę. Obora gospodyni z Czarnoszyc była wśród czternastu wytypowanych w całym województwie. Nagrody dostały trzy inne. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66745) W 1971 roku gazeta chwaliła młodych rolników. Krystyna Wojtysiak z Czarnoszyc sprzedała prawie trzy tony ziarna z każdego hektara. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70782) W pierwszym kwartale 1973 roku najwięcej mleka spośród rolników powiatu sprzedał Robert Blank, też z Czarnoszyc. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72682) We wrześniu 1983 roku gazeta podała, że Antoni Cajtel został młodzieżowym mistrzem w hodowli świń na mięso. Konkurs dotyczył 1982 roku. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3829)
+
+### Przystanek i remont świetlicy
 
 W marcu 1986 roku gazeta chwaliła wsie, których mieszkańcy sami biorą się do pracy. W Czarnoszycach zbudowali przystanek autobusowy i remontowali świetlicę. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3590)
 
@@ -342,21 +350,21 @@ Jesienią 2002 roku dzieci z Czarnoszyc dojeżdżały do podstawówki w Polni
 
 W listopadzie 2005 roku autobus z Człuchowa przyjeżdżał przez Polnicę trzy razy dziennie, od poniedziałku do piątku. Z Człuchowa odjeżdżał o 6.15, 12.50 i 15.50. Pierwszy i ostatni jechały dalej, do Chojnic. Na soboty i niedziele rozkład nie podawał żadnego. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81965)
 
-### Lusterko
+### Susza i samoloty
 
-W 2006 roku deszcze omijały Czarnoszyce. „Padało w Polnicy, kawałek dalej na szosie, a tu nic”, mówiła w lipcu gospodyni z małego, dziesięciohektarowego gospodarstwa. Jej mąż uważał okolicę za bardzo szczególną. Na dole były górki, „laski, piaski i kuraski”, jak mówią Kaszubi. W górze krzyżowały się trasy samolotów, które jego zdaniem zatruwały powietrze. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626)
+W 2006 roku deszcze omijały Czarnoszyce. „Padało w Polnicy, kawałek dalej na szosie, a tu nic”, mówiła w lipcu gospodyni z małego, dziesięciohektarowego gospodarstwa. Jej mąż uważał okolicę za bardzo szczególną. Na dole były górki, „laski, piaski i kuraski”, jak mówią Kaszubi. W górze krzyżowały się trasy samolotów, które jego zdaniem zatruwały powietrze. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626)
 
-„Tamten poleciał do Paryża, ten do Ameryki, a ten do Londynu”, pokazywał. Kiedy leciał ktoś bliski, gospodarz obiecał, że będzie mu „błyskał na pożegnanie lusterkiem”. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626)
+„Tamten poleciał do Paryża, ten do Ameryki, a ten do Londynu”, pokazywał. Kiedy leciał ktoś bliski, gospodarz obiecał, że będzie mu „błyskał na pożegnanie lusterkiem”. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626)
 
-Tego samego dnia do wsi przyjechała komisja z gminy. Miała policzyć straty po suszy. Na innym polu przewodniczący i rolnik weszli w zboże i wzięli do ręki kłosy żyta. „Puste lub z drobinkami spalonego ziarna”, stwierdziła komisja. Gmina mogła pomóc rolnikom przy podatku. Dla najmniejszego gospodarstwa jedna rata wynosiła siedemdziesiąt złotych. „W ubiegłym roku aż mi było wstyd i nawet wniosku nie złożyłem”, powiedział gospodarz. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626)
+Tego samego dnia do wsi przyjechała komisja z gminy. Miała policzyć straty po suszy. Na innym polu przewodniczący i rolnik weszli w zboże i wzięli do ręki kłosy żyta. „Puste lub z drobinkami spalonego ziarna”, stwierdziła komisja. Gmina mogła pomóc rolnikom przy podatku. Dla najmniejszego gospodarstwa jedna rata wynosiła siedemdziesiąt złotych. „W ubiegłym roku aż mi było wstyd i nawet wniosku nie złożyłem”, powiedział gospodarz. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626)
 
-### Dlaczego ta droga?
+### Remont drogi z Polnicy
 
 Już w 2000 roku droga z Polnicy do Czarnoszyc wymagała remontu. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59854) Wiosną 2009 roku powiat i gmina chciały zgłosić ją po państwowe pieniądze. Do gazety zadzwonili mieszkańcy Krzyżanek. Pytali, dlaczego ta droga, a nie ich. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82357)
 
 Sekretarz gminy odpowiedział, że pieniądze są na drogi, które łączą dwie ważniejsze. Droga do jednej wsi nie miała na co liczyć. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82357) Ta przez Czarnoszyce prowadziła dalej, do drogi z Chojnic do Bytowa. W listopadzie 2010 roku gazeta podała, że powiat i miasto Człuchów mają dotację na tę drogę i na jedną z ulic w mieście. Ostateczną listę miano dopiero ogłosić. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82659) Kiedy skończono remont, nie wiemy.
 
-### Dziś
+### Zielone Świątki na boisku
 
 Na przełomie maja i czerwca 2009 roku na boisku w Czarnoszycach odprawiono mszę i świętowano gminne Zielone Świątki. Osiemnaście kół gospodyń przygotowało sałatki. Jury nagrodziło wszystkie. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82358) W 2021 roku wieś miała 125 mieszkańców. [1](https://www.polskawliczbach.pl/wies_Czarnoszyce)
 
@@ -410,25 +418,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1893** — Pięciu wyborców z Bergelau. [30](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
 
-**16 II 1894** — Wyznaczony termin w sądzie. Wezwano też dwie siostry, które miały mieszkać w Chicago. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HUWZCE6HBW45EYAYTHZEFWWY6NOB2KF6?issuepage=22)
+**16 II 1894** — Wyznaczony termin w sądzie. Wezwano też dwie siostry, które miały mieszkać w Chicago. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HUWZCE6HBW45EYAYTHZEFWWY6NOB2KF6?issuepage=22)
 
 **17 V 1894** — Piorun pali oborę. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72253694)
 
 **VII 1895** — Majątek kupuje Moses. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_164_158561)
 
-**IX 1897** — Gazeta o próbie napadu na stangreta. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_221_264740)
-
-**VII 1898** — Gazeta pisze o pięciu osadnikach bez aktu własności, a dwa dni później broni Mosesa. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MR6NDPTF2HMYWP36BH2ISQ6NAXPNXVGE?issuepage=1) [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/643K7X42EUIJFYF3CQPBYCFUMLVBP6ZQ?issuepage=2)
-
-**X 1898** — Dwór szuka kowala, stelmacha i ogrodnika. [70](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_246_259307)
-
-**4 VII 1900** — Ogłoszenie: murarze do budowy gorzelni. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_153_260828/page/n9)
-
 **X 1900** — Gazeta pisze o kamiennych młotach wysłanych do muzeum. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_241_260919/page/n4)
 
 **IV 1902** — Upadłość Rakowa. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357048)
 
-**V 1903** — Gazeta: Kristeller, najpewniej z Czarnoszyc, dał pięć marek dla ofiar pogromu w Kiszyniowie. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BBUX2KUPZDC6LV75KUSLDFKIFCU4IFEL?issuepage=4)
+**V 1903** — Gazeta: Kristeller, najpewniej z Czarnoszyc, dał pięć marek dla ofiar pogromu w Kiszyniowie. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BBUX2KUPZDC6LV75KUSLDFKIFCU4IFEL?issuepage=4)
 
 **IX 1903** — W Chojnicach pęka wóz z robotnikami, którzy jechali do majątku. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/55W2TPGTWH36VIND2LBBJK7JBMALOLA7?issuepage=6)
 
@@ -436,9 +436,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **21 XI 1905** — Wyznaczony dzień licytacji majątku. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IYHZD2HSELUDDKSMFTQZLK3HYMUY56OE?issuepage=4)
 
-**II 1906** — Gazeta podaje, że Gottlieb Splett dostał odznakę za pracę na drogach. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ANGG5O3562OI2IUE4A5IEZJSVO6GAT72?issuepage=1)
+**II 1906** — Gazeta podaje, że Gottlieb Splett dostał odznakę za pracę na drogach. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ANGG5O3562OI2IUE4A5IEZJSVO6GAT72?issuepage=1)
+
+**IV 1906** — Gazeta: majątek jest już państwowy, dzierżawi go Greilich. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OIHI36NXVYNE6VQ2YB5XPBEGN3QK5G4M?issuepage=12)
 
 **1914–1919** — Listy strat z wojny. Przy 6 nazwiskach słowo „nie żyje”. [81](https://doi.org/10.5281/zenodo.18330751)
+
+**2 I 1919** — Ksiądz Strehl mówi kazanie, gdy Gostyń przechodzi w polskie ręce. [27](https://polona.pl/preview/9eae6d06-1975-42b7-9ca9-bbd6726e4cae)
 
 **28 III 1923** — Ogłoszenie o przetargu na dzierżawę. Czynsz ma być liczony w życie. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DLUTNF6KM4SGXCCZPDTYAHP5BAJ3EFFU?issuepage=5)
 
@@ -448,7 +452,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 V 1927** — Siedemdziesięcioro uczniów. [45](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
-**17 VII 1932** — Zwołane zebranie spółdzielni osadniczej w gospodzie Landgrafa. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2PGJNSBBPI5DW63UVQPTZAN425OL63KY?issuepage=19)
+**II 1930** — Powstaje spółdzielnia, która ma zbudować sieć elektryczną. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7FITT42ZUFCQH5HUHRKJD2RV2BEY2IFJ?issuepage=19)
+
+**2 XI 1939** — Niemcy aresztują księdza Mieczysława Strehla. [64](https://muzeum.gostyn.pl/wp-content/Gostynski_Slownik_Biograficzny/S/strehl%20mieczys%C5%82aw%2C%20ks..pdf)
 
 **21 II 1941** — Ksiądz Mieczysław Strehl umiera w Dachau. [64](https://muzeum.gostyn.pl/wp-content/Gostynski_Slownik_Biograficzny/S/strehl%20mieczys%C5%82aw%2C%20ks..pdf)
 
@@ -462,21 +468,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1954** — Czarnoszyce w gromadzie Polnica. [89](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
 
-**V 1961** — Statut spółki wodnej. [90](https://polona.pl/preview/c8e9c7f5-a506-4b45-8df6-7a77d3abd0e3)
-
 **VI 1966** — Otwarcie świetlicy i wspólna uczta. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66246)
 
 **27 VII 1967** — Gazeta opisuje gospodarstwo Jana Cajtela. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693)
 
-**I–III 1973** — Robert Blank sprzedaje najwięcej mleka w powiecie. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72682)
-
-**III 1986** — Gazeta chwali nowy przystanek. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3590)
-
 **30 V 2003** — Gazeta o chrześniaku prezydenta. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556)
 
-**XI 2005** — Trzy autobusy dziennie z Człuchowa. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81965)
-
-**VII 2006** — Komisja szacuje straty po suszy. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626)
+**VII 2006** — Komisja szacuje straty po suszy. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626)
 
 **2009** — Gminne Zielone Świątki na boisku. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82358)
 
@@ -544,7 +542,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Jan Cajtel** — rolnik, 1967 rok
 
-**Robert Blank i Antoni Cajtel** — nagradzani rolnicy
+**Krystyna Wojtysiak, Robert Blank i Antoni Cajtel** — wyróżniani rolnicy
 
 **Ignacy Borzyszkowski** — chrześniak prezydenta Mościckiego
 
@@ -962,37 +960,31 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 110. [Deutscher Reichsanzeiger, 27 VI 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SLREMVGZAWJP32S6GTQ4WD2WFRAEIBZR?issuepage=7) · DE  
    S. 7: zgubiony kwit z 7 X 1905. Max Kristeller był wtedy zarządcą majątku w Bergelau. — Odczyt ze skanu · XII 2026
 
-111. [Norddeutsche Allgemeine Zeitung, 24 X 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KE2NXLZKH2UNYOJSPTEOECQGZPHXCWB7?issuepage=3) · DE  
-   S. 3: sprzedaż innego majątku Bergelau, 1200 mórg, w powiecie złotowskim. — Odczyt ze skanu · XII 2026
-
-112. [Deutsche Tageszeitung, 12 VI 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GUSLLSSGIFUBNCD2C6QOXR2XUWGJKF74?issuepage=4) · DE  
+111. [Deutsche Tageszeitung, 12 VI 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GUSLLSSGIFUBNCD2C6QOXR2XUWGJKF74?issuepage=4) · DE  
    S. 4: J. Schütz szuka zarządcy do majątku Bergelau koło Lędyczka, 1200 mórg. Na s. 7 wiadomość o kupnie, z błędnym powiatem i wielkością. — Odczyt ze skanu · XII 2026
 
-113. [Königsberger Hartungsche Zeitung, 2 VII 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LGT6O7HVY4PUNCORFAMW5UOVDSGVXKYW?issuepage=3) · DE  
-   S. 3: Schütz kupił majątek Bergelau koło Lędyczka, w powiecie złotowskim, za 440 000 marek. — Odczyt ze skanu · XII 2026
-
-114. [Der Reichsbote, 31 X 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RBYNG3BPV2NWJOC5H4EXVBL3AGXC3TZG?issuepage=11) · DE  
+112. [Der Reichsbote, 31 X 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RBYNG3BPV2NWJOC5H4EXVBL3AGXC3TZG?issuepage=11) · DE  
    S. 11: dzierżawcy majątków państwowych, którzy dostali tytuł „Königlicher Oberamtmann”. Wśród nich Greilich z Bergelau. — Odczyt ze skanu · XII 2026
 
-115. [Pruska Izba Poselska, druk nr 114 z 1899 roku, s. 2281–2283](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23) · DE  
+113. [Pruska Izba Poselska, druk nr 114 z 1899 roku, s. 2281–2283](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23) · DE  
    Protest po wyborach z 3 listopada 1898 roku. Pierwszy podpis: „Rakow, Rittergutsbesitzer, Bergelau”. — Tekst rozpoznany maszynowo · XII 2026
 
-116. [Deutscher Reichsanzeiger, 25 XI 1893](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HUWZCE6HBW45EYAYTHZEFWWY6NOB2KF6?issuepage=22) · DE  
+114. [Deutscher Reichsanzeiger, 25 XI 1893](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HUWZCE6HBW45EYAYTHZEFWWY6NOB2KF6?issuepage=22) · DE  
    S. 22: wezwanie do sądu w Człuchowie. Marie i Rosalie Warmbier z „Bergelau” mają mieszkać w Chicago. — Odczyt ze skanu · XII 2026
 
-117. [Berliner Tageblatt, 19 V 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BBUX2KUPZDC6LV75KUSLDFKIFCU4IFEL?issuepage=4) · DE  
+115. [Berliner Tageblatt, 19 V 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BBUX2KUPZDC6LV75KUSLDFKIFCU4IFEL?issuepage=4) · DE  
    S. 4: zbiórka dla Kiszyniowa. Na liście: „M. Kristeller, Bergelau 5 M.” i „Aus Hannys Sparbüchse 5 M.”. Powiatu nie podano. — Odczyt ze skanu · XII 2026
 
-118. [Kishinev pogrom, angielska Wikipedia](https://en.wikipedia.org/wiki/Kishinev_pogrom) · EN  
+116. [Kishinev pogrom, angielska Wikipedia](https://en.wikipedia.org/wiki/Kishinev_pogrom) · EN  
    Pogrom z 19–21 kwietnia 1903 roku. Zginęło od 40 do 49 Żydów. — Opracowanie wtórne · odczyt XII 2026
 
-119. [Deutsche Tageszeitung, 14 IX 1901](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VOXQV3UYUAWGXFA3BVM5SMIBMO4II3YC?issuepage=14) · DE  
+117. [Deutsche Tageszeitung, 14 IX 1901](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VOXQV3UYUAWGXFA3BVM5SMIBMO4II3YC?issuepage=14) · DE  
    S. 14: Max Kristeller chce wydzierżawić swój majątek „Vogelsang (Vorwerk Bergelau) bei Konitz”, około 1000 mórg. — Odczyt ze skanu · XII 2026
 
-120. [Deutscher Reichsanzeiger, 19 II 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ANGG5O3562OI2IUE4A5IEZJSVO6GAT72?issuepage=1) · DE  
+118. [Deutscher Reichsanzeiger, 19 II 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ANGG5O3562OI2IUE4A5IEZJSVO6GAT72?issuepage=1) · DE  
    S. 1: Powszechna Odznaka Honorowa dla przodownika robotników drogowych Gottlieba Spletta, „Bergelau im Kreise Schlochau”. — Odczyt ze skanu · XII 2026
 
-121. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 VII 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626) · PL  
+119. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 VII 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626) · PL  
    S. 6: „Rolnicy szacują straty”, komisja suszowa w Czarnoszycach. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
