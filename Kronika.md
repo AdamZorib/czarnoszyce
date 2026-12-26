@@ -342,6 +342,14 @@ Jesienią 2002 roku dzieci z Czarnoszyc dojeżdżały do podstawówki w Polni
 
 W listopadzie 2005 roku autobus z Człuchowa przyjeżdżał przez Polnicę trzy razy dziennie, od poniedziałku do piątku. Z Człuchowa odjeżdżał o 6.15, 12.50 i 15.50. Pierwszy i ostatni jechały dalej, do Chojnic. Na soboty i niedziele rozkład nie podawał żadnego. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81965)
 
+### Lusterko
+
+W 2006 roku deszcze omijały Czarnoszyce. „Padało w Polnicy, kawałek dalej na szosie, a tu nic”, mówiła w lipcu gospodyni z małego, dziesięciohektarowego gospodarstwa. Jej mąż uważał okolicę za bardzo szczególną. Na dole były górki, „laski, piaski i kuraski”, jak mówią Kaszubi. W górze krzyżowały się trasy samolotów, które jego zdaniem zatruwały powietrze. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626)
+
+„Tamten poleciał do Paryża, ten do Ameryki, a ten do Londynu”, pokazywał. Kiedy leciał ktoś bliski, gospodarz obiecał, że będzie mu „błyskał na pożegnanie lusterkiem”. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626)
+
+Tego samego dnia do wsi przyjechała komisja z gminy. Miała policzyć straty po suszy. Na innym polu przewodniczący i rolnik weszli w zboże i wzięli do ręki kłosy żyta. „Puste lub z drobinkami spalonego ziarna”, stwierdziła komisja. Gmina mogła pomóc rolnikom przy podatku. Dla najmniejszego gospodarstwa jedna rata wynosiła siedemdziesiąt złotych. „W ubiegłym roku aż mi było wstyd i nawet wniosku nie złożyłem”, powiedział gospodarz. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626)
+
 ### Dlaczego ta droga?
 
 Już w 2000 roku droga z Polnicy do Czarnoszyc wymagała remontu. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59854) Wiosną 2009 roku powiat i gmina chciały zgłosić ją po państwowe pieniądze. Do gazety zadzwonili mieszkańcy Krzyżanek. Pytali, dlaczego ta droga, a nie ich. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82357)
@@ -467,6 +475,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **30 V 2003** — Gazeta o chrześniaku prezydenta. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556)
 
 **XI 2005** — Trzy autobusy dziennie z Człuchowa. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81965)
+
+**VII 2006** — Komisja szacuje straty po suszy. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626)
 
 **2009** — Gminne Zielone Świątki na boisku. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82358)
 
@@ -981,6 +991,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 120. [Deutscher Reichsanzeiger, 19 II 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ANGG5O3562OI2IUE4A5IEZJSVO6GAT72?issuepage=1) · DE  
    S. 1: Powszechna Odznaka Honorowa dla przodownika robotników drogowych Gottlieba Spletta, „Bergelau im Kreise Schlochau”. — Odczyt ze skanu · XII 2026
+
+121. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 VII 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626) · PL  
+   S. 6: „Rolnicy szacują straty”, komisja suszowa w Czarnoszycach. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
