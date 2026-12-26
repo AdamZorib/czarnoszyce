@@ -236,7 +236,7 @@ Po 1924 roku ziemia dworska przeszła w większości w ręce drobnych gospoda
 
 ### Szkoła
 
-W 1927 roku wieś miała już własną szkołę, katolicką, z dwiema klasami. Uczyło się w niej siedemdziesięcioro dzieci, w tym trzynaścioro ewangelickich. Nauczycieli było dwóch. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
+W urzędowym wykazie szkół powiatu z listopada 1900 roku Czarnoszyc nie ma. [87](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) W 1927 roku wieś miała już własną szkołę, katolicką, z dwiema klasami. Uczyło się w niej siedemdziesięcioro dzieci, w tym trzynaścioro ewangelickich. Nauczycieli było dwóch. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
 ### Rok 1945
 
@@ -785,6 +785,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 86. [„Der Gesellige”, Grudziądz, nr 241, 14 X 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_241_260919/page/n4) · DE  
    Wiadomość z Człuchowa z 11 października: stare przedmioty z powiatu wysłane do muzeum w Gdańsku — Odczyt ze skanu · XII 2026
+
+87. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483–484: 96 gmin szkolnych powiatu Schlochau. Bergelau wśród nich nie ma — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
