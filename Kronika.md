@@ -254,7 +254,7 @@ We wrześniu 1947 roku w Czarnoszycach mieszkało dwadzieścia siedem rodzin p
 
 Urzędowy spis nowych nazw. [2](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
 
-W 1953 roku chłopi z Czarnoszyc założyli spółdzielnię produkcyjną. Gazeta podała to w jednym zdaniu z wiadomością o [Prusinowie](https://adamzorib.github.io/prusinowo/). [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3796)
+W 1953 roku chłopi z Czarnoszyc założyli spółdzielnię produkcyjną. Gazeta podała to w jednym zdaniu z wiadomością o [Prusinowie](https://adamzorib.github.io/prusinowo/). [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3796) W 1954 roku wieś weszła do gromady, czyli małej gminy, w Polnicy. [88](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) W maju 1961 roku zatwierdzono statut Spółki Wodnej Czarnoszyce. [89](https://polona.pl/preview/c8e9c7f5-a506-4b45-8df6-7a77d3abd0e3) Chodziło najpewniej o rowy i odwadnianie pól.
 
 ### Dwaj podczaszowie
 
@@ -266,7 +266,7 @@ O 14.30 młodzież ze sztandarami stanęła przed domem sołtysa Cajtela. Z or
 
 W 1967 roku Jan Cajtel miał dwanaście hektarów i wszystko liczył. Obliczył też konia. Zjadał dwie tony zboża rocznie. Za tyle samo kółko rolnicze mogło zrobić maszynami wszystkie najważniejsze prace w polu. Rok wcześniej przestał trzymać dwa konie. Został mu jeden. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693)
 
-Zapisywał każdy wydatek, sam robił pustaki i budował garaż na samochód. Zbierał po trzy tony zboża z hektara. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693) W pierwszym kwartale 1973 roku najwięcej mleka spośród rolników powiatu sprzedał Robert Blank, też z Czarnoszyc. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72682) We wrześniu 1983 roku gazeta podała, że Antoni Cajtel został młodzieżowym mistrzem w hodowli świń na mięso. Konkurs dotyczył 1982 roku. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3829)
+Zapisywał każdy wydatek, sam robił pustaki i budował garaż na samochód. Zbierał po trzy tony zboża z hektara. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693) We wrześniu 1967 roku gazeta podała wyniki konkursu „Złota Wiecha” na najlepszą oborę. Obora gospodyni z Czarnoszyc była wśród czternastu wytypowanych w całym województwie. Nagrody dostały trzy inne. [90](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66745) W pierwszym kwartale 1973 roku najwięcej mleka spośród rolników powiatu sprzedał Robert Blank, też z Czarnoszyc. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72682) We wrześniu 1983 roku gazeta podała, że Antoni Cajtel został młodzieżowym mistrzem w hodowli świń na mięso. Konkurs dotyczył 1982 roku. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3829)
 
 W 1971 roku gazeta chwaliła młodych rolników. Krystyna Wojtysiak z Czarnoszyc sprzedała prawie trzy tony ziarna z każdego hektara. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70782)
 
@@ -279,6 +279,18 @@ W marcu 1986 roku gazeta chwaliła wsie, których mieszkańcy sami biorą się
 Ignacy Borzyszkowski był siódmym synem. Przed wojną mieszkał z rodzicami w Zielonej Hucie koło [Konarzyn](https://adamzorib.github.io/konarzyny/). Gospodarstwo w Czarnoszycach kupił w 1963 roku. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556) W Polsce honorowym ojcem chrzestnym siódmego syna mógł wtedy zostać sam prezydent Ignacy Mościcki. W 1938 roku rodzice chłopca dostali czerwoną książeczkę oszczędnościową z orłem. Było na niej pięćdziesiąt złotych. „Można było wtedy kupić dwie krowy”, pisała po latach gazeta. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556)
 
 Pieniądze wolno było wypłacić dopiero po sześciu latach. W marcu 1939 roku dopisano 1,31 złotego odsetek. Potem przyszła wojna. „Próbowałem za komuny, nic nie wyszło”, mówił Borzyszkowski w 2003 roku. Książeczkę trzymał ze starymi zdjęciami. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556)
+
+### Trzy autobusy
+
+Jesienią 2002 roku dzieci z Czarnoszyc dojeżdżały do podstawówki w Polnicy. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432) Czy po wojnie wieś miała własną szkołę, nie wiemy.
+
+W listopadzie 2005 roku autobus z Człuchowa przyjeżdżał przez Polnicę trzy razy dziennie, od poniedziałku do piątku. Z Człuchowa odjeżdżał o 6.15, 12.50 i 15.50. Pierwszy i ostatni jechały dalej, do Chojnic. Na soboty i niedziele rozkład nie podawał żadnego. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81965)
+
+### Dlaczego ta droga?
+
+Już w 2000 roku droga z Polnicy do Czarnoszyc wymagała remontu. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59854) Wiosną 2009 roku powiat i gmina chciały zgłosić ją po państwowe pieniądze. Do gazety zadzwonili mieszkańcy Krzyżanek. Pytali, dlaczego ta droga, a nie ich. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82357)
+
+Sekretarz gminy odpowiedział, że pieniądze są na drogi, które łączą dwie ważniejsze. Droga do jednej wsi nie miała na co liczyć. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82357) Ta przez Czarnoszyce prowadziła dalej, do drogi z Chojnic do Bytowa. W listopadzie 2010 roku gazeta podała, że powiat i miasto Człuchów mają dotację na tę drogę i na jedną z ulic w mieście. Ostateczną listę miano dopiero ogłosić. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82659) Kiedy skończono remont, nie wiemy.
 
 ### Dziś
 
@@ -366,6 +378,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1953** — Powstaje spółdzielnia. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3796)
 
+**1954** — Czarnoszyce w gromadzie Polnica. [88](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
+
+**V 1961** — Statut spółki wodnej. [89](https://polona.pl/preview/c8e9c7f5-a506-4b45-8df6-7a77d3abd0e3)
+
 **VI 1966** — Otwarcie świetlicy i wspólna uczta. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66246)
 
 **27 VII 1967** — Gazeta opisuje gospodarstwo Jana Cajtela. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693)
@@ -376,7 +392,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **30 V 2003** — Gazeta o chrześniaku prezydenta. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74556)
 
+**XI 2005** — Trzy autobusy dziennie z Człuchowa. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81965)
+
 **2009** — Gminne Zielone Świątki na boisku. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82358)
+
+**XI 2010** — Gazeta o dotacji na drogę z Polnicy przez Czarnoszyce. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82659)
 
 ## Liczby, nazwy, osoby
 
@@ -788,6 +808,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 87. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
    S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483–484: 96 gmin szkolnych powiatu Schlochau. Bergelau wśród nich nie ma — Odczyt ze skanu · XII 2026
+
+88. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 1954, nr 17](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) · PL  
+   Gromada Polnica: Polnica, Czarnoszyce, Kiełpin. — Tekst rozpoznany maszynowo · XII 2026
+
+89. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 1961](https://polona.pl/preview/c8e9c7f5-a506-4b45-8df6-7a77d3abd0e3) · PL  
+   Obraz 4: Spółka Wodna Czarnoszyce, statut zatwierdzony w maju 1961 roku. — Tekst rozpoznany maszynowo · XII 2026
+
+90. [Głos Koszaliński, 8 IX 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66745) · PL  
+   S. 3: konkurs „Złota Wiecha”, czternaście obór wytypowanych do nagrody. Nagrodzono trzy, z innych powiatów. — Tekst rozpoznany maszynowo · XII 2026
+
+91. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 31 X 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432) · PL  
+   S. 7: do podstawówki w Polnicy dojeżdżają dzieci z Kiełpina, Kiełpinka i Czarnoszyc. — Tekst rozpoznany maszynowo · XII 2026
+
+92. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 XI 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81965) · PL  
+   S. 5: rozkład jazdy PKS z Człuchowa. — Odczyt ze skanu · XII 2026
+
+93. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 21 IV 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59854) · PL  
+   S. 3: remontu wymaga między innymi droga Polnica–Czarnoszyce. — Tekst rozpoznany maszynowo · XII 2026
+
+94. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 5 VI 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82357) · PL  
+   S. 2: mieszkańcy Krzyżanek pytają o drogę Polnica–Czarnoszyce. — Tekst rozpoznany maszynowo · XII 2026
+
+95. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 5 XI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82659) · PL  
+   S. 5: wspólny wniosek powiatu i miasta Człuchów na ósmym miejscu listy, z dotacją. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
