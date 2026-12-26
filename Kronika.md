@@ -198,6 +198,14 @@ Kościół katolicki dla wsi był w [Przechlewie](https://adamzorib.github.io/pr
 
 Konstanty Kościński o podziale parafii w Przechlewie. Druk z 1909 roku. [38](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 37 wpisów z miejscem Bergelau w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Berglau. To 30 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 6 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [80](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: Karl Riemann, Albert Funke. Z 1915 roku: Albert Reschinski, Franz Zielinski. Z 1918 roku: Wilhelm Wolter, Erwin Ritting. [80](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Ernst Krause był ranny na trzech listach: we wrześniu 1915, w kwietniu 1916 i w styczniu 1917 roku. W marcu 1919 roku, po wojnie, stoi przy tym nazwisku „zaginiony”. Czy to wciąż ten sam człowiek, nie wiemy. [80](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ## 1918–1945 · Zagrody zamiast dworu
 
 ### Podział majątku
@@ -313,6 +321,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IV 1902** — Upadłość Rakowa. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357048)
 
 **26 III 1905** — Wieś przechodzi do parafii w Kiełpinie. [38](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+**1914–1919** — Listy strat z wojny. Przy 6 nazwiskach słowo „nie żyje”. [80](https://doi.org/10.5281/zenodo.18330751)
 
 **1924** — Ziemię dworską przejmują drobni gospodarze. [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
 
@@ -581,7 +591,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Skarga 13b na wybory w okręgu Woltersdorf; nazwiska i zawody pięciu głosujących z Bergelau. — Odczyt ze skanu · XII 2026
 
 31. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1895, nr 6 i 12](https://archive.org/details/pbc.gda.pl.Nr_012_76216) · DE  
-   „Gutsverkauf”, ogłoszenie z 22 I 1895: Bergelau należy do Westpreußische Landschaft; przetarg 4 kwietnia, 960,5 ha, kaucja 10 000 marek. — Tekst rozpoznany maszynowo · XII 2026
+   „Gutsverkauf”, ogłoszenie z 22 I 1895: Bergelau należy do Westpreußische Landschaft; przetarg 4 kwietnia, 960,5 ha, kaucja 10 000 marek. — Tekst rozpoznany maszynowo · XII 2026
 
 32. [„Thorner Presse” nr 164, VII 1895](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_164_158561) · DE  
    Kupiec J. Moses z Lautenburga kupił Bergelau, 4000 mórg, od dyrekcji ziemstwa kredytowego. — Tekst rozpoznany maszynowo · XII 2026
@@ -726,6 +736,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 79. [„Thorner Zeitung”, nr 54, 5 marca 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599160/page/n1) · DE  
    Kristeller z Bergelau kupuje młyn koło Tucholi. Wcześniejsza wiadomość w nr. 36 z 12 lutego — Odczyt ze skanu · XII 2026
+
+80. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 37 wpisów z miejscem Bergelau, Kreis Schlochau, 30 różnych nazwisk z imieniem, 6 ze słowem „tot”. Także z przekręconą nazwą, na przykład Berglau. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
