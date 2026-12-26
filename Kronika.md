@@ -10,6 +10,12 @@ Czarnoszyce to mała wieś w gminie [Człuchów](https://adamzorib.github.io/cz
 
 Zanim powstała wieś, mieszkano tu w kilku miejscach. Archeolodzy zapisali siedem stanowisk. Trzy są z wczesnego średniowiecza. Na dwóch znaleziono też ślady sprzed naszej ery. [62](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
+### Kamienne młoty
+
+W październiku 1900 roku gazeta napisała o starych przedmiotach z powiatu człuchowskiego. Inspektor szkolny Lettau zebrał je z pomocą kilku nauczycieli i wysłał do muzeum w Gdańsku. Było wśród nich kilka kamiennych młotów z Czarnoszyc, [Międzyborza](https://adamzorib.github.io/miedzyborz/) i Dickhof. Niektóre były gładzone, a część mocno zużyta. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_241_260919/page/n4)
+
+Ile młotów było z Czarnoszyc, gazeta nie napisała. Gdzie są dzisiaj, nie wiemy.
+
 ### Granica z sąsiadami
 
 5 kwietnia 1352 roku komtur dał pole mieszkańcom [Brzeźna](https://adamzorib.github.io/brzezno/). Zaczynało się tam, gdzie stykały się granice [Rychnów](https://adamzorib.github.io/rychnowy/) i wsi Bergow, czyli naszej. To najstarsza wzmianka o niej, jaką znamy. Wieś już wtedy była. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
@@ -160,6 +166,12 @@ Po prawej tablica Leona Strehla. Fot. Piotr Kożurno, CC BY-SA 4.0, Wikimedia Co
 
 Po powstaniu trafił do niewoli, do obozu Zeithain w Saksonii. Kierował tam szpitalem dla jeńców. Na początku miał tylko puste baraki pełne pluskiew. Wiosną 1945 roku przyszło wyzwolenie, ale doktor został przy chorych. W sierpniu pod opieką Polskiego Czerwonego Krzyża przewiózł szpital do Torunia, razem z chorymi i personelem. Stanęło tam 120 łóżek. [64](https://apcz.umk.pl/RTOR/article/download/61994/42761/191985) Leon Strehl zmarł w Warszawie w 1960 roku. [25](https://pl.wikipedia.org/wiki/Leon_Strehl) [26](https://archive.org/details/encyklopediawars0000vari)
 
+### Do Kiełpina zamiast do Polnicy
+
+2 grudnia 1890 roku wybierano posła do parlamentu w Berlinie. Wyborcy z Czarnoszyc nie mogli głosować w bliskiej [Polnicy](https://adamzorib.github.io/polnica/). Musieli iść do [Kiełpina](https://adamzorib.github.io/kielpin/). Ksiądz Welnitz z [Przechlewa](https://adamzorib.github.io/przechlewo/) i inni napisali o tym w skardze. Dodali, że większość wyborców z Czarnoszyc popierała liberałów. Ich kandydat, liberał, przegrał z konserwatystą. Ich zdaniem okręgi podzielono na korzyść konserwatystów. [81](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898)
+
+Komisja parlamentu przyznała, że długa droga utrudnia głosowanie. Zaproponowała jednak uznać wybór za ważny. O okręgach chciała tylko zawiadomić rząd pruski. [81](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898) Co było dalej, nie wiemy.
+
 ### Pięciu wyborców
 
 Po wyborach w 1893 roku ktoś poskarżył się, że w Bergelau nie ogłoszono terminu i dlatego nikt nie głosował. Komisja sejmowa sprawdziła listy. Głosowało pięciu: rolnik Rotzoll, inspektor Wirth, robotnik Dommer, owczarz Günther i ogrodnik Hoffmann. Skargę odrzucono. [30](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
@@ -190,9 +202,19 @@ Inspektor, czyli zarządca, miał dostać na początek 500 marek rocznie. Musia
 
 We wrześniu 1897 roku pod Chojnicami zabito pocztyliona Fritza. Tę sprawę opisuje [kronika Nieżywięcia](https://adamzorib.github.io/niezywiec/#poczta). Gazeta przypomniała wtedy, że wcześniej ktoś próbował napaść gospodarza z Polnicy i stangreta z Bergelau. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_221_264740) Pod koniec września gazeta z Grudziądza tę historię odwołała. Gospodarza i woźnicę zagadnęli tylko po przyjacielsku znajomi robotnicy. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_228_264750/page/n1/mode/1up)
 
+### Murarze do gorzelni
+
+W lipcu 1900 roku w Czarnoszycach budowano gorzelnię. J. Winter z [Przechlewa](https://adamzorib.github.io/przechlewo/) szukał przez gazetę od sześciu do dziesięciu murarzy. Obiecywał dobrą płacę i pracę do końca listopada. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_153_260828/page/n9)
+
+![„6 bis 10 tüchtige Maurer”](assets/u_gorzelnia1900.webp)
+
+Po polsku: od sześciu do dziesięciu dobrych murarzy. „Brennereibau in Bergelau” to budowa gorzelni w Czarnoszycach. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_153_260828/page/n9)
+
+To najpewniej Johann Winter, przedsiębiorca budowlany z Przechlewa. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195/page/n1) [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_088_260187/page/n1) Jego syna Ernsta, gimnazjalistę, zamordowano w marcu tego samego roku w Chojnicach. Antysemici rozpuścili kłamstwo, że zrobili to Żydzi, i w całej okolicy doszło do napadów. Zabójcy nigdy nie znaleziono. [84](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re) Więcej jest w [kronice Przechlewa](https://adamzorib.github.io/przechlewo/#szyby).
+
 ### Bliżej do kościoła
 
-Kościół katolicki dla wsi był w [Przechlewie](https://adamzorib.github.io/przechlewo/). 26 marca 1905 roku biskup przywrócił parafię w [Kiełpinie](https://adamzorib.github.io/kielpin/) i dołączył do niej Czarnice. [38](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+Kościół katolicki dla wsi był w Przechlewie. 26 marca 1905 roku biskup przywrócił parafię w [Kiełpinie](https://adamzorib.github.io/kielpin/) i dołączył do niej Czarnice. [38](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 ![Czarnica (Bergelau)](assets/parafia1905.webp)
 
@@ -304,6 +326,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 I 1887** — Rodzi się Mieczysław Strehl. [27](https://polona.pl/preview/9eae6d06-1975-42b7-9ca9-bbd6726e4cae)
 
+**2 XII 1890** — Wieś głosuje w Kiełpinie, choć bliżej jest do Polnicy. [81](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898)
+
 **6 VIII 1891** — Rodzi się Leon Strehl. [25](https://pl.wikipedia.org/wiki/Leon_Strehl)
 
 **13 V 1892** — Majątek Strehlów ma pójść pod młotek. [28](https://archive.org/details/kpbc.umk.pl.KM_01427_1892_081_155983)
@@ -317,6 +341,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 1897** — Gazeta o próbie napadu na stangreta. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_221_264740)
 
 **X 1898** — Dwór szuka kowala, stelmacha i ogrodnika. [69](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_246_259307)
+
+**4 VII 1900** — Ogłoszenie: murarze do budowy gorzelni. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_153_260828/page/n9)
+
+**X 1900** — Gazeta pisze o kamiennych młotach wysłanych do muzeum. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_241_260919/page/n4)
 
 **IV 1902** — Upadłość Rakowa. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357048)
 
@@ -739,6 +767,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 80. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 37 wpisów z miejscem Bergelau, Kreis Schlochau, 30 różnych nazwisk z imieniem, 6 ze słowem „tot”. Także z przekręconą nazwą, na przykład Berglau. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+81. [Reichstag, 8. kadencja, I sesja 1890/91, druki nr 374 i 481: sprawozdania o wyborze posła von Helldorffa, Berlin, 14 III i 6 V 1891](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898) · DE  
+   Obraz 899: wyborcy z „Berglau” musieli głosować w Woltersdorf, a nie w bliskim Polnitz. — Odczyt ze skanu · XII 2026
+
+82. [„Der Gesellige”, Grudziądz, nr 153, 4 VII 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_153_260828/page/n9) · DE  
+   Ogłoszenie J. Wintera z Prechlau: murarze do budowy gorzelni w Bergelau koło Chojnic — Odczyt ze skanu · XII 2026
+
+83. [„Der Gesellige”, Grudziądz, nr 96, 26 IV 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195/page/n1) · DE  
+   „Bauunternehmer Winter in Prechlau, der Vater des ermordeten Ernst Winter”. Gazeta powtarza też oszczercze podejrzenia wobec Żydów. — Tekst rozpoznany maszynowo · XII 2026
+
+84. [Konitzer Mordaffäre, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re) · DE  
+   Śmierć Ernsta Wintera w 1900 roku, zmyślone oskarżenie Żydów o mord rytualny i napady na nich w okolicy Chojnic. Sprawcy nie ustalono. — Opracowanie wtórne · odczyt XII 2026
+
+85. [„Der Gesellige”, Grudziądz, nr 88, IV 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_088_260187/page/n1) · DE  
+   Wiadomość z Chojnic z 13 kwietnia: ojcem zamordowanego jest przedsiębiorca budowlany Johann Winter z Przechlewa — Odczyt ze skanu · XII 2026
+
+86. [„Der Gesellige”, Grudziądz, nr 241, 14 X 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_241_260919/page/n4) · DE  
+   Wiadomość z Człuchowa z 11 października: stare przedmioty z powiatu wysłane do muzeum w Gdańsku — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
