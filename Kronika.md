@@ -260,7 +260,7 @@ Gottlieb Splett z Czarnoszyc był przodownikiem robotników, którzy naprawiali
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 37 wpisów z miejscem Bergelau w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Berglau. To 30 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 6 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [81](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1914 roku: Karl Riemann, Albert Funke. Z 1915 roku: Albert Reschinski, Franz Zielinski. Z 1918 roku: Wilhelm Wolter, Erwin Ritting. [81](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Oto te nazwiska. Na listach z 1914 roku: Karl Riemann, Albert Funke. Z 1915 roku: Albert Reschinski, Franz Zielinski. Z 1918 roku: Wilhelm Wolter, Erwin Ritting. [81](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Ernst Krause był ranny na trzech listach: we wrześniu 1915, w kwietniu 1916 i w styczniu 1917 roku. W marcu 1919 roku, po wojnie, stoi przy tym nazwisku „zaginiony”. Czy to wciąż ten sam człowiek, nie wiemy. [81](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
