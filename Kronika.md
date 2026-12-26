@@ -202,7 +202,7 @@ Konstanty Kościński o podziale parafii w Przechlewie. Druk z 1909 roku. [3
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 37 wpisów z miejscem Bergelau w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Berglau. To 30 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 6 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [80](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1914 roku: Karl Riemann, Albert Funke. Z 1915 roku: Albert Reschinski, Franz Zielinski. Z 1918 roku: Wilhelm Wolter, Erwin Ritting. [80](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+Na listach z 1914 roku: Karl Riemann, Albert Funke. Z 1915 roku: Albert Reschinski, Franz Zielinski. Z 1918 roku: Wilhelm Wolter, Erwin Ritting. [80](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Ernst Krause był ranny na trzech listach: we wrześniu 1915, w kwietniu 1916 i w styczniu 1917 roku. W marcu 1919 roku, po wojnie, stoi przy tym nazwisku „zaginiony”. Czy to wciąż ten sam człowiek, nie wiemy. [80](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -738,7 +738,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Kristeller z Bergelau kupuje młyn koło Tucholi. Wcześniejsza wiadomość w nr. 36 z 12 lutego — Odczyt ze skanu · XII 2026
 
 80. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
-   Indeks pruskich list strat: 37 wpisów z miejscem Bergelau, Kreis Schlochau, 30 różnych nazwisk z imieniem, 6 ze słowem „tot”. Także z przekręconą nazwą, na przykład Berglau. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+   Indeks niemieckich list strat: 37 wpisów z miejscem Bergelau, Kreis Schlochau, 30 różnych nazwisk z imieniem, 6 ze słowem „tot”. Także z przekręconą nazwą, na przykład Berglau. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
