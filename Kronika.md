@@ -190,7 +190,7 @@ Wiadomość z Człuchowa w gazecie z Torunia. [29](https://archive.org/detail
 
 ### Z rąk do rąk
 
-W połowie lat dziewięćdziesiątych dziewiętnastego wieku majątek należał już do ziemstwa, czyli banku właścicieli ziemskich. Na 4 kwietnia 1895 roku bank wyznaczył przetarg. Kto chciał licytować, musiał wpłacić dziesięć tysięcy marek. [31](https://archive.org/details/pbc.gda.pl.Nr_012_76216) W lipcu kupił go kupiec Moses z Lidzbarka Welskiego. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_164_158561) We wrześniu gazeta napisała, że majątek ma zostać podzielony na małe gospodarstwa. [77](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_212_257504/page/n4) Wiosną 1896 roku Moses zamierzał założyć na jego ziemi osadę. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_122_257685/page/n4) Czy coś z tego wyszło, nie wiemy. Potem miał go Otto Rakow, który przyjechał z Balzen w Prusach Wschodnich. [71](https://archive.org/details/pbc.gda.pl.Nr_036_73081) W 1902 roku zbankrutował. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357048) Później majątek miał Kristeller. Na początku 1907 roku kupił inny, koło Tucholi, z młynem i tartakiem. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599160/page/n1) W październiku 1909 roku od majątku odłączono ponad trzysta hektarów, jedną trzecią, i dodano do lasu państwowego. [40](https://polona.pl/preview/838bf105-d4b1-4ef6-b20e-5a5a75ac2584) [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) Resztę miał w 1913 roku Schütz. [41](https://archive.org/details/ThalackersGartenbesitzer)
+W połowie lat dziewięćdziesiątych dziewiętnastego wieku majątek należał już do ziemstwa, czyli banku właścicieli ziemskich. Na 4 kwietnia 1895 roku bank wyznaczył przetarg. Kto chciał licytować, musiał wpłacić dziesięć tysięcy marek. [31](https://archive.org/details/pbc.gda.pl.Nr_012_76216) W lipcu kupił go kupiec Moses z Lidzbarka Welskiego. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_164_158561) We wrześniu gazeta napisała, że majątek ma zostać podzielony na małe gospodarstwa. [77](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_212_257504/page/n4) Wiosną 1896 roku Moses zamierzał założyć na jego ziemi osadę. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_122_257685/page/n4) W lipcu 1898 roku berlińska gazeta powtórzyła zarzut, że J. Moses, dawniej z Lidzbarka, zostawił w Czarnoszycach pięciu osadników. Mieli postawić budynki i obsiać pola, ale ziemi na nich nie przepisał. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MR6NDPTF2HMYWP36BH2ISQ6NAXPNXVGE?issuepage=1) Dwa dni później ta sama gazeta podała coś innego. Moses, który dzielił Czarnoszyce, miał postąpić bez zarzutu. Ludzie z innej wsi skarżyli się na kogoś o tym samym nazwisku. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/643K7X42EUIJFYF3CQPBYCFUMLVBP6ZQ?issuepage=2) Część ziemi więc podzielono, ale co się stało z osadnikami, nie wiemy. Potem miał go Otto Rakow, który przyjechał z Balzen w Prusach Wschodnich. [71](https://archive.org/details/pbc.gda.pl.Nr_036_73081) W 1902 roku zbankrutował. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357048) Później majątek miał Kristeller. Na początku 1907 roku kupił inny, koło Tucholi, z młynem i tartakiem. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599160/page/n1) W październiku 1909 roku od majątku odłączono ponad trzysta hektarów, jedną trzecią, i dodano do lasu państwowego. [40](https://polona.pl/preview/838bf105-d4b1-4ef6-b20e-5a5a75ac2584) [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=176) Książka adresowa z 1913 roku podaje jako właściciela Schütza. [41](https://archive.org/details/ThalackersGartenbesitzer) Ogłoszenia z tych lat mówią co innego: majątek był państwowy, a dzierżawił go Greilich. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WXHUDLJTF6AQXXOSX7F7RCOUAZVYDEOS?issuepage=4) [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XWOCDZQTUX2OWRYHW7AWTWDIYWDEQCBN?issuepage=4)
 
 ### Dwór szuka ludzi
 
@@ -212,6 +212,12 @@ Po polsku: od sześciu do dziesięciu dobrych murarzy. „Brennereibau in Bergel
 
 To najpewniej Johann Winter, przedsiębiorca budowlany z Przechlewa. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195/page/n1) [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_088_260187/page/n1) Jego syna Ernsta, gimnazjalistę, zamordowano w marcu tego samego roku w Chojnicach. Antysemici rozpuścili kłamstwo, że zrobili to Żydzi, i w całej okolicy doszło do napadów. Zabójcy nigdy nie znaleziono. [84](https://de.wikipedia.org/wiki/Konitzer_Mordaff%C3%A4re) Więcej jest w [kronice Przechlewa](https://adamzorib.github.io/przechlewo/#szyby).
 
+### Piętnaście osób na wozie
+
+We wrześniu 1903 roku do majątku w Czarnoszycach jechali robotnicy z Tczewa. Było ich piętnaścioro, kobiety i mężczyźni, niektórzy z dziećmi. W czwartek około dziesiątej rano wóz wiózł ich przez Chojnice, ulicą Gdańską. Pękła drabina, czyli boczna ściana wozu, o którą się opierali. Większość spadła na ulicę. Woźnica nie zdołał od razu zatrzymać koni. Wóz przejechał siedem osób. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/55W2TPGTWH36VIND2LBBJK7JBMALOLA7?issuepage=6)
+
+Kobieta i mężczyzna byli ciężko ranni. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/55W2TPGTWH36VIND2LBBJK7JBMALOLA7?issuepage=6) Czy reszta dojechała do pracy, gazeta nie napisała.
+
 ### Bliżej do kościoła
 
 Kościół katolicki dla wsi był w Przechlewie. 26 marca 1905 roku biskup przywrócił parafię w [Kiełpinie](https://adamzorib.github.io/kielpin/) i dołączył do niej Czarnice. [38](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
@@ -230,9 +236,29 @@ Ernst Krause był ranny na trzech listach: we wrześniu 1915, w kwietniu 1916 i
 
 ## 1918–1945 · Zagrody zamiast dworu
 
+### Czynsz liczony w życie
+
+21 listopada 1905 roku majątek miał iść na licytację. Liczył 573 hektary, z czego 22 zajmowało jezioro Wengorczyn, najpewniej dzisiejsze Węgorsko. Działała w nim gorzelnia. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IYHZD2HSELUDDKSMFTQZLK3HYMUY56OE?issuepage=4) Już wiosną 1906 roku należał do państwa. Dzierżawcą był Greilich. Jego żona szukała przez gazetę wychowawczyni do trojga dzieci w wieku od sześciu do ośmiu lat. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OIHI36NXVYNE6VQ2YB5XPBEGN3QK5G4M?issuepage=12)
+
+W marcu 1923 roku Greilich ciągle tu był, a urząd ogłosił przetarg na następne osiemnaście lat: od 1 lipca 1924 do 30 czerwca 1942 roku. Majątek miał teraz niecałe 455 hektarów. Czynszu nie podawano w markach. Kto chciał dzierżawić, miał napisać, ile cetnarów żyta da za każdy hektar. Musiał też udowodnić, że ma majątek wart co najmniej 20 cetnarów żyta na hektar, i kupić zwierzęta, maszyny i wyposażenie gorzelni. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DLUTNF6KM4SGXCCZPDTYAHP5BAJ3EFFU?issuepage=5) Był to czas wielkiej inflacji, najpewniej dlatego liczono w zbożu.
+
+![Majątek do wydzierżawienia](assets/u_dzierzawa1923.webp)
+
+Ogłoszenie o przetargu na dzierżawę majątku Bergelau, czyli Czarnoszyc, 28 marca 1923 roku. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DLUTNF6KM4SGXCCZPDTYAHP5BAJ3EFFU?issuepage=5)
+
+Czy przetarg się odbył i kto go wygrał, nie wiemy. Do 1942 roku i tak nikt całego majątku nie dzierżawił, bo po 1924 roku większość ziemi podzielono. [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
+
 ### Podział majątku
 
 Po 1924 roku ziemia dworska przeszła w większości w ręce drobnych gospodarzy. W 1929 roku do gminy włączono też większość obwodu leśnego Hohenkamp, razem z osadami takimi jak Czarze i Ottoshof. [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) W 1925 roku mieszkało tu 209 osób, w 1933 już 314, ale na większym obszarze. [43](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) Na mapie z 1940 roku nowe zagrody stoją rozrzucone przy drogach na południe od wsi. [45](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
+
+### Nowi gospodarze
+
+Po podziale majątku gospodarze musieli wiele rzeczy zrobić razem. 30 listopada 1926 roku uchwalili statut spółdzielni, która miała prowadzić gorzelnię. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SAFOOAP3XNHYYNUF4PEBQZRBPKFL66AF?issuepage=19) W lutym 1930 roku powstała druga. Miała zbudować we wsi sieć elektryczną i kupować prąd. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7FITT42ZUFCQH5HUHRKJD2RV2BEY2IFJ?issuepage=19)
+
+Skąd przyjechali, wiemy tylko częściowo. 17 lipca 1932 roku o czwartej po południu w gospodzie Landgrafa miało się odbyć zebranie spółdzielni osadniczej z Piły. W nazwie miała „wypartych osadników” ze Wschodu. Byli to najpewniej Niemcy, którzy wyjechali z ziem przyznanych Polsce. Zebranie zwołało z upoważnienia sądu trzynastu członków, w ich imieniu Anton Lange i Josef Steppelkamp. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2PGJNSBBPI5DW63UVQPTZAN425OL63KY?issuepage=19)
+
+Inni przyszli pewnie z Oldenburga, z północnego zachodu Niemiec. Nekrolog z okolic Lohne z 1937 roku wymienia krewnych z Czarnoszyc. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O736O24GBVF5NFYHZRU3UP4FWGRYELWT?issuepage=10) W drugim, z 1939 roku, też jest Bergelau, najpewniej nasze. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3SJV56SSIYY7L7GKW5GYNMAV3MQ2LOEK?issuepage=8)
 
 ### Szkoła
 
@@ -352,6 +378,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 1897** — Gazeta o próbie napadu na stangreta. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_221_264740)
 
+**VII 1898** — Gazeta pisze o pięciu osadnikach bez aktu własności, a dwa dni później broni Mosesa. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MR6NDPTF2HMYWP36BH2ISQ6NAXPNXVGE?issuepage=1) [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/643K7X42EUIJFYF3CQPBYCFUMLVBP6ZQ?issuepage=2)
+
 **X 1898** — Dwór szuka kowala, stelmacha i ogrodnika. [69](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_246_259307)
 
 **4 VII 1900** — Ogłoszenie: murarze do budowy gorzelni. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_153_260828/page/n9)
@@ -360,13 +388,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IV 1902** — Upadłość Rakowa. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357048)
 
+**IX 1903** — W Chojnicach pęka wóz z robotnikami, którzy jechali do majątku. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/55W2TPGTWH36VIND2LBBJK7JBMALOLA7?issuepage=6)
+
 **26 III 1905** — Wieś przechodzi do parafii w Kiełpinie. [38](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+**21 XI 1905** — Wyznaczony dzień licytacji majątku. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IYHZD2HSELUDDKSMFTQZLK3HYMUY56OE?issuepage=4)
 
 **1914–1919** — Listy strat z wojny. Przy 6 nazwiskach słowo „nie żyje”. [80](https://doi.org/10.5281/zenodo.18330751)
 
+**28 III 1923** — Ogłoszenie o przetargu na dzierżawę. Czynsz ma być liczony w życie. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DLUTNF6KM4SGXCCZPDTYAHP5BAJ3EFFU?issuepage=5)
+
 **1924** — Ziemię dworską przejmują drobni gospodarze. [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau)
 
+**30 XI 1926** — Statut spółdzielni, która ma prowadzić gorzelnię. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SAFOOAP3XNHYYNUF4PEBQZRBPKFL66AF?issuepage=19)
+
 **1 V 1927** — Siedemdziesięcioro uczniów. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
+
+**17 VII 1932** — Zwołane zebranie spółdzielni osadniczej w gospodzie Landgrafa. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2PGJNSBBPI5DW63UVQPTZAN425OL63KY?issuepage=19)
 
 **21 II 1941** — Ksiądz Mieczysław Strehl umiera w Dachau. [63](https://muzeum.gostyn.pl/wp-content/Gostynski_Slownik_Biograficzny/S/strehl%20mieczys%C5%82aw%2C%20ks..pdf)
 
@@ -832,6 +870,45 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 95. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 5 XI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82659) · PL  
    S. 5: wspólny wniosek powiatu i miasta Człuchów na ósmym miejscu listy, z dotacją. — Tekst rozpoznany maszynowo · XII 2026
+
+96. [Deutsche Tageszeitung (Berlin), 17 VII 1898](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MR6NDPTF2HMYWP36BH2ISQ6NAXPNXVGE?issuepage=1) · DE  
+   s. 1: zarzut, że pięciu osadników zostało bez aktu własności. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+97. [Deutsche Tageszeitung (Berlin), 19 VII 1898](https://www.deutsche-digitale-bibliothek.de/newspaper/item/643K7X42EUIJFYF3CQPBYCFUMLVBP6ZQ?issuepage=2) · DE  
+   s. 2: sprostowanie: to dwaj różni ludzie o tym samym nazwisku. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+98. [Königsberger Hartungsche Zeitung, 25 IX 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/55W2TPGTWH36VIND2LBBJK7JBMALOLA7?issuepage=6) · DE  
+   s. 6: wypadek w Chojnicach. Robotnicy z Tczewa jechali na majątek Bergelau. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+99. [Deutsche Tageszeitung (Berlin), 29 IX 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IYHZD2HSELUDDKSMFTQZLK3HYMUY56OE?issuepage=4) · DE  
+   s. 4: ogłoszenie o licytacji majątku. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+100. [Deutsche Tageszeitung (Berlin), 7 IV 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OIHI36NXVYNE6VQ2YB5XPBEGN3QK5G4M?issuepage=12) · DE  
+   s. 12: żona dzierżawcy szuka wychowawczyni. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+101. [Deutsche Tageszeitung (Berlin), 14 III 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WXHUDLJTF6AQXXOSX7F7RCOUAZVYDEOS?issuepage=4) · DE  
+   s. 4: Greilich szuka praktykanta do majątku z gorzelnią. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+102. [Deutsche Tageszeitung (Berlin), 15 V 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XWOCDZQTUX2OWRYHW7AWTWDIYWDEQCBN?issuepage=4) · DE  
+   s. 4: Greilich, „Domäne Bergelau”, szuka młodego urzędnika. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+103. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 28 III 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DLUTNF6KM4SGXCCZPDTYAHP5BAJ3EFFU?issuepage=5) · DE  
+   s. 5: przetarg na dzierżawę majątku, czynsz w życie. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+104. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 12 II 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SAFOOAP3XNHYYNUF4PEBQZRBPKFL66AF?issuepage=19) · DE  
+   s. 19: wpis spółdzielni gorzelnianej. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+105. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 14 III 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7FITT42ZUFCQH5HUHRKJD2RV2BEY2IFJ?issuepage=19) · DE  
+   s. 19: wpis spółdzielni elektrycznej. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+106. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 7 VII 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2PGJNSBBPI5DW63UVQPTZAN425OL63KY?issuepage=19) · DE  
+   s. 19: zebranie spółdzielni osadniczej w gospodzie Landgrafa. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+107. [Oldenburgische Volkszeitung, 5 IV 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O736O24GBVF5NFYHZRU3UP4FWGRYELWT?issuepage=10) · DE  
+   s. 10: nekrolog z Nordlohne, krewni w Bergelau w powiecie człuchowskim — Tekst rozpoznany maszynowo · XII 2026
+
+108. [Oldenburgische Volkszeitung, 14 X 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3SJV56SSIYY7L7GKW5GYNMAV3MQ2LOEK?issuepage=8) · DE  
+   s. 8: nekrolog z Lohne, krewni w Bergelau — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
