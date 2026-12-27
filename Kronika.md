@@ -60,7 +60,7 @@ Wieś nazywano też Czarnicą albo Czarnicami. Od niej wziął nazwisko ród Cza
 
 ### Zbór
 
-W XVI wieku część tutejszej szlachty przeszła na luteranizm. Ksiądz Panske wymienił Czarnice wśród dóbr, w których powstały wtedy zbory luterskie i odprawiano nowe nabożeństwa. [10](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) Śladu budynku nie znaleźliśmy.
+W XVI wieku część tutejszej szlachty przeszła na luteranizm. Ksiądz Panske wymienił Czarnice wśród dóbr, w których powstały wtedy zbory luterskie i odprawiano nowe nabożeństwa. [10](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) Sami śladu budynku nie znaleźliśmy. Opis na stronie wsi podaje, że zbór wspomniano podczas wizytacji w 1653 roku. W 1772 roku właściciel wsi miał mówić, że zniszczono go w czasie wojen szwedzkich. Skąd to wiadomo, opis nie podaje. [123](https://drive.google.com/file/d/1Dr9ORVxCnBofW9Jqo5PYAAIMmHSVPKso/view)
 
 ### Czarze
 
@@ -202,7 +202,7 @@ Wiadomość z Człuchowa w gazecie z Torunia. [29](https://archive.org/detail
 
 ### Z rąk do rąk
 
-W połowie lat dziewięćdziesiątych dziewiętnastego wieku majątek należał już do ziemstwa, czyli banku właścicieli ziemskich. Na 4 kwietnia 1895 roku bank wyznaczył przetarg. Kto chciał licytować, musiał wpłacić dziesięć tysięcy marek. [31](https://archive.org/details/pbc.gda.pl.Nr_012_76216) W lipcu kupił go kupiec Moses z Lidzbarka Welskiego. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_164_158561) We wrześniu gazeta napisała, że majątek ma zostać podzielony na małe gospodarstwa. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_212_257504/page/n4) Wiosną 1896 roku Moses zamierzał założyć na jego ziemi osadę. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_122_257685/page/n4) W lipcu 1898 roku berlińska gazeta powtórzyła zarzut, że J. Moses, dawniej z Lidzbarka, zostawił w Czarnoszycach pięciu osadników. Mieli postawić budynki i obsiać pola, ale ziemi na nich nie przepisał. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MR6NDPTF2HMYWP36BH2ISQ6NAXPNXVGE?issuepage=1) Dwa dni później ta sama gazeta podała coś innego. Moses, który dzielił Czarnoszyce, miał postąpić bez zarzutu. Ludzie z innej wsi skarżyli się na kogoś o tym samym nazwisku. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/643K7X42EUIJFYF3CQPBYCFUMLVBP6ZQ?issuepage=2) Część ziemi więc podzielono, ale co się stało z osadnikami, nie wiemy.
+W połowie lat dziewięćdziesiątych dziewiętnastego wieku majątek należał już do ziemstwa, czyli banku właścicieli ziemskich. Na 4 kwietnia 1895 roku bank wyznaczył przetarg. Kto chciał licytować, musiał wpłacić dziesięć tysięcy marek. [31](https://archive.org/details/pbc.gda.pl.Nr_012_76216) W połowie kwietnia gazeta podała, że nikt się nie zgłosił. Bank pożyczył pod ten majątek 225 tysięcy marek. [120](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_088_257318/page/n2) W lipcu kupił go kupiec Moses z Lidzbarka Welskiego. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1895_164_158561) We wrześniu gazeta napisała, że majątek ma zostać podzielony na małe gospodarstwa. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_212_257504/page/n4) Wiosną 1896 roku Moses zamierzał założyć na jego ziemi osadę. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_122_257685/page/n4) W lipcu 1898 roku berlińska gazeta powtórzyła zarzut, że J. Moses, dawniej z Lidzbarka, zostawił w Czarnoszycach pięciu osadników. Mieli postawić budynki i obsiać pola, ale ziemi na nich nie przepisał. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MR6NDPTF2HMYWP36BH2ISQ6NAXPNXVGE?issuepage=1) Dwa dni później ta sama gazeta podała coś innego. Moses, który dzielił Czarnoszyce, miał postąpić bez zarzutu. Ludzie z innej wsi skarżyli się na kogoś o tym samym nazwisku. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/643K7X42EUIJFYF3CQPBYCFUMLVBP6ZQ?issuepage=2) Część ziemi więc podzielono, ale co się stało z osadnikami, nie wiemy.
 
 Potem właścicielem był Otto Rakow, który przyjechał z Balzen w Prusach Wschodnich. [72](https://archive.org/details/pbc.gda.pl.Nr_036_73081) W 1902 roku zbankrutował. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357048) W październiku 1905 roku majątkiem zarządzał Max Kristeller. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SLREMVGZAWJP32S6GTQ4WD2WFRAEIBZR?issuepage=7)
 
@@ -222,7 +222,7 @@ We wrześniu 1897 roku pod Chojnicami zabito pocztyliona Fritza. Tę sprawę op
 
 ### Protest po wyborach
 
-3 listopada 1898 roku w Chojnicach wybierano posłów do pruskiego sejmu. Ksiądz Gehrt przegrał kilkoma głosami z człuchowskim landratem, czyli starostą. O tych wyborach opowiada [kronika Człuchowa](https://adamzorib.github.io/czluchow/#posel1898). Przeciwnicy landrata wysłali potem do Berlina protest. Pierwszy podpisał się Rakow, właściciel Czarnoszyc. Dalej podpisali się między innymi właściciel majątku z [Konarzyn](https://adamzorib.github.io/konarzyny/), gospodarz z Granowa i dwaj księża, w tym sam Gehrt. [113](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
+3 listopada 1898 roku w Chojnicach wybierano posłów do pruskiego sejmu. Ksiądz Gehrt przegrał kilkoma głosami z człuchowskim landratem, czyli starostą. O tych wyborach opowiada [kronika Człuchowa](https://adamzorib.github.io/czluchow/#posel1898). Przeciwnicy landrata wysłali potem do Berlina protest. Pierwszy podpisał się Rakow, właściciel Czarnoszyc. Dalej podpisali się między innymi właściciel majątku z Konarzyn, gospodarz z Granowa i dwaj księża, w tym sam Gehrt. [113](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23)
 
 Skarżyli się na naciski. Jako przykład podali [naczelnika gminy ze Słupi](https://adamzorib.github.io/slupia/#fedtke), który trzy razy oddawał głos. Prosili sejm, żeby wezwał ministra do skończenia z „pożałowania godnymi stosunkami w powiecie człuchowskim”. [113](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=23) Tak pisała strona, która przegrała.
 
@@ -300,11 +300,33 @@ Inni przyszli pewnie z Oldenburga, z północnego zachodu Niemiec. Nekrolog z�
 
 W urzędowym wykazie szkół powiatu z listopada 1900 roku Czarnoszyc nie ma. [88](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) W 1927 roku wieś miała już własną szkołę, katolicką, z dwiema klasami. Uczyło się w niej siedemdziesięcioro dzieci, w tym trzynaścioro ewangelickich. Nauczycieli było dwóch. [45](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
-### Co wiemy o 1945 roku
+Strona wsi podaje, że budynek z czerwonej cegły stanął w 1908 roku i stoi do dziś. Ziemię pod szkołę miał podarować Moses, dawny właściciel majątku. [122](https://www.czarnoszyce.pl/historia-wsi) [123](https://drive.google.com/file/d/1Dr9ORVxCnBofW9Jqo5PYAAIMmHSVPKso/view) Skąd to wiadomo, nie napisano.
 
-Nie znaleźliśmy relacji o tym, co działo się tu na początku 1945 roku, co stało się z mieszkańcami i czy przetrwał dwór. Jeśli ktoś ją ma, prosimy o wiadomość.
+### Koszarowiec i cmentarz
 
-Mamy tylko jedno nazwisko. Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Jest na niej leśniczy Erich Butzier z Bergelau, 46 lat, przydzielony do Volkssturmu, czyli do oddziałów z cywilów, które powołano pod koniec wojny. Ostatni ślad po nim to Hel, kwiecień 1945 roku. [74](https://archive.org/details/vc-vermiss/page/n3) Najpewniej chodzi o nasze Bergelau, a nie o to koło Lędyczka, ale pewności nie mamy.
+Od 1920 roku tuż za wsią była granica z Polską. [122](https://www.czarnoszyce.pl/historia-wsi) Dla niemieckich strażników zbudowano „koszarowiec”. Dziś jest w nim świetlica. Tak mówi opis na stronie wsi. Źródeł nie podaje. [123](https://drive.google.com/file/d/1Dr9ORVxCnBofW9Jqo5PYAAIMmHSVPKso/view)
+
+Obok, na małym wzgórzu w lesie, leży stary cmentarz. Zostało na nim około 25 nagrobków. Najstarszy, na którym da się odczytać datę, jest z 1930 roku. [122](https://www.czarnoszyce.pl/historia-wsi) Leży tu też Karl Lange. Według tego samego opisu dowodził strażnikami i zginął 1 września 1939 roku przy moście w Swornegaciach. Bronili go polscy strażnicy z [Konarzyn](https://adamzorib.github.io/konarzyny/). [123](https://drive.google.com/file/d/1Dr9ORVxCnBofW9Jqo5PYAAIMmHSVPKso/view) Cmentarz uporządkowali mieszkańcy razem z potomkami dawnych mieszkańców. [122](https://www.czarnoszyce.pl/historia-wsi)
+
+### Zima 1945 roku
+
+Margarette Kampf, później Borlinghaus, mieszkała z rodzicami w domu, który stoi do dziś. [122](https://www.czarnoszyce.pl/historia-wsi) Pracowała w młynie w [Przechlewie](https://adamzorib.github.io/przechlewo/). Spisała, jak uciekali z Czarnoszyc. W którym roku to zrobiła, nie wiemy. To opowieść jednej osoby. Czytaliśmy ją w polskim tłumaczeniu. [121](https://drive.google.com/file/d/1lepCae529OT4INkImzJDFBn8dqsXTKgP/view)
+
+W niedzielę 14 stycznia 1945 roku szła do kościoła w [Polnicy](https://adamzorib.github.io/polnica/). Spotkała sąsiada. Powiedział, że trzeba szykować się do ucieczki, i zemdlał w ramionach córek. Tydzień później, o drugiej w nocy, ktoś zapukał do drzwi. Kazano wyjeżdżać. Śnieg zasypał jednak drogi, a Kampfowie nie mieli konia, który uciągnąłby wóz. Czterech gospodarzy ruszyło. Po południu wrócili wszyscy oprócz jednego. [121](https://drive.google.com/file/d/1lepCae529OT4INkImzJDFBn8dqsXTKgP/view)
+
+29 stycznia u Landgrafa ksiądz udzielił ludziom rozgrzeszenia. Margarette zapamiętała, że wtedy prawie cała wieś ostatni raz była razem. [121](https://drive.google.com/file/d/1lepCae529OT4INkImzJDFBn8dqsXTKgP/view)
+
+W połowie lutego na skrzyżowaniu pojawili się ludzie z [Nieżywięcia](https://adamzorib.github.io/niezywiec/#front1945). Uciekali. Rosjanie byli w ich wsi trzy dni, zanim odbili ją Niemcy. Opowiadali o biciu i gwałtach. Potem zadzwonił telefon: wszyscy mają natychmiast opuścić Czarnoszyce. Miało to być na kilka dni. [121](https://drive.google.com/file/d/1lepCae529OT4INkImzJDFBn8dqsXTKgP/view)
+
+Wyszli o szóstej wieczorem, do Polnicy na pociąg. Maria, najpewniej siostra, miała chorą nogę i nie mogła iść, a sanki gdzieś zginęły. Pomógł im Philipp, robotnik z ich gospodarstwa, najpewniej przymusowy. Przyprowadził konia i wóz. Którego to było dnia, nie jest pewne. Margarette pisze o piątku 16 lutego, ale pociąg miał jechać w nocy z 17 na 18 lutego. [121](https://drive.google.com/file/d/1lepCae529OT4INkImzJDFBn8dqsXTKgP/view)
+
+Wagon dla bydła zabrał ich nad ranem i dojechał aż do Koszalina. Około dwóch tygodni czekali w pobliskiej wsi. Potem jechali otwartym wagonem pod Kołobrzeg, kutrem do Świnoujścia i znów pociągiem. 9 marca dotarli do wsi pod Hanowerem. Co stało się z większością sąsiadów, nie wiedzieli. [121](https://drive.google.com/file/d/1lepCae529OT4INkImzJDFBn8dqsXTKgP/view)
+
+Opis na stronie wsi podaje, że front przeszedł 27 lutego, a większość drewnianych domów spłonęła, gdy ostrzeliwano Chojnice. Po dworze zostały fundamenty i resztki parku. Skąd to wiadomo, opis nie mówi. [123](https://drive.google.com/file/d/1Dr9ORVxCnBofW9Jqo5PYAAIMmHSVPKso/view) Co działo się z tymi, którzy nie wyjechali, nadal nie wiemy.
+
+Margarette pochowano symbolicznie na cmentarzu w Czarnoszycach 14 października 2025 roku. [122](https://www.czarnoszyce.pl/historia-wsi)
+
+Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Jest na niej leśniczy Erich Butzier z Bergelau, 46 lat, przydzielony do Volkssturmu, czyli do oddziałów z cywilów, które powołano pod koniec wojny. Ostatni ślad po nim to Hel, kwiecień 1945 roku. [74](https://archive.org/details/vc-vermiss/page/n3) Najpewniej chodzi o nasze Bergelau, a nie o to koło Lędyczka, ale pewności nie mamy.
 
 ## Od 1945 · Wspólny stół
 
@@ -371,6 +393,18 @@ Na przełomie maja i czerwca 2009 roku na boisku w Czarnoszycach odprawiono m
 ![Bocianie gniazdo](assets/wiesbocian2025.webp)
 
 Ulica w Czarnoszycach, 26 czerwca 2025 roku. Fot. Gdaniec, CC BY-SA 4.0, Wikimedia Commons. [57](https://commons.wikimedia.org/wiki/File:Czarnoszyce,_bocianie_gniazdo_1430.jpg)
+
+### „Nie ma gdzie uciec”
+
+Droga przez środek Czarnoszyc jest kręta. Po obu stronach są skarpy. Dzieci idą nią na przystanek szkolnego autobusu. „Nie ma chodnika, nie ma pobocza, nie ma gdzie uciec”, mówiła sołtys w październiku 2025 roku. [124](https://weekendfm.pl/?n=122523) Już w lipcu 2024 roku zebranie wiejskie poprosiło o progi i ograniczenie do 30 kilometrów na godzinę. [126](https://www.czarnoszyce.pl/aktualnosci/bezpieczenstwo-na-drodze-powiatowej-czarnoszyce) Powiat ustalił 40. [124](https://weekendfm.pl/?n=122523) Starosta obiecał progi. [125](https://weekendfm.pl/?n=123005) We wrześniu 2026 roku wciąż ich nie było. [126](https://www.czarnoszyce.pl/aktualnosci/bezpieczenstwo-na-drodze-powiatowej-czarnoszyce)
+
+### Do drugiej w nocy
+
+Latem 2026 roku na boisku świętowano 660 lat Czarnoszyc. Do koni stała długa kolejka, a tańczono do drugiej w nocy. [127](https://www.czarnoszyce.pl/aktualnosci/czarnofest-2026-660-lecie) Strona wsi liczy lata od dokumentu z 1366 roku. [122](https://www.czarnoszyce.pl/historia-wsi) W druku, który znamy, ten dokument ma datę 1368. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Krasnale spod głazu
+
+Na starej drodze do Polnicy jest stroma góra. Według legendy pewnego letniego południa odsunął się na niej wielki głaz. Wyszły spod niego krasnale z królem, skosiły trawę i zgrabiły kamienie. Po godzinie głaz znów się zamknął. [122](https://www.czarnoszyce.pl/historia-wsi) Strona wsi pisze, że legendę spisano z opowieści dawnych mieszkańców. Czyich i kiedy, nie podaje.
 
 ## Kalendarium
 
@@ -454,11 +488,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1930** — Powstaje spółdzielnia, która ma zbudować sieć elektryczną. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7FITT42ZUFCQH5HUHRKJD2RV2BEY2IFJ?issuepage=19)
 
+**1 IX 1939** — Pierwszego dnia wojny ginie Karl Lange, pochowany na cmentarzu we wsi. [122](https://www.czarnoszyce.pl/historia-wsi)
+
 **2 XI 1939** — Niemcy aresztują księdza Mieczysława Strehla. [64](https://muzeum.gostyn.pl/wp-content/Gostynski_Slownik_Biograficzny/S/strehl%20mieczys%C5%82aw%2C%20ks..pdf)
 
 **21 II 1941** — Ksiądz Mieczysław Strehl umiera w Dachau. [64](https://muzeum.gostyn.pl/wp-content/Gostynski_Slownik_Biograficzny/S/strehl%20mieczys%C5%82aw%2C%20ks..pdf)
 
 **14 VIII 1944** — Leon Strehl organizuje ewakuację rannych ze szpitala. [25](https://pl.wikipedia.org/wiki/Leon_Strehl)
+
+**połowa II 1945** — Według wspomnień Margarette Kampf mieszkańcy uciekają wieczorem do Polnicy na pociąg. [121](https://drive.google.com/file/d/1lepCae529OT4INkImzJDFBn8dqsXTKgP/view)
 
 **VIII 1945** — Leon Strehl przewozi szpital z Zeithain do Torunia. [65](https://apcz.umk.pl/RTOR/article/download/61994/42761/191985)
 
@@ -479,6 +517,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **2009** — Gminne Zielone Świątki na boisku. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82358)
 
 **XI 2010** — Gazeta o dotacji na drogę z Polnicy przez Czarnoszyce. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82659)
+
+**30 VII 2024** — Zebranie wiejskie prosi o progi na drodze. [126](https://www.czarnoszyce.pl/aktualnosci/bezpieczenstwo-na-drodze-powiatowej-czarnoszyce)
+
+**17 VII 2026** — Wieś świętuje 660-lecie. [127](https://www.czarnoszyce.pl/aktualnosci/czarnofest-2026-660-lecie)
 
 ## Liczby, nazwy, osoby
 
@@ -624,7 +666,7 @@ Später teilten sich mehrere adlige Familien das Dorf. [8](https://archive.org/d
 
 Einwohner: 250 im Jahr 1871, 203 im Jahr 1910, 317 im Jahr 1939. [23](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [44](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
-Zur Familienforschung: Standesamt Pollnitz, evangelische Pfarrei Konitz, katholische Pfarrei Woltersdorf, vor 1905 Prechlau. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [39](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Über das Jahr 1945 fehlen uns Berichte.
+Zur Familienforschung: Standesamt Pollnitz, evangelische Pfarrei Konitz, katholische Pfarrei Woltersdorf, vor 1905 Prechlau. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [39](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Über die Flucht im Februar 1945 gibt es die später aufgeschriebenen Erinnerungen von Margarette Borlinghaus, geborene Kampf. [121](https://drive.google.com/file/d/1lepCae529OT4INkImzJDFBn8dqsXTKgP/view)
 
 ## Źródła i opracowania
 
@@ -986,6 +1028,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 119. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 VII 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81626) · PL  
    S. 6: „Rolnicy szacują straty”, komisja suszowa w Czarnoszycach. — Tekst rozpoznany maszynowo · XII 2026
+
+120. [„Der Gesellige”, Grudziądz, nr 88, 14 IV 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_088_257318/page/n2) · DE  
+   Przetarg na majątek „Berglau bei Schlochau” bez chętnych, 225 000 marek długu. — Odczyt ze skanu · XII 2026
+
+121. [Margarette Borlinghaus z domu Kampf, Nasza ucieczka w 1945 roku, tłum. Julita Krzemińska](https://drive.google.com/file/d/1lepCae529OT4INkImzJDFBn8dqsXTKgP/view) · PL  
+   Wspomnienia jednej mieszkanki, spisane później, nie wiadomo kiedy. Polskie tłumaczenie, 6 stron, plik ze strony wsi. Według tej strony drukował je „Merkuriusz Człuchowski” (2024, nr 118–121). Tych numerów nie widzieliśmy. — Strona internetowa · XII 2026
+
+122. [Strona wsi Czarnoszyce, dział „Historia Czarnoszyc”](https://www.czarnoszyce.pl/historia-wsi) · PL  
+   O wspomnieniach Margarette, o cmentarzu, szkole i legendach. — Strona internetowa · XII 2026
+
+123. [„Czarnoszyce”, opis dziejów wsi, jedna strona, plik ze strony wsi](https://drive.google.com/file/d/1Dr9ORVxCnBofW9Jqo5PYAAIMmHSVPKso/view) · PL  
+   O zborze, szkole, pałacyku, froncie i „koszarowcu”. Bez podpisu i bez podanych źródeł. — Opracowanie wtórne · odczyt XII 2026
+
+124. [Radio Weekend FM, 16 X 2025](https://weekendfm.pl/?n=122523) · PL  
+   Mieszkańcy Czarnoszyc o drodze bez chodnika: „Nie ma gdzie uciec”. — Strona internetowa · XII 2026
+
+125. [Radio Weekend FM, 14 XI 2025](https://weekendfm.pl/?n=123005) · PL  
+   Starosta zapowiada progi i wyklucza obwodnicę wsi. — Strona internetowa · XII 2026
+
+126. [Strona wsi Czarnoszyce, „Bezpieczeństwo na drodze powiatowej w Czarnoszycach”, 15 IX 2026](https://www.czarnoszyce.pl/aktualnosci/bezpieczenstwo-na-drodze-powiatowej-czarnoszyce) · PL  
+   Uchwała z 30 VII 2024, pisma i odpowiedzi w sprawie drogi. — Strona internetowa · XII 2026
+
+127. [Strona wsi Czarnoszyce, „Czarnofest 2026 przeszedł do historii”, VII 2026](https://www.czarnoszyce.pl/aktualnosci/czarnofest-2026-660-lecie) · PL  
+   Relacja z obchodów 660-lecia 17 VII 2026. — Strona internetowa · XII 2026
 
 ## O opracowaniu
 
