@@ -28,6 +28,8 @@ Najstarsza wzmianka o wsi. Na dole wydawca dopisał, że Bergow to Bergelau. Dr
 
 26 listopada 1368 roku wielki mistrz Winrich von Kniprode dał ziemię dwóm ludziom. Nazywali się Nitzche Kurczspan i Cuneke, syn Dawida. Dostali 24 [łany](https://adamzorib.github.io/czarne/slownik.html#lan): cztery w granicach miasta Chojnice i dwadzieścia w Bergelow. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-91)
+
 Mieli za to wystawiać jednego zbrojnego. Zwykle dochodziła jeszcze danina w zbożu. Tu wielki mistrz ustąpił. „A że rola tam licha”, wystarczy korzec owsa z łanu. Na znak zwierzchności dochodził funt wosku i jeden fenig koloński albo pięć pruskich. Był jeszcze haczyk. Jeziora w granicach nadania wliczono do łanów, więc część tej ziemi leżała pod wodą. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![„A że rola tam licha”](assets/przywilej1368.webp)
@@ -36,7 +38,9 @@ Dokument wielkiego mistrza dla Nitzchego Kurczspana i Cunekego. Druk z 1921 r
 
 ### Brat i siostry
 
-Pięć lat później, 9 maja 1373 roku, 27 łanów w Bergelow dostał Clawko z [Nieżywięcia](https://adamzorib.github.io/niezywiec/) „i jego rodzeństwo”. Wydawca dokumentu zauważył, że to słowo obejmuje także siostry. Domyślał się, że rodzeństwo oddało Zakonowi połowę Nieżywięcia i dostało za nią ziemię tutaj. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Danina była prawie ta sama, liczona od zasiedlonych łanów. Rola w Bergelow wciąż była licha. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Pięć lat później, 9 maja 1373 roku, 27 łanów w Bergelow dostał Clawko z [Nieżywięcia](https://adamzorib.github.io/niezywiec/) „i jego rodzeństwo”. Wydawca dokumentu zauważył, że to słowo obejmuje także siostry. Domyślał się, że Clawko oddał Zakonowi połowę Nieżywięcia, a w zamian dostał razem z rodzeństwem ziemię tutaj. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Danina była prawie ta sama, liczona od zasiedlonych łanów. Rola w Bergelow wciąż była licha. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-96)
 
 ### Cztery marki
 
@@ -412,7 +416,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **5 IV 1352** — Najstarsza znana wzmianka, „Bergow”. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**26 XI 1368** — Dwadzieścia łanów i korzec owsa. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+**26 XI 1368** — Wielki mistrz daje dwóm ludziom dwadzieścia łanów w Bergelow. Danina to korzec owsa z łanu, bo rola jest licha. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **9 V 1373** — 27 łanów dla rodzeństwa z Nieżywięcia. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -1055,4 +1059,4 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1352–1373 i spis z 1570 roku znamy z wydań drukowanych, nie z oryginałów. Artykuły z gazet po 1945 roku i część starszych czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1352–1373 i spis z 1570 roku znamy z wydań drukowanych, nie z oryginałów. Artykuły z gazet po 1945 roku i część starszych czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Czarnoszyc, w: Ziemia Czarne, https://adamzorib.github.io/czarnoszyce/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
